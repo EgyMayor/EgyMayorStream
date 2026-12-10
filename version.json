@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
-  "versionName": "1.1.5",
-  "apkUrl": "https://EgyMayor.github.io/EgyMayorStream/EgyMayorStream-v1.1.5.apk",
-  "sha256": "759b903a78ff74147baf24bc3dcc5a6a809902029ce6908669e65b9c57614743",
-  "size": 2238610,
-  "notes": "Updater signing-certificate fix, so in-app updates work again. Back in the player keeps the channel running in the corner preview. The preview expands without reconnecting. Faster start on live channels and silent channels give up and are skipped. Also: preview fixes, All accounts highlighted, password eye, clear-history wording, crash-safe channel pick."
+  "versionCode": 30,
+  "versionName": "1.1.6",
+  "apkUrl": "https://EgyMayor.github.io/EgyMayorStream/EgyMayorStream-v1.1.6.apk",
+  "sha256": "255891e35d414f2f1b4d09164639caef63306a261f8ba529cfd9fda522fc1f69",
+  "size": 2240516,
+  "notes": "Live buffering matches the player he compared against: 50 second fill target on Medium and Large, a leaner 15 second one on Small, so live channels stop stalling without a slow start. The list now narrows beside the corner preview instead of stopping above it, and coming back from full screen puts the list back on the channel he was watching with its category highlighted. Volume and brightness bars are see-through with no black panel. Every control answers a plain click from a mouse or air pointer, including the preview box."
 }
