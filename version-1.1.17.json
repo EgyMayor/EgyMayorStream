@@ -1,0 +1,8 @@
+{
+ "versionCode": 41,
+ "versionName": "1.1.17",
+ "apkUrl": "https://EgyMayor.github.io/EgyMayorStream/EgyMayorStream-v1.1.17.apk",
+ "size": 2254133,
+ "sha256": "98494f2fba9b670cb0b82ab75115873394a685bc44e5a206baadea787a62fcac",
+ "notes": "1.1.17: Movies and Series have no preview panel any more, so the list takes the full content width there; the settings dialog is two columns now, eight rows each, wider and shorter, with left and right moving between the columns and CLOSE reachable from either; a live channel running in the corner stops when you move to Movies or Series."
+}
