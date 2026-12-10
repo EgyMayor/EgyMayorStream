@@ -1,0 +1,8 @@
+{
+  "versionCode": 36,
+  "versionName": "1.1.12",
+  "apkUrl": "https://EgyMayor.github.io/EgyMayorStream/EgyMayorStream-v1.1.12.apk",
+  "sha256": "a09d6da1eed51a2cba03aae4907a4c198490495f6eff51bad41987b34610427e",
+  "size": 2247358,
+  "notes": "1.1.12: the main screen is back to the 1.1.10 look, header included. Account name is required and unique. Everything else from 1.1.11 is kept."
+}
