@@ -1,8 +1,0 @@
-{
- "versionCode": 39,
- "versionName": "1.1.15",
- "apkUrl": "https://EgyMayor.github.io/EgyMayorStream/EgyMayorStream-v1.1.15.apk",
- "size": 2252448,
- "sha256": "db932e366aec425e888a8a4d92186fe3901f3924a43fe746388ebe3ef5792ec0",
- "notes": "1.1.15: the seek bar and both edge sliders are drawn by hand now (2 px see-through track, 7 px thumb, no solid slab, density cannot inflate them), Auto player that starts on the engine that worked for that channel and makes exactly one move if it fails, both header lines start at the left edge with the codec line wrapping instead of running off screen, no label can be squeezed in the bottom row, the columns stay 30/40/30 with or without the preview and the empty one says what it is, and the search match count now sits inside the search field with the count line under it removed."
-}
