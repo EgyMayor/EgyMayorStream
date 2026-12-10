@@ -1,0 +1,8 @@
+{
+  "versionCode": 42,
+  "versionName": "1.1.18",
+  "apkUrl": "https://EgyMayor.github.io/EgyMayorStream/EgyMayorStream-v1.1.18.apk",
+  "size": 2259099,
+  "sha256": "95c30f0a2af41f52b7a345106ecc1721a24872d6c772468c7d75d2116982d6a0",
+  "notes": "Rounded header buttons with a focus ring and no underline. View and Size work on Live, Movies and Series. Settings has rounded, wrapping rows and up to three columns. Live playback starts at the source default and gives buffering time to recover before restarting. Grid titles retain the existing three-line block. The version is visible in Settings, search, and the account screens."
+}
