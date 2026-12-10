@@ -1,8 +1,8 @@
 {
-  "versionCode": 44,
-  "versionName": "1.1.20",
-  "apkUrl": "https://EgyMayor.github.io/EgyMayorStream/EgyMayorStream-v1.1.20.apk",
-  "size": 2260960,
-  "sha256": "20fa2c26bc2abf316ec60bc6224241d1ead9d3c383615fe768e6fbcee8b0f6b1",
-  "notes": "Player focus now follows the seek, volume and brightness tracks rather than outlining their touch areas. The \u00b110 s skip pills have centered labels and an outline that follows the pill. The \u00b160s buttons match the other transport buttons. Removed leftover pink button styling."
+  "versionCode": 45,
+  "versionName": "1.1.21",
+  "apkUrl": "https://EgyMayor.github.io/EgyMayorStream/EgyMayorStream-v1.1.21.apk",
+  "size": 2266005,
+  "sha256": "7749dfe1db9f534e4db4ff161182e31a4270386a43f514ea324f95cba10ffdb4",
+  "notes": "Player focus no longer boxes the 10-second skips or center play/pause. Seek readout back at top center. Player opens in Fill by default, saved aspect still respected. Back/pointer focus guard across the app. Series/Movies switching hardened with loading, failed and empty states plus a local crash report. Live now defaults to Built-in and Movies/Series to ExoPlayer; a manual engine still wins."
 }
