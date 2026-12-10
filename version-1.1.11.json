@@ -1,7 +1,0 @@
-{
-  "versionCode": 35,
-  "versionName": "1.1.11",
-  "apkUrl": "https://EgyMayor.github.io/EgyMayorStream/EgyMayorStream-v1.1.11.apk",
-  "sha256": "dc94f394f434f6ce4fa80db9d93189be916965a2c7a2be6d9fdca0edfff7d12a",
-  "notes": "1.1.11: server name on a second line in All accounts; smoother scrolling; two search boxes in the player; fixed the Channels hang and drop back; fixed the jump and the black frame going full screen; fixed the green picture on some channels; new player and main screen look."
-}
