@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "1.1.4",
-  "apkUrl": "https://EgyMayor.github.io/EgyMayorStream/EgyMayorStream-v1.1.4.apk",
-  "sha256": "e1eb9351e6a401949909f2997ce73b038399be499fd7c669be87c840abf34324",
-  "size": 2234535,
-  "notes": "Corner preview before full screen, Live watch history, selective clear by category, search fixes, player action menu, channel numbers, slimmer volume and brightness bars, long-press item menu."
+  "versionCode": 29,
+  "versionName": "1.1.5",
+  "apkUrl": "https://EgyMayor.github.io/EgyMayorStream/EgyMayorStream-v1.1.5.apk",
+  "sha256": "759b903a78ff74147baf24bc3dcc5a6a809902029ce6908669e65b9c57614743",
+  "size": 2238610,
+  "notes": "Updater signing-certificate fix, so in-app updates work again. Back in the player keeps the channel running in the corner preview. The preview expands without reconnecting. Faster start on live channels and silent channels give up and are skipped. Also: preview fixes, All accounts highlighted, password eye, clear-history wording, crash-safe channel pick."
 }
