@@ -1,8 +1,8 @@
 {
-  "versionCode": 42,
-  "versionName": "1.1.18",
-  "apkUrl": "https://EgyMayor.github.io/EgyMayorStream/EgyMayorStream-v1.1.18.apk",
-  "size": 2259099,
-  "sha256": "95c30f0a2af41f52b7a345106ecc1721a24872d6c772468c7d75d2116982d6a0",
-  "notes": "Rounded header buttons with a focus ring and no underline. View and Size work on Live, Movies and Series. Settings has rounded, wrapping rows and up to three columns. Live playback starts at the source default and gives buffering time to recover before restarting. Grid titles retain the existing three-line block. The version is visible in Settings, search, and the account screens."
+  "versionCode": 44,
+  "versionName": "1.1.20",
+  "apkUrl": "https://EgyMayor.github.io/EgyMayorStream/EgyMayorStream-v1.1.20.apk",
+  "size": 2260960,
+  "sha256": "20fa2c26bc2abf316ec60bc6224241d1ead9d3c383615fe768e6fbcee8b0f6b1",
+  "notes": "Player focus now follows the seek, volume and brightness tracks rather than outlining their touch areas. The \u00b110 s skip pills have centered labels and an outline that follows the pill. The \u00b160s buttons match the other transport buttons. Removed leftover pink button styling."
 }
