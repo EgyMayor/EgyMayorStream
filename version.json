@@ -1,8 +1,8 @@
 {
-  "versionCode": 30,
-  "versionName": "1.1.6",
-  "apkUrl": "https://EgyMayor.github.io/EgyMayorStream/EgyMayorStream-v1.1.6.apk",
-  "sha256": "255891e35d414f2f1b4d09164639caef63306a261f8ba529cfd9fda522fc1f69",
-  "size": 2240516,
-  "notes": "Live buffering matches the player he compared against: 50 second fill target on Medium and Large, a leaner 15 second one on Small, so live channels stop stalling without a slow start. The list now narrows beside the corner preview instead of stopping above it, and coming back from full screen puts the list back on the channel he was watching with its category highlighted. Volume and brightness bars are see-through with no black panel. Every control answers a plain click from a mouse or air pointer, including the preview box."
+  "versionCode": 31,
+  "versionName": "1.1.7",
+  "apkUrl": "https://EgyMayor.github.io/EgyMayorStream/EgyMayorStream-v1.1.7.apk",
+  "sha256": "2ae269730ef9946b8ed57e9e66002f4a869c79490dd4e7d445ebc06fe7f6aa79",
+  "size": 2240567,
+  "notes": "Main screen header is two lines now instead of three: the tabs and the account buttons share the first line, and the two search boxes share the second. The volume and brightness bars are much thinner, still see-through with no black panel. Everything from 1.1.6 stays: live buffering that matches the player he compared against, the list narrowing beside the corner preview, the preview opening on a click, and coming back from full screen with the channel and its category highlighted."
 }
