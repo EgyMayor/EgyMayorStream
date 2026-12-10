@@ -1,8 +1,0 @@
-{
-  "versionCode": 34,
-  "versionName": "1.1.10",
-  "apkUrl": "https://EgyMayor.github.io/EgyMayorStream/EgyMayorStream-v1.1.10.apk",
-  "sha256": "c4dffc2dde065003d2142d5125d9292c96ba99a4456ba756cb562daa8454a3a0",
-  "size": 2242721,
-  "notes": "The main screen is laid out 30 / 40 / 30: categories, channels, and the corner preview in a column of its own. The preview column appears while a channel plays and goes away when it stops, so the list takes 70% when nothing is playing. The line above the list shows only the count now, on every tab. Clear watch history opens a tick list, so you can clear only the entries you choose. The controls in full screen are slimmer. The update check runs when the app opens and when you come back to it."
-}
