@@ -1,8 +1,0 @@
-{
-  "versionCode": 43,
-  "versionName": "1.1.19",
-  "apkUrl": "https://EgyMayor.github.io/EgyMayorStream/EgyMayorStream-v1.1.19.apk",
-  "size": 2260649,
-  "sha256": "8592cb82875ad09e41eb82c2790a3b57e053bf98d7e2ade8560e48a28664b7e8",
-  "notes": "One focus ring follows the remote or mouse pointer. Header and settings buttons retain the normal fill. Live defaults to List, Movies and Series to Grid, and each tab remembers its own View. Grid titles use two lines unless a third is needed, while each row stays aligned."
-}
