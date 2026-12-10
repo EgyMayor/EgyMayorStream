@@ -2,7 +2,7 @@
  "versionCode": 41,
  "versionName": "1.1.17",
  "apkUrl": "https://EgyMayor.github.io/EgyMayorStream/EgyMayorStream-v1.1.17.apk",
- "size": 2254133,
- "sha256": "98494f2fba9b670cb0b82ab75115873394a685bc44e5a206baadea787a62fcac",
- "notes": "1.1.17: Movies and Series have no preview panel any more, so the list takes the full content width there; the settings dialog is two columns now, eight rows each, wider and shorter, with left and right moving between the columns and CLOSE reachable from either; a live channel running in the corner stops when you move to Movies or Series."
+ "size": 2254710,
+ "sha256": "4cdd510dd32e8481dacaf7e8038bc5ee026ca3fb62c828a6c9ac0652ea163bc3",
+ "notes": "1.1.17: Movies and Series have no preview panel any more, so the list takes the full content width there; the settings dialog is two columns now, eight rows each, with left and right moving between the columns; a live channel running in the corner stops when you move to Movies or Series. The grid card is one fixed height: a three-line title block with the repeated S01.E04 suffix stripped, a subtitle line, a server-name line on every card, and the progress bar on its own line, all reserved whether or not the card has them, so bars line up across a row. In the header the underline now means only the current tab, and focus is the same soft blue fill on every control, tabs and right-hand buttons alike."
 }
