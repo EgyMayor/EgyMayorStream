@@ -1,8 +1,0 @@
-{
- "versionCode": 40,
- "versionName": "1.1.16",
- "apkUrl": "https://EgyMayor.github.io/EgyMayorStream/EgyMayorStream-v1.1.16.apk",
- "size": 2253064,
- "sha256": "ecc38ff699879249b3aaa24ace58133a98c066cc70a7b8b7191f9d862634c579",
- "notes": "1.1.16: the line under the search is gone and one slot inside the search field carries the count, the search count, No channels or Update failed; one Reset all settings action that asks first and never touches accounts, favourites, history or resume positions; the pink pill on the top bar is gone, the current tab is a thin blue underline and focus starts on the list instead of the top bar; every accent and focus colour is the brand blue now."
-}
