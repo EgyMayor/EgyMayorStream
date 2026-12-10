@@ -1,0 +1,8 @@
+{
+  "versionCode": 33,
+  "versionName": "1.1.9",
+  "apkUrl": "https://EgyMayor.github.io/EgyMayorStream/EgyMayorStream-v1.1.9.apk",
+  "sha256": "ac2e4795e876e97032453fcc41a426994e51b6b8e77f9d47a32546a49adbf92e",
+  "size": 2242654,
+  "notes": "The small preview in the corner can no longer cover the two lines at the top. The category column is wider, the same width on Live, Movies and Series, and the two search boxes above it now line up with the columns. Every category shows how many items it holds, in the player's side panel too. The count line above the list is the same on every tab and follows the category you pick. Clear watch history now opens a tick list, so you can clear only the entries you choose. The update check runs when the app opens and when you come back to it, and a new version can no longer be missed."
+}
