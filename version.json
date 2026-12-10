@@ -1,8 +1,8 @@
 {
-  "versionCode": 36,
-  "versionName": "1.1.12",
-  "apkUrl": "https://EgyMayor.github.io/EgyMayorStream/EgyMayorStream-v1.1.12.apk",
-  "sha256": "a09d6da1eed51a2cba03aae4907a4c198490495f6eff51bad41987b34610427e",
-  "size": 2247358,
-  "notes": "1.1.12: the main screen is back to the 1.1.10 look, header included. Account name is required and unique. Everything else from 1.1.11 is kept."
+  "versionCode": 37,
+  "versionName": "1.1.13",
+  "apkUrl": "https://EgyMayor.github.io/EgyMayorStream/EgyMayorStream-v1.1.13.apk",
+  "sha256": "f4135eac1c51a59c964d0839644c0a833c38e73b36b4f9604ca2e3cb4258730a",
+  "size": 2248839,
+  "notes": "Full review of the app, bugs and speed. Back out of the player now keeps the live channel in the corner: if the preview cannot open it first time it retries twice before it gives up, instead of leaving a black box. The update install no longer freezes the screen while it copies the file. Scrolling the All accounts list no longer re-reads the account list for every row. Coming back from the player and switching category no longer rebuilds the whole catalogue, and the channel search no longer rebuilds its index on every letter. Also: the player timer, the volume boost and the play label stopped doing needless work every second, renaming an account no longer re-downloads the whole list, and the held preview frame is freed."
 }
