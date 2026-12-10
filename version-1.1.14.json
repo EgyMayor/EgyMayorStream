@@ -1,0 +1,8 @@
+{
+  "versionCode": 38,
+  "versionName": "1.1.14",
+  "apkUrl": "https://EgyMayor.github.io/EgyMayorStream/EgyMayorStream-v1.1.14.apk",
+  "size": 2250366,
+  "sha256": "7c70a9dc0e55e2a5893a030643e615dab40bcd5480bf3707c77acff0109dcda8",
+  "notes": "1.1.14: green cast fixed (platform decoder), player stays up when a channel fails, category column follows you back, one Account control with All accounts inside, server name on category rows, buffer 30/60/100 that starts fast and fills behind, quieter player pane and header, volume bar shows when the player opens, codec line on movies and series too."
+}
