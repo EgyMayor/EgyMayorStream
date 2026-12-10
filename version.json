@@ -1,8 +1,8 @@
 {
-  "versionCode": 31,
-  "versionName": "1.1.7",
-  "apkUrl": "https://EgyMayor.github.io/EgyMayorStream/EgyMayorStream-v1.1.7.apk",
-  "sha256": "2ae269730ef9946b8ed57e9e66002f4a869c79490dd4e7d445ebc06fe7f6aa79",
-  "size": 2240567,
-  "notes": "Main screen header is two lines now instead of three: the tabs and the account buttons share the first line, and the two search boxes share the second. The volume and brightness bars are much thinner, still see-through with no black panel. Everything from 1.1.6 stays: live buffering that matches the player he compared against, the list narrowing beside the corner preview, the preview opening on a click, and coming back from full screen with the channel and its category highlighted."
+  "versionCode": 32,
+  "versionName": "1.1.8",
+  "apkUrl": "https://EgyMayor.github.io/EgyMayorStream/EgyMayorStream-v1.1.8.apk",
+  "sha256": "a56dcc3dbeca90a9dac271ce7f8906cec272f56dc0d3fddbd142df078d31d545",
+  "size": 2242024,
+  "notes": "The app can no longer start itself: the start-on-boot hook is gone. New Clear cache in Settings, and the poster cache now keeps itself under 100 MB on its own. The corner preview sits top right, the category column is wider so long names fit, a live channel that drops reconnects on its own with a line saying so, and the lists stop where you stop instead of rolling on when you reverse."
 }
