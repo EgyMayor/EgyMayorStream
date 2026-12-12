@@ -1,8 +1,8 @@
 {
-  "versionCode": 106,
-  "versionName": "1.1.81",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.81/EgyMayorStream-1.1.81.apk",
-  "size": 2561155,
-  "sha256": "56966f6d96bd738a17421d4f96d6b77c21ade95806bf12c6d7ecc2fa01137375",
-  "notes": "Faster saved catalogue opens for Live, Movies and Series. Shows loading progress and categories while rows arrive, and keeps the last good list during refresh. Off-device only; provider and TV timing not measured."
+  "versionCode": 107,
+  "versionName": "1.1.82",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.82/EgyMayorStream-1.1.82.apk",
+  "size": 2568948,
+  "sha256": "a4bb9bada9e00a47191316b5a29b7153c19a02d7b10ea5af57255676468c8c64",
+  "notes": "Fixes a catalogue task rejection when leaving a screen. Loads different catalogue hosts concurrently and shows saved rows before refreshing. Off-device checks only; not yet tested on a physical TV."
 }
