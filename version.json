@@ -1,8 +1,8 @@
 {
-  "versionCode": 107,
-  "versionName": "1.1.82",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.82/EgyMayorStream-1.1.82.apk",
-  "size": 2568948,
-  "sha256": "a4bb9bada9e00a47191316b5a29b7153c19a02d7b10ea5af57255676468c8c64",
-  "notes": "Fixes a catalogue task rejection when leaving a screen. Loads different catalogue hosts concurrently and shows saved rows before refreshing. Off-device checks only; not yet tested on a physical TV."
+  "versionCode": 108,
+  "versionName": "1.1.83",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.83/EgyMayorStream-1.1.83.apk",
+  "size": 2573528,
+  "sha256": "72980bd392f5f18642fa4a64508f3ca833a99397cb16e9e106efe399f508d108",
+  "notes": "Quran radio now plays through the player, and Back returns you to the same station. The diagnostic report shows the time to the first rows and the full list, the heap high, the poster cache and the real catalogue request count. Posters are decoded to the exact card size and dropped when off screen. Off-device checks only; not yet tested on a physical TV."
 }
