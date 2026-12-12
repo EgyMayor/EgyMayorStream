@@ -1,7 +1,8 @@
 {
-  "versionCode": 103,
-  "versionName": "1.1.78",
-  "apkUrl": "https://EgyMayor.github.io/EgyMayorStream/EgyMayorStream-v1.1.78.apk",
-  "size": 2533004,
-  "sha256": "451a56186cdb02fd5f2908e5c9ee73f9f0e244b00ba2dea3da6a8370b09e790d"
+  "versionCode": 105,
+  "versionName": "1.1.80",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.80/EgyMayorStream-1.1.80.apk",
+  "size": 2557387,
+  "sha256": "f001499235e1a8b52bee4b7bf77c6110781b6d9b396e1ae8d67062c73c8fd22a",
+  "notes": "Lower memory use for large movie and series catalogues; saved server order. Off-device catalogue check passed at a 96 MiB heap setting; end-to-end Android at that limit not proven. Not yet tested on a TV."
 }
