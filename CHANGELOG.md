@@ -1,0 +1,193 @@
+# Changelog
+
+One entry per release, newest first. The version code is the number the app and the update check compare, and it goes up with every release.
+
+Releases before 1.1.22 are not listed. The app existed in earlier builds, but there is no record of what changed in them, so nothing is claimed here.
+
+## 1.1.53 (78)
+
+- A refresh now fetches only the part that is out of date. The stream list and the category list each have their own cache and their own time stamp, per account and per section.
+- A part with no usable cache falls back to the full import for that part, so a refresh never brings back an empty list.
+- The merge keeps the order you already have, adds new entries at the end in the server's order, drops what the server no longer lists, and never doubles an entry. Channel numbers do not change.
+
+## 1.1.52 (77)
+
+- The INFO button moved out of the control row, which scrolls, into the top bar immediately left of Player.
+- It is in the same place every time the controls come up, in live, movies and episodes.
+
+## 1.1.51 (76)
+
+- The seek bar now hides with the rest of the controls instead of staying on screen after they go.
+- An INFO button in the control row opens the same panel the INFO key opens.
+- The byte limit on the endless live buffer now actually limits it, and a player kept across a reconnect no longer holds on to an old buffer size after you change it.
+- The panel shows the buffer the app is aiming for and the most it has held on that stream.
+
+## 1.1.50 (75)
+
+- Each section shows when its list was last brought in, and shows nothing when it never was.
+- While a section loads, the wait line says what it is doing: downloading channels, movies or series, then inserting them with the real count.
+- A Sort button cycles default, A to Z, Z to A, channel number and newest first, remembered per section. The category counts follow the order.
+- INFO works in movies and episodes too, and the panel names the real container instead of calling everything .ts.
+
+## 1.1.49 (74)
+
+- A video decoder choice per channel: automatic, hardware only, or software only.
+- Hand the current stream to another player installed on the box, such as VLC or MX Player.
+- Set the player for all live, or for all movies and series, in one go.
+- On live, an endless buffer option that fills up to 120 seconds within a byte limit.
+
+## 1.1.48 (73)
+
+- An INFO panel for measuring playback: buffer held, the target, bitrate against the rate actually arriving, decoder with resolution and codec, rebuffers, seconds spent buffering, dropped frames, engine and container, reload count.
+- Three real buffer sizes for live, small, normal and large, with a step up after a real stall.
+- The Diagnostics setting decides whether the panel starts on.
+
+## 1.1.47 (72)
+
+- The update check moved inside the login screen, so it no longer runs in a separate start-up screen. On the TV that separate screen had kept the app from opening in 1.1.44 and 1.1.45.
+- Below the minimum version the login screen is replaced in place by the update screen, with Update now and Exit, and Back does nothing there.
+- Any error, or a check that takes longer than eight seconds, lets the app open.
+- Accounts can be imported from a file on the first-run screen.
+
+## 1.1.46 (71)
+
+- A fallback build with the update gate taken out of the launch path, for the box where the gate kept the app from starting.
+- Everything else is the same as 1.1.45.
+
+## 1.1.45 (70)
+
+- Hotfix for the update gate: it now runs on the same base as every other screen, and every part of it is guarded, so an error opens the app instead of closing it.
+- The check gives up after eight seconds.
+
+## 1.1.44 (69)
+
+- A hard update gate. The app checks the published version before anything else is usable, and below the minimum version it refuses to open and offers the update instead.
+- A cancelled or failed install leaves the update screen in place.
+
+## 1.1.43 (68)
+
+- An export can be saved to a folder you pick, using a folder browser built into the app for boxes that have no system file picker.
+- targetSdk 29 and the storage permission that goes with it, used only on Android 10 and below. On Android 11 and newer the folder browser is not offered and the system picker is used.
+
+## 1.1.42 (67)
+
+- HLS streams play again: the player went back to its standard HLS source.
+- The switch away from ExoPlayer when no picture appears now waits 10 seconds and only happens before playback starts.
+- A stall watchdog on both engines reopens the stream when the picture stops moving.
+- Clearing a section now clears its saved playback positions too.
+
+## 1.1.41 (66)
+
+- A Clear button in the header with Clear history and Clear favourites for the section you are on.
+- Each one asks first and names the count, and nothing on the other two sections is touched.
+- Settings keeps its clear-everything entry.
+
+## 1.1.40 (65)
+
+- Live channels open on the built-in player again by default, and movies and episodes stay on ExoPlayer.
+- A channel or a server that has worked on ExoPlayer is remembered and opens there next time.
+- Transport stream flags, so channels that do not send access unit delimiters still play.
+- If ExoPlayer draws no picture within four seconds, the channel switches to the built-in player and remembers that.
+
+## 1.1.39 (64)
+
+- Built with the transport stream flags and the four-second switch, and replaced by 1.1.40 before it was sent to the TV.
+
+## 1.1.38 (63)
+
+- New buffer numbers for live and for files: one target instead of a minimum and a maximum, 30 seconds on a normal box and 25 on a low-memory box, and 5 seconds in hand after a rebuffer.
+- Playback still starts after 1.5 seconds.
+
+## 1.1.37 (62)
+
+- A backup that cannot be built now fails and says why, instead of writing an empty file and reporting success.
+- That empty file was what made the app's own export unreadable on import.
+
+## 1.1.36 (61)
+
+- Only one section's catalogue is held at a time, and each account's list is released as soon as its items are merged into the one on screen.
+- A section too big to hold now shows "Not enough memory for this section. Try one account at a time." and keeps what is already on the screen, instead of closing the app.
+
+## 1.1.35 (60)
+
+- Export writes into the app's own folder when the box has no file picker, or when the chosen file cannot be written, and shows the full path. Nothing fails silently.
+- A centred wait message for real waits, in place of the thin progress bar.
+
+## 1.1.34 (59)
+
+- Switching back to a section reuses the rows it already had, instead of walking the whole catalogue and rebuilding the list.
+- History, favourites and hidden categories are read once and kept, so a section switch is a comparison instead of three reads.
+
+## 1.1.33 (58)
+
+- Closed the remaining open files and connections on every path, and moved the episode cache off the database to a small file per account and series.
+- The two calls that blocked the screen, reading track information and reading the episode cache, now run in the background.
+- The player's top bar is two lines, about half the height of the one before, with a larger title and a technical line under it.
+- Fixed the selected tab showing the wrong colour.
+
+## 1.1.32 (56)
+
+- The player's top bar is one compact line: channel number and name, resolution, video codec, audio track, clock and category, dropping the least useful item first.
+- A file name that only repeats the title is dropped.
+- Settings uses the main screen's background, and the settings grid fits at any density.
+- A per-series episode cache, and no loading spinner when a cached list is already there.
+
+## 1.1.31 (55)
+
+- The channel playing in the corner is marked in the list again, in the app's blue, and the mark survives a return from the player with a remote or a mouse.
+- The favourite star and the watched progress bar repaint again.
+
+## 1.1.30 (54)
+
+- Watching something no longer invalidates the catalogue, which was what made the way back from the player and the section switch slow.
+- The counts on recently watched and favourites update in place, and a refresh that brings the same list back no longer touches it.
+- The loading spinner comes down as soon as there is a list to show.
+
+## 1.1.29 (53)
+
+- Coming back from the player only drops the rows whose marks changed.
+- A section switch hands the list to the adapter once instead of twice.
+- Watch history and favourites export to a JSON file and import back, and the file holds no server name, username or password.
+
+## 1.1.28 (52)
+
+- A section switch no longer throws the posters away, which was what made it look slow.
+- Posters start loading as soon as rows exist, three at a time, and one download serves every row that asks for the same poster.
+- A section you already opened keeps its rows, its counts and its category list.
+
+## 1.1.27 (51)
+
+- The last database dependency is gone; the channel lists come from the file cache.
+- Row text is built once per item, posters are decoded at the size they are drawn, and nothing is decoded while the list moves.
+- Accounts are fetched in parallel, and the player takes the catalogue by reference instead of copying it.
+- A new adaptive icon, a new banner, and a safe margin for the edges of the screen on five screens.
+
+## 1.1.26 (50)
+
+- Adaptive buffer: every stream starts on the smallest profile and steps up one profile after a real stall, at most twice, without restarting the stream or losing the picture.
+- The step costs no extra memory.
+
+## 1.1.25 (49)
+
+- The remote walks all four directions in the player, and live keeps up and down for changing channel.
+- Switching between live, movies and series is instant: each section keeps its own catalogue, category and scroll position.
+- Settings fits on one screen at any density, in three columns.
+- Back steps up one stage, and the mouse wheel no longer changes the volume in the player.
+
+## 1.1.24 (48)
+
+- The player is remembered per server, so switching servers never inherits another one's player, and a server known to work skips the check. It is forgotten after two failures, or from the player menu.
+- The server check is one round instead of three, with a Cancel button, so a bad server costs seconds instead of minutes.
+- Catalogue requests retry twice on their own before an error is shown, and the poster cache now trims itself while the app is in use.
+- Movies and Series open from the saved list on a manual refresh, and the next episode's connection is warmed while the current one plays.
+
+## 1.1.23 (47)
+
+- Player focus is granted after the overlay is visible and works with a mouse or an air pointer, and the skip buttons and centre play/pause show focus again.
+- OK presses the focused button instead of only toggling the overlay, and up and down walk the control row for movies and episodes while live keeps its channel keys.
+- A key handler that throws now shows the key and the error on screen instead of swallowing the press.
+
+## 1.1.22 (46)
+
+- Fixed the crash when opening the Movies catalogue in grid view.
+- Every label that could be empty is passed as empty text instead of nothing, across the lists, both side panes, seasons and episodes, the account list, settings and the dialogs.
