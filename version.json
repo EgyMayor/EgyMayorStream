@@ -1,8 +1,8 @@
 {
-  "versionCode": 105,
-  "versionName": "1.1.80",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.80/EgyMayorStream-1.1.80.apk",
-  "size": 2557387,
-  "sha256": "f001499235e1a8b52bee4b7bf77c6110781b6d9b396e1ae8d67062c73c8fd22a",
-  "notes": "Lower memory use for large movie and series catalogues; saved server order. Off-device catalogue check passed at a 96 MiB heap setting; end-to-end Android at that limit not proven. Not yet tested on a TV."
+  "versionCode": 106,
+  "versionName": "1.1.81",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.81/EgyMayorStream-1.1.81.apk",
+  "size": 2561155,
+  "sha256": "56966f6d96bd738a17421d4f96d6b77c21ade95806bf12c6d7ecc2fa01137375",
+  "notes": "Faster saved catalogue opens for Live, Movies and Series. Shows loading progress and categories while rows arrive, and keeps the last good list during refresh. Off-device only; provider and TV timing not measured."
 }
