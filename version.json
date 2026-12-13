@@ -1,8 +1,8 @@
 {
-  "versionCode": 119,
-  "versionName": "1.1.94",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.94/EgyMayorStream-1.1.94.apk",
-  "size": 2590361,
-  "sha256": "359cf737b731479d7a6f161d174fccee34bba059a8e93fd3b0ab4bcee1ac747d",
-  "notes": "The two list panes of the Live screen carry more rows: a channel row is 26 dp and a category row 27 dp, so 15 of each fit a 1080p panel where seven did before, and 8 of each at 640 dp. The title and the subtitle line are both still on every row: the item title is 14sp (16sp in the large text size) with 5 dp and 2 dp of padding, the subtitle 11sp, and a category row has 4 dp of padding. Cards and the grid are untouched. Off-device checks only; not yet tested on a physical TV."
+  "versionCode": 120,
+  "versionName": "1.1.95",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.95/EgyMayorStream-1.1.95.apk",
+  "size": 2591687,
+  "sha256": "f61b2f1954d6f2e97af615f1cccca3d08d47ebcc3e857ba7d24abdc1409e5d4a",
+  "notes": "Probing no longer competes with his own stream. A network lane with a reason (playing, downloading, logging in) gates every probe: none starts while the lane is held, and the server the stream is playing from is never probed at all. Inside a server it is one address at a time, at most two servers at once, and what is left is parked and taken in the next idle window. The probe asks the way the catalogue asks: the app User-Agent first, one retry as the browser, redirects followed, the 8 s deadline kept. The edit screen lists the account's addresses in seconds, quickest first, with what could not be judged under a Not answering divider, order fixed while it is open. On launch the cache paints, then the sweep runs, then the account moves to the fastest address, then the refresh starts against it; a refresh from the old address is dropped. Off-device checks only; not yet tested on a physical TV."
 }
