@@ -1,8 +1,8 @@
 {
-  "versionCode": 120,
-  "versionName": "1.1.95",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.95/EgyMayorStream-1.1.95.apk",
-  "size": 2591687,
-  "sha256": "f61b2f1954d6f2e97af615f1cccca3d08d47ebcc3e857ba7d24abdc1409e5d4a",
-  "notes": "Probing no longer competes with his own stream. A network lane with a reason (playing, downloading, logging in) gates every probe: none starts while the lane is held, and the server the stream is playing from is never probed at all. Inside a server it is one address at a time, at most two servers at once, and what is left is parked and taken in the next idle window. The probe asks the way the catalogue asks: the app User-Agent first, one retry as the browser, redirects followed, the 8 s deadline kept. The edit screen lists the account's addresses in seconds, quickest first, with what could not be judged under a Not answering divider, order fixed while it is open. On launch the cache paints, then the sweep runs, then the account moves to the fastest address, then the refresh starts against it; a refresh from the old address is dropped. Off-device checks only; not yet tested on a physical TV."
+  "versionCode": 121,
+  "versionName": "1.1.96",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.96/EgyMayorStream-1.1.96.apk",
+  "size": 2589983,
+  "sha256": "3d8f405ac9ac81e7955814a17f789cfc387329f2305b3bc46dd9b09a18ff9874",
+  "notes": "The server list is his own version 2: 6 groups and 102 addresses, Hydra 17, X 16, MH 49, NEO 12, Onix 7, Universe 1, in his order and his spelling (NEO's host keeps the q in eqyptian.shop, and the explicit :80 entries stay as he wrote them). The names in the file stay as he wrote them even though the screens show the letter only.\n\nAn account whose name matches a group carries that group's addresses, as before. An account whose name matches no group stays on its own address and is listed under \"Other accounts\", unchanged.\n\nOff-device checks only; not yet tested on a physical TV."
 }
