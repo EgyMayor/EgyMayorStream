@@ -1,8 +1,8 @@
 {
-  "versionCode": 109,
-  "versionName": "1.1.84",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.84/EgyMayorStream-1.1.84.apk",
-  "size": 2575228,
-  "sha256": "96c4000b22da6e61ca10cc545482714a8b4f2fe28ab64afaf896a342399d5069",
-  "notes": "Opening a large section no longer freezes the screen: the list is filtered in the background and the first rows appear as soon as they exist. Quran radio now fetches a station address by itself when the saved list has none, so a station plays without a refresh message. Posters are decoded to the exact card size. Off-device checks only; not yet tested on a physical TV."
+  "versionCode": 110,
+  "versionName": "1.1.85",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.85/EgyMayorStream-1.1.85.apk",
+  "size": 2575287,
+  "sha256": "eb0b534aebfcbdd7a0379b6c75dc8dc3af0d740f17c96666b604a9ce58e19167",
+  "notes": "The Live tab is back to its own categories: Recently watched, Favorites, All and the channel groups. The Continue watching row that appeared under Live is gone, and Live opens on All again. The diagnostic report now marks a section complete only on a frame that actually drew its rows, so Live and Series show real first-row and full-list times. Off-device checks only; not yet tested on a physical TV."
 }
