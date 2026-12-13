@@ -4,7 +4,9 @@
     {
       "name": "H",
       "label": "Hydra",
+      "preferred": "http://profh2026.shop",
       "addresses": [
+        "http://profh2026.shop",
         "http://hydraa.st:80",
         "http://hydra.st:80",
         "http://tvhydra.com:80",
@@ -18,15 +20,16 @@
         "http://hydratv.pro:2095",
         "http://cloudhostingvp.com",
         "http://skynodeslabs.xyz",
-        "http://sl2cmn.a8s5.dourbestnow.xyz:8080",
-        "http://profh2026.shop"
+        "http://sl2cmn.a8s5.dourbestnow.xyz:8080"
       ],
       "dropped": []
     },
     {
       "name": "X",
       "label": "X",
+      "preferred": "http://kjasd.fwceg.com",
       "addresses": [
+        "http://kjasd.fwceg.com",
         "http://xvip.pro",
         "http://servx.pro",
         "http://cafott.com",
@@ -40,7 +43,6 @@
         "http://smartott.org",
         "http://vipxv.com",
         "http://rfcot.com",
-        "http://kjasd.fwceg.com",
         "http://vireexaa.com",
         "http://t61md.afcon.fan"
       ],
@@ -49,7 +51,9 @@
     {
       "name": "MH",
       "label": "MH",
+      "preferred": "http://km.0055.info",
       "addresses": [
+        "http://km.0055.info",
         "http://mhiptv.com:8888",
         "http://mhystv.vip",
         "http://mhystv.vip:2095",
@@ -92,15 +96,16 @@
         "http://011011.net",
         "http://Mk.0055.info:80",
         "http://89.0055.info:80",
-        "http://eto.0055.info:80",
-        "http://Km.0055.info:80"
+        "http://eto.0055.info:80"
       ],
       "dropped": []
     },
     {
       "name": "N",
       "label": "NEO",
+      "preferred": "http://pro.egyptian.shop",
       "addresses": [
+        "http://pro.egyptian.shop",
         "http://cf.business-cdn-neo.me",
         "http://fitted48628.neo-cdn1.me",
         "http://xanax51681.neo-cdn1.me",
@@ -129,7 +134,9 @@
     {
       "name": "O",
       "label": "Onix",
+      "preferred": "http://onxxx.cc",
       "addresses": [
+        "http://onxxx.cc",
         "http://onixtv.cc",
         "http://onxx.cc",
         "http://oni.cam",
@@ -137,14 +144,14 @@
         "http://Z32w.eu",
         "http://vnpp.fyi",
         "http://onixt.cc",
-        "http://vndr.lol",
-        "http://onxxx.cc"
+        "http://vndr.lol"
       ],
       "dropped": []
     },
     {
       "name": "U",
       "label": "Universe",
+      "preferred": "http://un420040.cfd:2095",
       "addresses": [
         "http://un420040.cfd:2095"
       ],
