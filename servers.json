@@ -1,0 +1,154 @@
+{
+  "updated": "2026-12-13",
+  "servers": [
+    {
+      "name": "H",
+      "label": "Hydra",
+      "addresses": [
+        "http://hydraa.st:80",
+        "http://hydra.st:80",
+        "http://tvhydra.com:80",
+        "http://hydratv.cc:80",
+        "http://hydratv.co:80",
+        "http://hytv.xyz:80",
+        "http://hyprime.org:80",
+        "http://varnishrcdn.com",
+        "http://ultracloudcdn.com",
+        "http://hydrapanda.xyz",
+        "http://hydratv.pro:2095",
+        "http://cloudhostingvp.com",
+        "http://skynodeslabs.xyz",
+        "http://sl2cmn.a8s5.dourbestnow.xyz:8080",
+        "http://profh2026.shop"
+      ],
+      "dropped": []
+    },
+    {
+      "name": "X",
+      "label": "X",
+      "addresses": [
+        "http://xvip.pro",
+        "http://servx.pro",
+        "http://cafott.com",
+        "http://xtvip.net",
+        "http://eurofinal.life",
+        "http://vipxtv.net",
+        "http://Cloudott.org",
+        "http://6lcyz.rfcot.com",
+        "http://i8gp9.omraheg.com",
+        "http://p794u.omraheg.com",
+        "http://smartott.org",
+        "http://vipxv.com",
+        "http://rfcot.com",
+        "http://kjasd.fwceg.com",
+        "http://vireexaa.com",
+        "http://t61md.afcon.fan"
+      ],
+      "dropped": []
+    },
+    {
+      "name": "MH",
+      "label": "MH",
+      "addresses": [
+        "http://mhiptv.com:8888",
+        "http://mhystv.vip",
+        "http://mhystv.vip:2095",
+        "http://mhav10.vip",
+        "http://mhav10.vip:2095",
+        "http://mhav1.com",
+        "http://mhav1.com:2095",
+        "http://mhiptv.info",
+        "http://mhiptv.info:2095",
+        "http://mh2025.xyz:80",
+        "http://mh2025.xyz:2095",
+        "http://mhpro2.xyz",
+        "http://mhpro2.xyz:2095",
+        "http://32.mhpro1.xyz:80",
+        "http://mhpro1.com:2095",
+        "http://kw.mhpro1.xyz:2095",
+        "http://mhapi2025.xyz:2095",
+        "http://31.mhpro1.xyz:80",
+        "http://24.mhpro1.xyz:80",
+        "http://0100100.net:80",
+        "http://003399.link:80",
+        "http://554488.org:80",
+        "http://6699.info:80",
+        "http://0106262.xyz:80",
+        "http://6676.0055.info:80",
+        "http://00.0055.info:80",
+        "http://011011.net:80",
+        "http://25.mhpro1.xyz",
+        "http://22200222.link",
+        "http://moo.0055.info",
+        "http://1hyper.org",
+        "http://1hyper.info",
+        "http://33300333.link:80",
+        "http://Hz.0055.info:80",
+        "http://ch.0055.info",
+        "http://Md.0055.info",
+        "http://mod.0055.info",
+        "http://885522.org:80",
+        "http://mhdd1.com:2095",
+        "http://011011.net",
+        "http://Mk.0055.info:80",
+        "http://89.0055.info:80",
+        "http://eto.0055.info:80",
+        "http://Km.0055.info:80"
+      ],
+      "dropped": []
+    },
+    {
+      "name": "N",
+      "label": "NEO",
+      "addresses": [
+        "http://cf.business-cdn-neo.me",
+        "http://fitted48628.neo-cdn1.me",
+        "http://xanax51681.neo-cdn1.me",
+        "http://cf.neo-cdn.me",
+        "http://neo-aps.me",
+        "http://belong86077.neo-cdn1.me",
+        "http://cf.business-cdn-neo.su",
+        "http://cf.business-cdn-neo.ru",
+        "http://cf.business-cloud-neo.ru",
+        "http://pro.business-cloud-neo.ru",
+        "http://tv.business-cloud-neo.ru",
+        "http://ahmed.business-cloud-neo.ru",
+        "http://grove41193.wd.business-cloud-neo.com",
+        "http://ahmed.wd.business-cloud-neo.com",
+        "http://cf.business-cloud-neo.com",
+        "http://pro.business-cloud-neo.com",
+        "http://tv.business-cloud-neo.com",
+        "http://pro.eqyptian.shop",
+        "http://cf.eqyptian.shop"
+      ],
+      "dropped": [
+        "http://*.matrix.eqyptian.shop",
+        "http://*.wd.eqyptian.shop"
+      ]
+    },
+    {
+      "name": "O",
+      "label": "Onix",
+      "addresses": [
+        "http://onixtv.cc",
+        "http://onxx.cc",
+        "http://oni.cam",
+        "http://onnx.foo",
+        "http://Z32w.eu",
+        "http://vnpp.fyi",
+        "http://onixt.cc",
+        "http://vndr.lol",
+        "http://onxxx.cc"
+      ],
+      "dropped": []
+    },
+    {
+      "name": "U",
+      "label": "Universe",
+      "addresses": [
+        "http://un420040.cfd:2095"
+      ],
+      "dropped": []
+    }
+  ]
+}
