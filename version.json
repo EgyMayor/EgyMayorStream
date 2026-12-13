@@ -1,8 +1,8 @@
 {
-  "versionCode": 118,
-  "versionName": "1.1.93",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.93/EgyMayorStream-1.1.93.apk",
-  "size": 2590320,
-  "sha256": "0779a25cef2c48da8f19ed56c71a0ab602b519c12d48db1df8553a4838fb6be5",
-  "notes": "The server picker no longer freezes while it checks the addresses: the rows are built once and updated where they stand instead of being rebuilt on every answer, and an address that never answers gives up at a deadline instead of holding one of the four checking threads, so the counts always reach the end. An account connects on the quickest address that answered for its server, with his own address keeping the lead when the times are within 150 ms and equal times keeping the file's order, so the choice does not flip between launches; only that server's own addresses are tried and a refused login is never retried on another host. The edit screen lists that account's addresses with the measured time and Automatic at the top, and picking one pins the account to it until he changes it again. The account screen still masks the middle of the host and the server is its short code alone. Off-device checks only; not yet tested on a physical TV."
+  "versionCode": 119,
+  "versionName": "1.1.94",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.94/EgyMayorStream-1.1.94.apk",
+  "size": 2590361,
+  "sha256": "359cf737b731479d7a6f161d174fccee34bba059a8e93fd3b0ab4bcee1ac747d",
+  "notes": "The two list panes of the Live screen carry more rows: a channel row is 26 dp and a category row 27 dp, so 15 of each fit a 1080p panel where seven did before, and 8 of each at 640 dp. The title and the subtitle line are both still on every row: the item title is 14sp (16sp in the large text size) with 5 dp and 2 dp of padding, the subtitle 11sp, and a category row has 4 dp of padding. Cards and the grid are untouched. Off-device checks only; not yet tested on a physical TV."
 }
