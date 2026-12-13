@@ -1,8 +1,8 @@
 {
-  "versionCode": 115,
-  "versionName": "1.1.90",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.90/EgyMayorStream-1.1.90.apk",
-  "size": 2588375,
-  "sha256": "3b6fb17e28714e1f574f64eac9843324fa898bd4a5e66e8b2965d1abdde54bf8",
-  "notes": "The server list is no longer readable by anyone who opens the repository or the Pages link: it is served as servers.json.enc, encrypted with AES-GCM, and the same encrypted copy ships inside the app. The app reads the encrypted file first and falls back to the plaintext list, which stays live for now, so nothing breaks. Addresses stay masked in the app and no full address appears in any report or export. Off-device checks only; not yet tested on a physical TV."
+  "versionCode": 116,
+  "versionName": "1.1.91",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.91/EgyMayorStream-1.1.91.apk",
+  "size": 2588490,
+  "sha256": "1d8b352a672621d5acdf198a7d97cd969e54c3221e617b73a4714ecef0aeaa71",
+  "notes": "Every server now shows as its short code alone, H, X, MH, N, O, U, on the account screen and in the server picker, and each address is printed exactly as it is stored, whole and wrapped. An account whose name matches a server now carries that server's whole address list, his own address first, and tries it in order when an address cannot be reached at all; the account's own username, password, expiry and saved address are unchanged, and a server that refuses the login is never retried elsewhere. The plaintext server list is gone from the repository and from the Pages link: only servers.json.enc is served, and the same encrypted copy ships inside the app. Off-device checks only; not yet tested on a physical TV."
 }
