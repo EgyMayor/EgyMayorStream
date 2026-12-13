@@ -1,8 +1,8 @@
 {
-  "versionCode": 112,
-  "versionName": "1.1.87",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.87/EgyMayorStream-1.1.87.apk",
-  "size": 2582515,
-  "sha256": "fc8a43da5cc79f321de792b221d72f76dcbd691489170f2e9588eba5de068d81",
-  "notes": "Same as 1.1.86, with one correction: nothing is culled from the server list because of a check. An address is hidden only after two identical clear failures in different sessions on your own connection, and on the first launch nothing is hidden at all. Servers that cannot be checked, are refused or are rate limited stay listed and are checked again. The app never edits the server file. Off-device checks only; not yet tested on a physical TV."
+  "versionCode": 113,
+  "versionName": "1.1.88",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.88/EgyMayorStream-1.1.88.apk",
+  "size": 2583974,
+  "sha256": "08ac681a104731568b035ef94ffaac3a7367071d6f27a907ff0657ba4127291e",
+  "notes": "Your own working address now comes first for every server and is used ahead of any check. Every address of every server is checked on launch, so each row's count is every address actually tried. A saved account whose name matches a server is listed under that server and keeps its own login: a matching name never moves a username or password to another host. The account rows no longer run off the edge, with the address shortened to host and port and the expiry in its own room. Off-device checks only; not yet tested on a physical TV."
 }
