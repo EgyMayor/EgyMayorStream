@@ -1,8 +1,8 @@
 {
-  "versionCode": 114,
-  "versionName": "1.1.89",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.89/EgyMayorStream-1.1.89.apk",
-  "size": 2584298,
-  "sha256": "4a8ba0f5b70507f15332adc99419e352200ac630d731a57ced3c3e5bde135271",
-  "notes": "Smooth scrolling: a card in the Live, Movies and Series grids now applies its own size and padding once per shape instead of on every bind of a recycled row, and looks up the accent colour and builds the progress bar tint once per bind instead of three times. Same cards, same sizes, same colours. Off-device checks only; not yet tested on a physical TV."
+  "versionCode": 115,
+  "versionName": "1.1.90",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.90/EgyMayorStream-1.1.90.apk",
+  "size": 2588375,
+  "sha256": "3b6fb17e28714e1f574f64eac9843324fa898bd4a5e66e8b2965d1abdde54bf8",
+  "notes": "The server list is no longer readable by anyone who opens the repository or the Pages link: it is served as servers.json.enc, encrypted with AES-GCM, and the same encrypted copy ships inside the app. The app reads the encrypted file first and falls back to the plaintext list, which stays live for now, so nothing breaks. Addresses stay masked in the app and no full address appears in any report or export. Off-device checks only; not yet tested on a physical TV."
 }
