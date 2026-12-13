@@ -1,8 +1,8 @@
 {
-  "versionCode": 110,
-  "versionName": "1.1.85",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.85/EgyMayorStream-1.1.85.apk",
-  "size": 2575287,
-  "sha256": "eb0b534aebfcbdd7a0379b6c75dc8dc3af0d740f17c96666b604a9ce58e19167",
-  "notes": "The Live tab is back to its own categories: Recently watched, Favorites, All and the channel groups. The Continue watching row that appeared under Live is gone, and Live opens on All again. The diagnostic report now marks a section complete only on a frame that actually drew its rows, so Live and Series show real first-row and full-list times. Off-device checks only; not yet tested on a physical TV."
+  "versionCode": 111,
+  "versionName": "1.1.86",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.86/EgyMayorStream-1.1.86.apk",
+  "size": 2582406,
+  "sha256": "467005163b1e0c403434689f5b2808a35272b0b7f7a3c2377bad5a38b9e49415",
+  "notes": "The account screen now offers the servers: one row per server with the address in use, how many of its addresses answer and the current speed, and Custom for your own portal. A server with many addresses fails over to another of its own addresses before playback reports an error. Off-device checks only; not yet tested on a physical TV."
 }
