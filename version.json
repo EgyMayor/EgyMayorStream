@@ -1,8 +1,8 @@
 {
-  "versionCode": 108,
-  "versionName": "1.1.83",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.83/EgyMayorStream-1.1.83.apk",
-  "size": 2573528,
-  "sha256": "72980bd392f5f18642fa4a64508f3ca833a99397cb16e9e106efe399f508d108",
-  "notes": "Quran radio now plays through the player, and Back returns you to the same station. The diagnostic report shows the time to the first rows and the full list, the heap high, the poster cache and the real catalogue request count. Posters are decoded to the exact card size and dropped when off screen. Off-device checks only; not yet tested on a physical TV."
+  "versionCode": 109,
+  "versionName": "1.1.84",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.84/EgyMayorStream-1.1.84.apk",
+  "size": 2575228,
+  "sha256": "96c4000b22da6e61ca10cc545482714a8b4f2fe28ab64afaf896a342399d5069",
+  "notes": "Opening a large section no longer freezes the screen: the list is filtered in the background and the first rows appear as soon as they exist. Quran radio now fetches a station address by itself when the saved list has none, so a station plays without a refresh message. Posters are decoded to the exact card size. Off-device checks only; not yet tested on a physical TV."
 }
