@@ -1,8 +1,8 @@
 {
-  "versionCode": 124,
-  "versionName": "1.1.99",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.99/EgyMayorStream-1.1.99.apk",
-  "size": 2592826,
-  "sha256": "59f4cda708e958c7eafca3c3ab1efabe17352f4152e9684d46c26e05f1d837f0",
-  "notes": "Every channel now remembers the player it worked on, keyed to the channel itself instead of the address, so when the app moves to a faster address the channel does not forget what you set. What he already had set is carried over once on the first launch after the update.\n\nThe player is chosen by the stream itself: a .ts channel opens on the built-in player, which is the one you use for live and the one that plays that form best, and an HLS channel opens on ExoPlayer. Once a channel has played, that choice sticks, and the app stops guessing and retrying.\n\nExoPlayer got a tuning pass: one shared bandwidth meter, a 1080p ceiling on the quality ladder that your own per-channel decoder choice lifts, a cushion that steps back down after a clean minute, shorter and bounded retries (1 and 3 seconds for live, 2, 4 and 8 for films), tunneled playback where the box supports it, and a 6 second start deadline for live instead of 10 (12 for films).\n\nNew in the player menu: \"Start time on this box\", which shows how long this channel actually takes on each player, last and best, measured on your own TV.\n\nOff-device checks only; not yet tested on a physical TV."
+  "versionCode": 125,
+  "versionName": "1.1.100",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.100/EgyMayorStream-1.1.100.apk",
+  "size": 2593497,
+  "sha256": "8a345c923d026fe8e738d11b35f2aada3b04b2c665bd97a3c9b69225dc83d4de",
+  "notes": "The remote now works the way you described. On Live, up and down change channel. On Movies, Series and Quran, up and down seek: a short press is 10 seconds, holding it goes to 30 and then 60, and the seek bar shows while you do it. Left and right move between the controls on every screen and never change channel or seek.\n\nThe controls can be shown and hidden with all three inputs: a tap or a click on the picture toggles them, OK toggles them from the remote when nothing is focused, and Back hides them before it leaves the player. The timer that hides them no longer fires while a menu is open, and a press in the half second after they hide is ignored instead of changing channel under you.\n\nSizes are now percentages with floors rather than fixed numbers: the columns keep their proportions but never shrink below a readable width, the preview panel is dropped instead of squeezed on a narrow screen, and button and row sizes get a finger's floor on a touch screen while a TV keeps the layout you tuned.\n\nOff-device checks only; not yet tested on a physical TV."
 }
