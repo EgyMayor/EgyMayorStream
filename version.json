@@ -1,8 +1,8 @@
 {
-  "versionCode": 125,
-  "versionName": "1.1.100",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.100/EgyMayorStream-1.1.100.apk",
-  "size": 2593497,
-  "sha256": "8a345c923d026fe8e738d11b35f2aada3b04b2c665bd97a3c9b69225dc83d4de",
-  "notes": "The remote now works the way you described. On Live, up and down change channel. On Movies, Series and Quran, up and down seek: a short press is 10 seconds, holding it goes to 30 and then 60, and the seek bar shows while you do it. Left and right move between the controls on every screen and never change channel or seek.\n\nThe controls can be shown and hidden with all three inputs: a tap or a click on the picture toggles them, OK toggles them from the remote when nothing is focused, and Back hides them before it leaves the player. The timer that hides them no longer fires while a menu is open, and a press in the half second after they hide is ignored instead of changing channel under you.\n\nSizes are now percentages with floors rather than fixed numbers: the columns keep their proportions but never shrink below a readable width, the preview panel is dropped instead of squeezed on a narrow screen, and button and row sizes get a finger's floor on a touch screen while a TV keeps the layout you tuned.\n\nOff-device checks only; not yet tested on a physical TV."
+ "versionCode": 126,
+ "versionName": "1.1.101",
+ "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.101/EgyMayorStream-1.1.101.apk",
+ "size": 2595264,
+ "sha256": "0d98836fbd9dd1f54a7a5d042cdb4c1a574934005bf7cb92ede63a3918369806",
+ "notes": "The login screen is now built as cards that fit a phone. The server row shows the letter, the masked host it would use and how many other addresses that server has. A new Connected URL line says what the login will go out on, with the measured time, and opens that server's address list so you can pin one before connecting.\n\nOff-device checks only; not yet tested on a physical TV."
 }
