@@ -1,8 +1,8 @@
 {
-  "versionCode": 121,
-  "versionName": "1.1.96",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.96/EgyMayorStream-1.1.96.apk",
-  "size": 2589983,
-  "sha256": "3d8f405ac9ac81e7955814a17f789cfc387329f2305b3bc46dd9b09a18ff9874",
-  "notes": "The server list is his own version 2: 6 groups and 102 addresses, Hydra 17, X 16, MH 49, NEO 12, Onix 7, Universe 1, in his order and his spelling (NEO's host keeps the q in eqyptian.shop, and the explicit :80 entries stay as he wrote them). The names in the file stay as he wrote them even though the screens show the letter only.\n\nAn account whose name matches a group carries that group's addresses, as before. An account whose name matches no group stays on its own address and is listed under \"Other accounts\", unchanged.\n\nOff-device checks only; not yet tested on a physical TV."
+  "versionCode": 122,
+  "versionName": "1.1.97",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.97/EgyMayorStream-1.1.97.apk",
+  "size": 2590716,
+  "sha256": "92c1bcccbd50ffe2cd1cd6900c7a4a6b566bcb094eceab5933866e83c6cd78cd",
+  "notes": "The install warning is gone. The app now declares Android 14 (API 34) as the version it is built for, which is what Play Protect reads, and it still installs and runs on everything from Android 4.4 up. The \"Open in another player\" list works again on newer phones and boxes: the new rule hides other apps unless the app declares the ones it looks for, and it now does.\n\nTwo safety fixes. A redirect to a different site no longer carries your username and password with it, and an account saved on https is never sent over http.\n\nSpeed: the speed you pick stays after you close the app and comes back at that speed next time, and the Speed entry is hidden when the External player is chosen, because that player is another app and cannot take a speed from us.\n\nOff-device checks only; not yet tested on a physical TV or phone."
 }
