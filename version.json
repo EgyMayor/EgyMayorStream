@@ -1,8 +1,8 @@
 {
-  "versionCode": 123,
-  "versionName": "1.1.98",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.98/EgyMayorStream-1.1.98.apk",
-  "size": 2590628,
-  "sha256": "e3b8446daa32fad98f7c075f79e87b65e2eb3c3a6146338fe93bfff780f97b40",
-  "notes": "The login goes to every address of the account's own group again, exactly as it did in 1.1.96: the quickest address is used, http or https, and the app no longer skips the http ones for an account saved on https. That skipping was the one change in 1.1.97 that could move a channel onto a different host and make the built-in player fail on it, so it is gone.\n\nEverything else from 1.1.97 stays: Android 14 as the version the app is built for (which is what removes the install warning on a new phone), the list of other players working again on newer devices, the redirect to another site no longer carrying your username and password, and the speed you pick staying after you close the app.\n\nOff-device checks only; not yet tested on a physical TV or phone."
+  "versionCode": 124,
+  "versionName": "1.1.99",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.99/EgyMayorStream-1.1.99.apk",
+  "size": 2592826,
+  "sha256": "59f4cda708e958c7eafca3c3ab1efabe17352f4152e9684d46c26e05f1d837f0",
+  "notes": "Every channel now remembers the player it worked on, keyed to the channel itself instead of the address, so when the app moves to a faster address the channel does not forget what you set. What he already had set is carried over once on the first launch after the update.\n\nThe player is chosen by the stream itself: a .ts channel opens on the built-in player, which is the one you use for live and the one that plays that form best, and an HLS channel opens on ExoPlayer. Once a channel has played, that choice sticks, and the app stops guessing and retrying.\n\nExoPlayer got a tuning pass: one shared bandwidth meter, a 1080p ceiling on the quality ladder that your own per-channel decoder choice lifts, a cushion that steps back down after a clean minute, shorter and bounded retries (1 and 3 seconds for live, 2, 4 and 8 for films), tunneled playback where the box supports it, and a 6 second start deadline for live instead of 10 (12 for films).\n\nNew in the player menu: \"Start time on this box\", which shows how long this channel actually takes on each player, last and best, measured on your own TV.\n\nOff-device checks only; not yet tested on a physical TV."
 }
