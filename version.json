@@ -1,8 +1,8 @@
 {
- "versionCode": 130,
- "versionName": "1.1.105",
- "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.105/EgyMayorStream-1.1.105.apk",
- "size": 2607149,
- "sha256": "a045905c43803fb3fdeb319d07c26e82c20922d7d05114582839c5b590272689",
- "notes": "Playback recovery: the stall watcher never stops watching, a live stream reopens at the live edge instead of a dead offset, every start fails visibly on a deadline even when no player was ever created, and the probe lane never touches the host serving the picture. The player's INFO panel shows START, PICK, STALLS and RELOADS so the numbers can be read on the box. Switch account, in the other app's journey: All accounts combined first, then one row per account with position, name, masked host, measured time, last checked, expiry and connections, a dot on the active one and its own up and down arrows, with the row opening Open/Edit/Move up/Move down/Delete, Add account, and the account panel behind Import / export / updates."
+ "versionCode": 131,
+ "versionName": "1.1.106",
+ "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.106/EgyMayorStream-1.1.106.apk",
+ "size": 2607778,
+ "sha256": "81ee5de97edc477c5efc7b99d81a4e296aca04ef325fc7ea6230735afabbc9be",
+ "notes": "Playback recovery: the stall watcher never stops watching, a live stream reopens at the live edge, every start fails visibly on a deadline, and the probe lane never touches the host serving the picture. The INFO panel shows START, PICK, STALLS and RELOADS. The header row fills the width it is given, so nothing is crushed to a stub and there is no dead gap, and the account button says Account when its own name cannot fit. Switch account is the other app's journey in our theme. A channel the player gives up on says what failed in words and puts the focus on Next. The Player menu lost the Open in another player row and the Live buffer row, and the buffer is now its own drop list beside the Player button."
 }
