@@ -1,8 +1,8 @@
 {
- "versionCode": 129,
- "versionName": "1.1.104",
- "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.104/EgyMayorStream-1.1.104.apk",
- "size": 2603675,
- "sha256": "964f445d93062e51d6b8fbbbaf0304401d0f2e3c7442dabec85025e6fb3eef7f",
- "notes": "One press of the phone's back key leaves the player, whatever is on screen: it no longer hides the controls first, and the key is handled in the player's own key path so nothing can swallow it. The player is really fullscreen now: immersive sticky on both API paths, the surface spans the display, cutout allowed, and all of it re-applied when focus returns or the app resumes. The Change connected URL list is one numbered list with masked hosts, a time once an address answers and failed once it does not, fastest first; a check pass runs at start, when credentials or the address change, and when the list opens. The server list follows the repo file by its own version."
+ "versionCode": 130,
+ "versionName": "1.1.105",
+ "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.105/EgyMayorStream-1.1.105.apk",
+ "size": 2607149,
+ "sha256": "a045905c43803fb3fdeb319d07c26e82c20922d7d05114582839c5b590272689",
+ "notes": "Playback recovery: the stall watcher never stops watching, a live stream reopens at the live edge instead of a dead offset, every start fails visibly on a deadline even when no player was ever created, and the probe lane never touches the host serving the picture. The player's INFO panel shows START, PICK, STALLS and RELOADS so the numbers can be read on the box. Switch account, in the other app's journey: All accounts combined first, then one row per account with position, name, masked host, measured time, last checked, expiry and connections, a dot on the active one and its own up and down arrows, with the row opening Open/Edit/Move up/Move down/Delete, Add account, and the account panel behind Import / export / updates."
 }
