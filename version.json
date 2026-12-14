@@ -1,8 +1,8 @@
 {
- "versionCode": 126,
- "versionName": "1.1.101",
- "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.101/EgyMayorStream-1.1.101.apk",
- "size": 2595264,
- "sha256": "0d98836fbd9dd1f54a7a5d042cdb4c1a574934005bf7cb92ede63a3918369806",
- "notes": "The login screen is now built as cards that fit a phone. The server row shows the letter, the masked host it would use and how many other addresses that server has. A new Connected URL line says what the login will go out on, with the measured time, and opens that server's address list so you can pin one before connecting.\n\nOff-device checks only; not yet tested on a physical TV."
+ "versionCode": 127,
+ "versionName": "1.1.102",
+ "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.102/EgyMayorStream-1.1.102.apk",
+ "size": 2599674,
+ "sha256": "835837557b05f82dd121c7f1614df925dee747e5851c10e90441bff79a6d7478",
+ "notes": "The account page is now two rows, the server and the connected URL, each opening its own list, with the M3U playlist as a quiet row under Connect. No Back control anywhere: the page is left by connecting an account or the phone's back key. With no account the app opens on Quran, and the header carries an Add account button. Two picture controls sit beside Quran: orientation flips the screen lock, refresh re-pulls the list you are on."
 }
