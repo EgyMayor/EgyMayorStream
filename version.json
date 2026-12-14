@@ -1,8 +1,8 @@
 {
- "versionCode": 127,
- "versionName": "1.1.102",
- "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.102/EgyMayorStream-1.1.102.apk",
- "size": 2599674,
- "sha256": "835837557b05f82dd121c7f1614df925dee747e5851c10e90441bff79a6d7478",
- "notes": "The account page is now two rows, the server and the connected URL, each opening its own list, with the M3U playlist as a quiet row under Connect. No Back control anywhere: the page is left by connecting an account or the phone's back key. With no account the app opens on Quran, and the header carries an Add account button. Two picture controls sit beside Quran: orientation flips the screen lock, refresh re-pulls the list you are on."
+ "versionCode": 128,
+ "versionName": "1.1.103",
+ "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.103/EgyMayorStream-1.1.103.apk",
+ "size": 2601977,
+ "sha256": "2d2c35ec5ed7be107f6f8d092530098fef76fc74abb549b31b8d9c393c6b2568",
+ "notes": "The address check is a real login on the panel API with the account's own username and password: an address only carries a time when the panel answers it with user_info auth 1 and an Active line, and one that refuses or returns an error payload is dead whatever its root serves. With no account or no password nothing is probed and the dialog says so. The Change connected URL list is three sections: answered with times, Not answering with the failure, Not checked yet with no verdict, and only the sections that have rows. No Back button on either dialog. Hosts are masked like the server rows, with the selected row and the Connected URL row whole. The header carries every button in Quran mode too, and the server list follows the file in the repo by its own version."
 }
