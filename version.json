@@ -1,8 +1,8 @@
 {
-  "versionCode": 122,
-  "versionName": "1.1.97",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.97/EgyMayorStream-1.1.97.apk",
-  "size": 2590716,
-  "sha256": "92c1bcccbd50ffe2cd1cd6900c7a4a6b566bcb094eceab5933866e83c6cd78cd",
-  "notes": "The install warning is gone. The app now declares Android 14 (API 34) as the version it is built for, which is what Play Protect reads, and it still installs and runs on everything from Android 4.4 up. The \"Open in another player\" list works again on newer phones and boxes: the new rule hides other apps unless the app declares the ones it looks for, and it now does.\n\nTwo safety fixes. A redirect to a different site no longer carries your username and password with it, and an account saved on https is never sent over http.\n\nSpeed: the speed you pick stays after you close the app and comes back at that speed next time, and the Speed entry is hidden when the External player is chosen, because that player is another app and cannot take a speed from us.\n\nOff-device checks only; not yet tested on a physical TV or phone."
+  "versionCode": 123,
+  "versionName": "1.1.98",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.98/EgyMayorStream-1.1.98.apk",
+  "size": 2590628,
+  "sha256": "e3b8446daa32fad98f7c075f79e87b65e2eb3c3a6146338fe93bfff780f97b40",
+  "notes": "The login goes to every address of the account's own group again, exactly as it did in 1.1.96: the quickest address is used, http or https, and the app no longer skips the http ones for an account saved on https. That skipping was the one change in 1.1.97 that could move a channel onto a different host and make the built-in player fail on it, so it is gone.\n\nEverything else from 1.1.97 stays: Android 14 as the version the app is built for (which is what removes the install warning on a new phone), the list of other players working again on newer devices, the redirect to another site no longer carrying your username and password, and the speed you pick staying after you close the app.\n\nOff-device checks only; not yet tested on a physical TV or phone."
 }
