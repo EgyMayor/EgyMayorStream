@@ -1,8 +1,8 @@
 {
- "versionCode": 131,
- "versionName": "1.1.106",
- "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.106/EgyMayorStream-1.1.106.apk",
- "size": 2607778,
- "sha256": "81ee5de97edc477c5efc7b99d81a4e296aca04ef325fc7ea6230735afabbc9be",
- "notes": "Playback recovery: the stall watcher never stops watching, a live stream reopens at the live edge, every start fails visibly on a deadline, and the probe lane never touches the host serving the picture. The INFO panel shows START, PICK, STALLS and RELOADS. The header row fills the width it is given, so nothing is crushed to a stub and there is no dead gap, and the account button says Account when its own name cannot fit. Switch account is the other app's journey in our theme. A channel the player gives up on says what failed in words and puts the focus on Next. The Player menu lost the Open in another player row and the Live buffer row, and the buffer is now its own drop list beside the Player button."
+ "versionCode": 132,
+ "versionName": "1.1.107",
+ "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.107/EgyMayorStream-1.1.107.apk",
+ "size": 2608551,
+ "sha256": "3995efbcf6dbf97faec0131b4e814c3c19fd9923f6e9340ed286ce07808c95c4",
+ "notes": "Pointer: hover highlights and focuses only, a click selects. Header: Account, List/Grid, Size, Sort, Settings across the full width, with Clear moved into Settings. Player menu: four engines only, with the video decoder in the player's actions menu and in Settings, and the live list type as its own drop list beside Buffer. Accounts: one flat list, one row per account with its position, name, masked host, speed, last check, expiry and connections, and an import that reads the other app's accounts file and refuses a bad one in plain words."
 }
