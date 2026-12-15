@@ -1,8 +1,8 @@
 {
-  'versionCode': 135,
-  'versionName': '1.1.110',
-  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.110/EgyMayorStream-1.1.110.apk',
-  'size': 2614365,
-  'sha256': '9b5f604f1f03d1acc2f6065f96f3418126b01e28a53b455ce36d11b8445212ae',
-  'notes': '1.1.110: Add account rebuilt to Muse (one card, Server and Connected URL rows, fields with the hint inside, Show password, Connect, Import and Back); live and VOD buffers split (live 8/10/12 s, VOD 20/25/30 s, live rebuffer 2.5 s, VOD start 600 ms); switch-account arrows read the position when pressed; Change connected URL says why in words and offers Test these again.'
+  'versionCode': 136,
+  'versionName': '1.1.111',
+  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.111/EgyMayorStream-1.1.111.apk',
+  'size': 2614960,
+  'sha256': 'f87f9865f5b96c9a1b1e3b550dcb9d6c61a0fcc3eb31e59ffb1ce594663ea182',
+  'notes': '1.1.111: switch-account rows carry the address in use, its response time, when it was last checked, the expiry and the connections, on one line on a wide screen and two lines on a phone; the player engine is Media3 1.3.1 with our own mutable load control and the stock Jellyfin Media3 ffmpeg decoder; tunneling off by default and the 1080p cap only on displays 1280 px wide or less; minSdk is now 21.'
 }
