@@ -1,8 +1,8 @@
 {
-  'versionCode': 134,
-  'versionName': '1.1.109',
-  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.109/EgyMayorStream-1.1.109.apk',
-  'size': 2613015,
-  'sha256': '4d047f6504eb2c2eaccf62e479b87e6505c67aa439ea66cea0715cf3f57f4f7c',
-  'notes': '1.1.109: full screen across the whole app, both bars hidden and shown only by a swipe, nothing clipped by the cutout or the gesture strip; Add account Custom no longer keeps another servers address in the field; the served server list is taken exactly as it comes, no version comparison; his version 5 list bundled (109 addresses).'
+  'versionCode': 135,
+  'versionName': '1.1.110',
+  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.110/EgyMayorStream-1.1.110.apk',
+  'size': 2614365,
+  'sha256': '9b5f604f1f03d1acc2f6065f96f3418126b01e28a53b455ce36d11b8445212ae',
+  'notes': '1.1.110: Add account rebuilt to Muse (one card, Server and Connected URL rows, fields with the hint inside, Show password, Connect, Import and Back); live and VOD buffers split (live 8/10/12 s, VOD 20/25/30 s, live rebuffer 2.5 s, VOD start 600 ms); switch-account arrows read the position when pressed; Change connected URL says why in words and offers Test these again.'
 }
