@@ -1,8 +1,8 @@
 {
-  'versionCode': 136,
-  'versionName': '1.1.111',
-  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.111/EgyMayorStream-1.1.111.apk',
-  'size': 2614960,
-  'sha256': 'f87f9865f5b96c9a1b1e3b550dcb9d6c61a0fcc3eb31e59ffb1ce594663ea182',
-  'notes': '1.1.111: switch-account rows carry the address in use, its response time, when it was last checked, the expiry and the connections, on one line on a wide screen and two lines on a phone; the player engine is Media3 1.3.1 with our own mutable load control and the stock Jellyfin Media3 ffmpeg decoder; tunneling off by default and the 1080p cap only on displays 1280 px wide or less; minSdk is now 21.'
+  'versionCode': 137,
+  'versionName': '1.1.112',
+  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.112/EgyMayorStream-1.1.112.apk',
+  'size': 2605225,
+  'sha256': '1c1643b3210048239197344182f020f788145e653a61d50702090ca45e897b78',
+  'notes': '1.1.112: the player moves to Media3 1.8.0 with the Jellyfin ffmpeg decoder 1.8.0+1, the newest pair that still runs on Android 5, and the buffer control is wired to the interface Media3 1.4 moved it to, so the first stream no longer hits the default that throws; the test stack is Robolectric 4.18.1 and androidx.test core 1.7.0; screens unchanged, all six regression shards green; minSdk stays 21.'
 }
