@@ -1,8 +1,8 @@
 {
- "versionCode": 133,
- "versionName": "1.1.108",
- "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.108/EgyMayorStream-1.1.108.apk",
- "size": 2608694,
- "sha256": "ab838d7441d44275a25dbc8cc14dc14aa3dc9c4ebc2ad83b5df0ad1dfca82060",
- "notes": "Duplicate servers: a second account on the same server is numbered (U, U2, U3; X, X2; MH, MH2) and two identical names never appear. The server a login belongs to is carried on the account itself instead of being read from its name, so numbering the name cannot detach an account from its server's addresses. Everything in 1.1.107 is unchanged."
+  'versionCode': 134,
+  'versionName': '1.1.109',
+  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.109/EgyMayorStream-1.1.109.apk',
+  'size': 2613015,
+  'sha256': '4d047f6504eb2c2eaccf62e479b87e6505c67aa439ea66cea0715cf3f57f4f7c',
+  'notes': '1.1.109: full screen across the whole app, both bars hidden and shown only by a swipe, nothing clipped by the cutout or the gesture strip; Add account Custom no longer keeps another servers address in the field; the served server list is taken exactly as it comes, no version comparison; his version 5 list bundled (109 addresses).'
 }
