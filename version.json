@@ -1,8 +1,8 @@
 {
-  'versionCode': 137,
-  'versionName': '1.1.112',
-  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.112/EgyMayorStream-1.1.112.apk',
-  'size': 2605225,
-  'sha256': '1c1643b3210048239197344182f020f788145e653a61d50702090ca45e897b78',
-  'notes': '1.1.112: the player moves to Media3 1.8.0 with the Jellyfin ffmpeg decoder 1.8.0+1, the newest pair that still runs on Android 5, and the buffer control is wired to the interface Media3 1.4 moved it to, so the first stream no longer hits the default that throws; the test stack is Robolectric 4.18.1 and androidx.test core 1.7.0; screens unchanged, all six regression shards green; minSdk stays 21.'
+  'versionCode': 138,
+  'versionName': '1.1.113',
+  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.113/EgyMayorStream-1.1.113.apk',
+  'size': 2605383,
+  'sha256': '68f373a46fb7c5600d023eee30eeaa68525c82b55b3e27379d2e068d90b989fe',
+  'notes': '1.1.113: Live plays on the built-in player and Movies, Series and Quran on Media3 1.8.0, remembered per content type; no engine change while a stream is playing - a failure says so and he switches himself from the Player menu; three retries on the same engine before a stream is called dead (live 4 s connect, 6 s read, retries at 0.5, 1 and 2 s); the frame check and the loading ticks are lines under the picture instead of switches; on a live channel with AC3, EAC3 or DTS audio the built-in player keeps the picture and shows a line with a one-tap switch to Media3, and stays quiet when the box can pass the codec through; Settings labels say which switches do not apply to Live; the stats line names Media3 and its version.'
 }
