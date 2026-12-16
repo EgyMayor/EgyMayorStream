@@ -1,8 +1,8 @@
 {
-  'versionCode': 142,
-  'versionName': '1.1.117',
-  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.117/EgyMayorStream-1.1.117.apk',
-  'size': 2608997,
-  'sha256': 'e3284cd344a09d374dc3f37a2225f4522a08f59b646387b3ba351974702f45f9',
-  'notes': '1.1.117: a press lands even when the list changes under it - the click is remembered by identity and replayed onto the item it was made on, and a centred press with no selected row opens the first row on screen; every one of those paths records press_kept or press_lost in the app report; catalogue apply, list rebuild, catalogue publish and poster decode are named and measured. The response-time probe in the Change connected URL list and the UX pass are not in this build.'
+  'versionCode': 143,
+  'versionName': '1.1.118',
+  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.118/EgyMayorStream-1.1.118.apk',
+  'size': 2609246,
+  'sha256': '80c1abb8717bea776e60e571a4659bd58618e5b0853167771ef43ed4f11a4c9d',
+  'notes': '1.1.118: the Change connected URL list measures when it opens - a dash until the first answer, the measured time in the row it already occupies, the last measurement kept while a fresh one runs, login timing where the account has credentials, and rows rebuilt only when a result actually changed. The screen-by-screen UX pass is not in this build.'
 }
