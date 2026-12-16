@@ -1,8 +1,8 @@
 {
-  'versionCode': 152,
-  'versionName': '1.1.127',
-  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.127/EgyMayorStream-1.1.127.apk',
-  'size': 2610499,
-  'sha256': 'a78ae81063458491e60e80fb180fce2a5f511a6da4acb2be354d02a7f86242b4',
-  'notes': '1.1.127: Live on the built-in player, Movies and Series on Media3 with hardware video first and a per-file software fallback, and an info line that names the video and audio decoder the platform actually chose, marked hardware or software, with the engine and start time. This is the build the app is put back on while the changes made after it are re-checked on a device.'
+  'versionCode': 159,
+  'versionName': '1.1.134',
+  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.134/EgyMayorStream-1.1.134.apk',
+  'size': 2616007,
+  'sha256': '64ebe83acb1cbba10f6ecc9822bc87f17571f5e7bdb0fe0ece34238e8477bef2',
+  'notes': '1.1.134: the cushion ahead of a film is sized from the device memory instead of being 60 s on every box. The app reads the memory class and whether the device is low-RAM, then holds 10 s ahead with a 12-16 MB budget on a low-RAM box, 20 s on a mid box, and the deep cushion only where the heap allows it. The picture starts after 0.8 s and comes back with 4 s after a stall. The 1.1.133 fix is kept: a slow read never tears the player down and never asks the panel for a new connection.'
 }
