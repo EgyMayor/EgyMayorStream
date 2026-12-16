@@ -1,8 +1,8 @@
 {
-  'versionCode': 138,
-  'versionName': '1.1.113',
-  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.113/EgyMayorStream-1.1.113.apk',
-  'size': 2605383,
-  'sha256': '68f373a46fb7c5600d023eee30eeaa68525c82b55b3e27379d2e068d90b989fe',
-  'notes': '1.1.113: Live plays on the built-in player and Movies, Series and Quran on Media3 1.8.0, remembered per content type; no engine change while a stream is playing - a failure says so and he switches himself from the Player menu; three retries on the same engine before a stream is called dead (live 4 s connect, 6 s read, retries at 0.5, 1 and 2 s); the frame check and the loading ticks are lines under the picture instead of switches; on a live channel with AC3, EAC3 or DTS audio the built-in player keeps the picture and shows a line with a one-tap switch to Media3, and stays quiet when the box can pass the codec through; Settings labels say which switches do not apply to Live; the stats line names Media3 and its version.'
+  'versionCode': 139,
+  'versionName': '1.1.114',
+  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.114/EgyMayorStream-1.1.114.apk',
+  'size': 2606435,
+  'sha256': '58691c65aaaf936977da5001d7188396e7b9b8903310857d517004034018ec86',
+  'notes': '1.1.114: films and series buffer as a burst - start after 0.4 s, cushion 8 s SD, 12 s HD, 15 s FHD, 20 s 4K chosen from the picture height, loading resumes only after 2 s are in hand, and playback returns 2 s after a stall; the cushion is capped by memory (a quarter of the memory class, at most 96 MB); a live channel rejoins at the live edge however it was opened, and the surface is cleared before a new stream draws; live stays on the built-in player with TS, movies and series on Media3.'
 }
