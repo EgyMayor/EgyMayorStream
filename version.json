@@ -1,8 +1,8 @@
 {
-  'versionCode': 145,
-  'versionName': '1.1.120',
-  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.120/EgyMayorStream-1.1.120.apk',
-  'size': 2609711,
-  'sha256': 'f74f853ece567e5ed6ba47aa98c87cde538a44e3a54f8f8dc96a10f35824b549',
-  'notes': '1.1.120: fixes the regression 1.1.119 introduced. The player-name fallback is back and visible - one name at a time, the message says which name it is trying, and the app stops only when every name has been refused, with the provider HTTP code on screen. The per-host memory is kept. Nothing else changed from 1.1.119.'
+  'versionCode': 148,
+  'versionName': '1.1.123',
+  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.123/EgyMayorStream-1.1.123.apk',
+  'size': 2609812,
+  'sha256': 'f03083bb08b75afc94a0704cbf366adcf83223c7d396cc386a35919f3c6c19b7',
+  'notes': '1.1.123: fixes the Media3 crash in his photo - every LoadControl overload is answered now, so the PlayerId defaults cannot throw onTracksSelected not implemented; one reopen after a stall and then a plain sentence with OK to retry, no loop; preview to full screen is a surface change on the same running player for both engines, so no second connection; the Change connected URL list ends every row in a time or no answer after 8 s and no longer judges Xtream-ness from the root.'
 }
