@@ -1,8 +1,8 @@
 {
-  'versionCode': 155,
-  'versionName': '1.1.130',
-  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.130/EgyMayorStream-1.1.130.apk',
-  'size': 2615766,
-  'sha256': '35f7885a930409473c7c93c856c579bc66f670e78d2ca8860567d5db2c4bd72d',
-  'notes': '1.1.130: live now defaults to Media3 like movies and series - the built-in player has no HEVC and no AC3/DTS on his box class, which is why five live channels in a row came up black on it. The built-in player stays in the Player menu as a manual choice, the per-server memory still decides where one exists, and radio follows the same rule instead of being forced onto the built-in player.'
+  'versionCode': 154,
+  'versionName': '1.1.129',
+  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.129/EgyMayorStream-1.1.129.apk',
+  'size': 2615769,
+  'sha256': '81ab5f32847c0c095915454e51ce2517c36799429a67ca588a206f4a88208a21',
+  'notes': '1.1.129: the Change connected URL list measures again - probes were skipped whenever the account had credentials, and the login pass that was supposed to cover them is skipped when one ran in the last minute, so every row said not measured; each row now ends in a real time or no answer after 8 s. Speed always starts at 1.00x and only changes when he presses. The speed picker is a compact chip row on a see-through panel instead of a full-width list.'
 }
