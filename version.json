@@ -1,8 +1,8 @@
 {
-  'versionCode': 139,
-  'versionName': '1.1.114',
-  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.114/EgyMayorStream-1.1.114.apk',
-  'size': 2606435,
-  'sha256': '58691c65aaaf936977da5001d7188396e7b9b8903310857d517004034018ec86',
-  'notes': '1.1.114: films and series buffer as a burst - start after 0.4 s, cushion 8 s SD, 12 s HD, 15 s FHD, 20 s 4K chosen from the picture height, loading resumes only after 2 s are in hand, and playback returns 2 s after a stall; the cushion is capped by memory (a quarter of the memory class, at most 96 MB); a live channel rejoins at the live edge however it was opened, and the surface is cleared before a new stream draws; live stays on the built-in player with TS, movies and series on Media3.'
+  'versionCode': 140,
+  'versionName': '1.1.115',
+  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.115/EgyMayorStream-1.1.115.apk',
+  'size': 2607216,
+  'sha256': 'f3f418892473ad084854529d5f71eefe5982403613e52aa9df87aaf2d8f10024',
+  'notes': '1.1.115: the app fills the screen again - the black frame was the app padding itself with a fixed safe area, and padding now comes from the window insets and is zero when there are none; switch account rows show a measured response time, probed in the background when the dialog opens with a dash until the first result; the up and down arrows are really disabled at the ends; Manage accounts rows take the shared row shape. The lost-press fix while the main thread is busy is not in this build.'
 }
