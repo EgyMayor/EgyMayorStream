@@ -1,8 +1,8 @@
 {
-  'versionCode': 151,
-  'versionName': '1.1.126',
-  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.126/EgyMayorStream-1.1.126.apk',
-  'size': 2610287,
-  'sha256': '154e011e19c8f9d53df8069b88fa8d72afe057238a1502791e2e95453afc509a',
-  'notes': '1.1.126: his engine rule. Live stays on the built-in player. Movies and series run on Media3 with the hardware video decoder first and a real per-file software fallback that keeps the position, and audio prefers hardware with the FFmpeg decoder for AC3 and DTS. The report now names the video decoder that ran and whether it fell back.'
+  'versionCode': 152,
+  'versionName': '1.1.127',
+  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.127/EgyMayorStream-1.1.127.apk',
+  'size': 2610499,
+  'sha256': 'a78ae81063458491e60e80fb180fce2a5f511a6da4acb2be354d02a7f86242b4',
+  'notes': '1.1.127: the player says what is actually running - engine, start time, video decoder named and marked hardware or software, audio decoder named and marked hardware or software - in the row under the picture and in the full-screen info overlay with the same wording. The labels come from the decoder the platform actually initialised, not from our preference.'
 }
