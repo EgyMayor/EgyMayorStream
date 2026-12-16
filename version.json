@@ -1,8 +1,8 @@
 {
-  'versionCode': 158,
-  'versionName': '1.1.133',
-  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.133/EgyMayorStream-1.1.133.apk',
-  'size': 2615853,
-  'sha256': '503a81811ac77106dae780d6331d176ac0f30e07e8b1fbb409cc5783f3a04823',
-  'notes': '1.1.133: a film is no longer torn down on a slow read. The six-second reopen at the same position is gone for films, so the panel is not asked for a new connection at the moment it is refusing one; Media3 retries the read itself with 2, 4, 8, 15 and 30 s backoff and keeps the player, decoder, surface and position, and the only reopen left is the one it makes when the connection is actually dead. The cushion ahead of a film is 60 s instead of 8-20 s, held to what the byte budget carries, the loader resumes at two thirds of it and never below 15 s, a film starts with 2 s in hand and returns with 4 s after a stall. Live is unchanged.'
+  'versionCode': 152,
+  'versionName': '1.1.127',
+  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.127/EgyMayorStream-1.1.127.apk',
+  'size': 2610499,
+  'sha256': 'a78ae81063458491e60e80fb180fce2a5f511a6da4acb2be354d02a7f86242b4',
+  'notes': '1.1.127: Live on the built-in player, Movies and Series on Media3 with hardware video first and a per-file software fallback, and an info line that names the video and audio decoder the platform actually chose, marked hardware or software, with the engine and start time. This is the build the app is put back on while the changes made after it are re-checked on a device.'
 }
