@@ -1,8 +1,8 @@
 {
-  'versionCode': 140,
-  'versionName': '1.1.115',
-  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.115/EgyMayorStream-1.1.115.apk',
-  'size': 2607216,
-  'sha256': 'f3f418892473ad084854529d5f71eefe5982403613e52aa9df87aaf2d8f10024',
-  'notes': '1.1.115: the app fills the screen again - the black frame was the app padding itself with a fixed safe area, and padding now comes from the window insets and is zero when there are none; switch account rows show a measured response time, probed in the background when the dialog opens with a dash until the first result; the up and down arrows are really disabled at the ends; Manage accounts rows take the shared row shape. The lost-press fix while the main thread is busy is not in this build.'
+  'versionCode': 141,
+  'versionName': '1.1.116',
+  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.116/EgyMayorStream-1.1.116.apk',
+  'size': 2607634,
+  'sha256': 'a010780cc51506c372ea6c20d309568a56df250167dfe54233a5d69d2034c1df',
+  'notes': '1.1.116: the catalogue sort no longer folds both names on every comparison - one collation key per row, same order, measured at 12,000 rows from 1003 ms to 180 ms; the sort block is named in the app report now (sort_ms, rows, mode, tab). The fix that makes a press during a load land is not in this build, and neither is the response-time probe in the Change connected URL list.'
 }
