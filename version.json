@@ -1,8 +1,8 @@
 {
-  'versionCode': 153,
-  'versionName': '1.1.128',
-  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.128/EgyMayorStream-1.1.128.apk',
-  'size': 2615572,
-  'sha256': '6b05ab8e0ed521c320e666b69693e15341199e972d077087b13bd58496038b21',
-  'notes': '1.1.128: the AC3/DTS bug in the release build. Media3 loads its FFmpeg audio renderer by name at runtime and the shrinker had renamed that class, so the renderer was never built and AC3/DTS fell to a platform decoder that cannot decode them. A keep rule fixes it; the packaged APK now carries androidx.media3.decoder.ffmpeg.FfmpegAudioRenderer under its real name, with the AC3, EAC3, DTS, TrueHD, MLP, FLAC and AAC decoders in libffmpegJNI.so for both ABIs. Also: no engine switch without his press - every silent swap now names the player that can play the file and waits.'
+  'versionCode': 154,
+  'versionName': '1.1.129',
+  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.129/EgyMayorStream-1.1.129.apk',
+  'size': 2615769,
+  'sha256': '81ab5f32847c0c095915454e51ce2517c36799429a67ca588a206f4a88208a21',
+  'notes': '1.1.129: the Change connected URL list measures again - probes were skipped whenever the account had credentials, and the login pass that was supposed to cover them is skipped when one ran in the last minute, so every row said not measured; each row now ends in a real time or no answer after 8 s. Speed always starts at 1.00x and only changes when he presses. The speed picker is a compact chip row on a see-through panel instead of a full-width list.'
 }
