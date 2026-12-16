@@ -1,8 +1,8 @@
 {
-  'versionCode': 154,
-  'versionName': '1.1.129',
-  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.129/EgyMayorStream-1.1.129.apk',
-  'size': 2615769,
-  'sha256': '81ab5f32847c0c095915454e51ce2517c36799429a67ca588a206f4a88208a21',
-  'notes': '1.1.129: the Change connected URL list measures again - probes were skipped whenever the account had credentials, and the login pass that was supposed to cover them is skipped when one ran in the last minute, so every row said not measured; each row now ends in a real time or no answer after 8 s. Speed always starts at 1.00x and only changes when he presses. The speed picker is a compact chip row on a see-through panel instead of a full-width list.'
+  'versionCode': 157,
+  'versionName': '1.1.132',
+  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.132/EgyMayorStream-1.1.132.apk',
+  'size': 2615771,
+  'sha256': '6394ac9ae2132c36321821fb99e64e460297f6310e93578398a1fc637e72cc99',
+  'notes': '1.1.132: ten player fixes on Media3. R8 keeps the FFmpeg audio extension by name, LoadControl implements every method 1.8 calls, hardware audio first with MP2 on the platform, a per-file software video fallback, tunneling only for films and series at 1.00x, late frames kept and ABR that steps only seamlessly, AFR matching with no down-switch, decoders released on switch, the preview on the same player and settings, and a buffer cushion with three retries and a short backoff. A stream that opens but never reaches READY now says so in its own words with a Retry, and every player error is one plain sentence.'
 }
