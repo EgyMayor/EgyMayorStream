@@ -1,8 +1,8 @@
 {
-  'versionCode': 150,
-  'versionName': '1.1.125',
-  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.125/EgyMayorStream-1.1.125.apk',
-  'size': 2609939,
-  'sha256': '911d05a5ed0e8a502ef4c0f19f6ab4d59f83e1fcd39783914056eba65249ba93',
-  'notes': '1.1.125: the built-in player is the default for everything - live, movies and series - and Media3 stays in the Player menu as a manual choice. Picking a player while a stream runs now stops, swaps the engine and carries on from the same position in one press. The built-in player says in plain words when a file audio is AC3 or DTS, which it cannot decode, instead of switching engines or playing silent.'
+  'versionCode': 151,
+  'versionName': '1.1.126',
+  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.126/EgyMayorStream-1.1.126.apk',
+  'size': 2610287,
+  'sha256': '154e011e19c8f9d53df8069b88fa8d72afe057238a1502791e2e95453afc509a',
+  'notes': '1.1.126: his engine rule. Live stays on the built-in player. Movies and series run on Media3 with the hardware video decoder first and a real per-file software fallback that keeps the position, and audio prefers hardware with the FFmpeg decoder for AC3 and DTS. The report now names the video decoder that ran and whether it fell back.'
 }
