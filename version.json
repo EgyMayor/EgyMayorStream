@@ -1,8 +1,8 @@
 {
-  'versionCode': 144,
-  'versionName': '1.1.119',
-  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.119/EgyMayorStream-1.1.119.apk',
-  'size': 2609533,
-  'sha256': '147b6427e6be11af2aafca57e9587418d179549b0e3a3309f78948bf4a5bc0a4',
-  'notes': '1.1.119: a refused connection gets one attempt and then the provider answer with its HTTP code, and the player stops - no reopening loop and no silent retry behind a 000/000 bar; the silent player-name chain is gone; Media3 is called Media3 wherever a person reads it; the Player menu says what will run for what is playing and why. The preview-to-full-screen connection handover, the connection counter, the codec matrix and the error-message rewrite are not in this build.'
+  'versionCode': 143,
+  'versionName': '1.1.118',
+  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.118/EgyMayorStream-1.1.118.apk',
+  'size': 2609246,
+  'sha256': '80c1abb8717bea776e60e571a4659bd58618e5b0853167771ef43ed4f11a4c9d',
+  'notes': '1.1.118: the Change connected URL list measures when it opens - a dash until the first answer, the measured time in the row it already occupies, the last measurement kept while a fresh one runs, login timing where the account has credentials, and rows rebuilt only when a result actually changed. The screen-by-screen UX pass is not in this build.'
 }
