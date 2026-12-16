@@ -1,8 +1,8 @@
 {
-  'versionCode': 143,
-  'versionName': '1.1.118',
-  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.118/EgyMayorStream-1.1.118.apk',
-  'size': 2609246,
-  'sha256': '80c1abb8717bea776e60e571a4659bd58618e5b0853167771ef43ed4f11a4c9d',
-  'notes': '1.1.118: the Change connected URL list measures when it opens - a dash until the first answer, the measured time in the row it already occupies, the last measurement kept while a fresh one runs, login timing where the account has credentials, and rows rebuilt only when a result actually changed. The screen-by-screen UX pass is not in this build.'
+  'versionCode': 145,
+  'versionName': '1.1.120',
+  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.120/EgyMayorStream-1.1.120.apk',
+  'size': 2609711,
+  'sha256': 'f74f853ece567e5ed6ba47aa98c87cde538a44e3a54f8f8dc96a10f35824b549',
+  'notes': '1.1.120: fixes the regression 1.1.119 introduced. The player-name fallback is back and visible - one name at a time, the message says which name it is trying, and the app stops only when every name has been refused, with the provider HTTP code on screen. The per-host memory is kept. Nothing else changed from 1.1.119.'
 }
