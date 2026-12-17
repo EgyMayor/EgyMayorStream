@@ -1,8 +1,8 @@
 {
-  "versionCode": 176,
-  "versionName": "1.1.151",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.151/EgyMayorStream-1.1.151.apk",
-  "size": 2566461,
-  "sha256": "8c55e4e2bb45b0877001393ed7ff2c3468b19babab5f855fa60a492385a4f4e2",
-  "notes": "1.1.151: a film or episode whose container is MKV, AVI, TS or M2TS says so on its catalogue row with a Media3 marker, so the player it opens on is never a surprise. Live channels are never marked."
+  "versionCode": 177,
+  "versionName": "1.1.152",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.152/EgyMayorStream-1.1.152.apk",
+  "size": 2566550,
+  "sha256": "552fb755671297e308867f69b1c811a15e42d79cbe122c78a0e732b76440bad9",
+  "notes": "1.1.152: films, series and episodes start on Media3 and live and Quran radio on the built-in player, with that content-type default as the last word; and a live channel no longer breaks going full screen, because the preview freezes its frame, lets go of the connection and the player opens the same address at the live edge instead of handing the stream to a new surface."
 }
