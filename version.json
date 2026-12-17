@@ -1,8 +1,8 @@
 {
-  "versionCode": 170,
-  "versionName": "1.1.145",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.145/EgyMayorStream-1.1.145.apk",
-  "size": 2565220,
-  "sha256": "e8e093c8296cb2a92db55473b6dc619c61a81b0b0e8e67a6e2a360b727537808",
-  "notes": "1.1.145: the bar in three lines (channel, LIVE, response time, clock; resolution, engine, content type; video decoder, audio codec and its decoder with hardware or software), the Buffer button reading only Buffer with real seconds and the automatic explanation in its menu, and the Player menu ticking the engine that is actually running. No playback change."
+  "versionCode": 171,
+  "versionName": "1.1.146",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.146/EgyMayorStream-1.1.146.apk",
+  "size": 2565564,
+  "sha256": "5327b642aebfa28dd78c2ed89a0759f04d1a1b322f7b71a83170988041cc96ae",
+  "notes": "1.1.146: the Buffer menu in plain seconds. Automatic, then 10 to 100 in tens, one number per row, fixed compact rows so it fits one screen without scrolling. The byte budget still caps what can be held, so a row that asks for more says what it will really get at this rate. Nothing else changed."
 }
