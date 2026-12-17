@@ -1,8 +1,8 @@
 {
-  "versionCode": 166,
-  "versionName": "1.1.141",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.141/EgyMayorStream-1.1.141.apk",
-  "size": 2563975,
-  "sha256": "8e15626072816a75d06ccba70176d09234f24df98c96e7dc45fa29e9b94953e7",
-  "notes": "1.1.141: the container is stated, not guessed. Before a stream opens, the player reads its first bytes: a body starting #EXTM3U is played as an HLS playlist, anything else on a live channel as MPEG-TS, and the media item carries that type. Films keep suffix inference with the byte check as fallback. One report line: mime=... from=bytes|suffix host=... Nothing else changed."
+  "versionCode": 168,
+  "versionName": "1.1.143",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.143/EgyMayorStream-1.1.143.apk",
+  "size": 2564255,
+  "sha256": "a41b4f4d15b104d286f27bfcb12510e54a1b4a9f609942c046c0d4e935be11ad",
+  "notes": "1.1.143: more cover for a slow line. On a low-memory box (128 MB heap class) the film buffer was 10 s inside a 16 MB budget, which capped it at 14 s at 9.4 Mbit/s; it is now 20 s with a 32 MB budget and the refill point at two thirds. The overlay says which limit binds: LIMIT LINE, TIME FULL or BUDGET FULL, plus PEAK AHEAD, HELD and LINE < STREAM or LINE >= STREAM. Nothing else changed."
 }
