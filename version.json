@@ -1,8 +1,8 @@
 {
-  "versionCode": 169,
-  "versionName": "1.1.144",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.144/EgyMayorStream-1.1.144.apk",
-  "size": 2564809,
-  "sha256": "eac9063ea718f37e8e4926d61c95293dff6452fdcdcd1e6d3256978d0ad383fb",
-  "notes": "1.1.144: the built-in player says it cannot decode instead of spinning. A frame counts only when the picture size is known; twelve seconds without prepare ends with a message naming the engine and the alternative; HEVC video and AC3/DTS audio are refused the moment the tracks are known; and a buffering notice can no longer overwrite a cannot-decode message. Media3, surfaces and buffers untouched."
+  "versionCode": 170,
+  "versionName": "1.1.145",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.145/EgyMayorStream-1.1.145.apk",
+  "size": 2565220,
+  "sha256": "e8e093c8296cb2a92db55473b6dc619c61a81b0b0e8e67a6e2a360b727537808",
+  "notes": "1.1.145: the bar in three lines (channel, LIVE, response time, clock; resolution, engine, content type; video decoder, audio codec and its decoder with hardware or software), the Buffer button reading only Buffer with real seconds and the automatic explanation in its menu, and the Player menu ticking the engine that is actually running. No playback change."
 }
