@@ -1,8 +1,8 @@
 {
-  "versionCode": 174,
-  "versionName": "1.1.149",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.149/EgyMayorStream-1.1.149.apk",
-  "size": 2565982,
-  "sha256": "a38818e7c80494bbc64bec946e8184ac1ccb6ab746deede0e6daf08321bc1a75",
-  "notes": "1.1.149: films and series stop opening on the built-in player. Order is now his global choice, his per-type choice from the Player menu, the content-type default (films and series Media3, live built-in), then what last worked on that server. Playing a stream no longer writes a per-type choice, and the old automatic values are cleared once on the first run after the update."
+  "versionCode": 175,
+  "versionName": "1.1.150",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.150/EgyMayorStream-1.1.150.apk",
+  "size": 2566342,
+  "sha256": "0f3e33ac31157a2c0f55156ac88482e5e9176b10ebcd747c333986941874fefb",
+  "notes": "1.1.150: the preload opens a second connection only on a host that has proved it serves two at once, and is skipped and logged otherwise; the no-sound claim needs a missing audio decoder, so a playing stream is never restarted on a guess; and the engine migration ignores old per-type values instead of deleting them, so every setting he made stays."
 }
