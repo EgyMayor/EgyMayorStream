@@ -1,8 +1,8 @@
 {
-  "versionCode": 177,
-  "versionName": "1.1.152",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.152/EgyMayorStream-1.1.152.apk",
-  "size": 2566550,
-  "sha256": "552fb755671297e308867f69b1c811a15e42d79cbe122c78a0e732b76440bad9",
-  "notes": "1.1.152: films, series and episodes start on Media3 and live and Quran radio on the built-in player, with that content-type default as the last word; and a live channel no longer breaks going full screen, because the preview freezes its frame, lets go of the connection and the player opens the same address at the live edge instead of handing the stream to a new surface."
+  "versionCode": 179,
+  "versionName": "1.1.154",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.154/EgyMayorStream-1.1.154.apk",
+  "size": 2566714,
+  "sha256": "976748027e66d35bab135d062adf02e7dee1b22bc6163c646e680fbc34714ef3",
+  "notes": "1.1.154: a faster launch. The Quran screen is built on first use instead of during launch, and the update check waits until the list is up instead of competing with the catalogue's own requests. Nothing in the player, buffer, engines, surface or error paths was touched."
 }
