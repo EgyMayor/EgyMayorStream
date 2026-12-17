@@ -1,8 +1,8 @@
 {
-  'versionCode': 163,
-  'versionName': '1.1.138',
-  'apkUrl': 'https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.138/EgyMayorStream-1.1.138.apk',
-  'size': 3054436,
-  'sha256': '51f6550f8bd350720189aff22bd127919d3fbaae6352dda23f11e33546bc38f6',
-  'notes': '1.1.138: Media3 draws into the same surface the built-in player uses instead of making its own. The player screen owns one SurfaceView and hands it to whichever engine runs, the outgoing engine releases it before the incoming one binds (a rule enforced in code and proved by a test), and every engine start writes a report line naming the engine, the surface identity, whether it was valid at bind time and the view size. The corner preview keeps its own surface and hands its engine over when expanded. Media3 stays at 1.11.1, same FFmpeg decoder, same buffer numbers.'
+  "versionCode": 163,
+  "versionName": "1.1.138",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.138/EgyMayorStream-1.1.138.apk",
+  "size": 3054436,
+  "sha256": "51f6550f8bd350720189aff22bd127919d3fbaae6352dda23f11e33546bc38f6",
+  "notes": "1.1.138: Media3 draws into the same surface the built-in player uses instead of making its own. The player screen owns one SurfaceView and hands it to whichever engine runs, the outgoing engine releases it before the incoming one binds (a rule enforced in code and proved by a test), and every engine start writes a report line naming the engine, the surface identity, whether it was valid at bind time and the view size. The corner preview keeps its own surface and hands its engine over when expanded. Media3 stays at 1.11.1, same FFmpeg decoder, same buffer numbers."
 }
