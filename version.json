@@ -1,8 +1,8 @@
 {
-  "versionCode": 172,
-  "versionName": "1.1.147",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.147/EgyMayorStream-1.1.147.apk",
-  "size": 2565803,
-  "sha256": "458faae00b3fcbbd80071fd22cc00f4504ee873c494fcb06457d24bacfe85b05",
-  "notes": "1.1.147: the engine is chosen before the stream starts from facts already held - his manual choice first, then the engine that last worked for this channel or server, then the container (MKV, AVI and TS films are not started on the built-in player on Auto). No new connection: the container check is the same single ranged read the pre-check already makes, and the panel shows READS. A hand-picked engine still wins on any channel."
+  "versionCode": 173,
+  "versionName": "1.1.148",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.148/EgyMayorStream-1.1.148.apk",
+  "size": 2565992,
+  "sha256": "3cee086b7ab50c4e5933c8289319b0caa559971ad908db0cee880131dff19d70",
+  "notes": "1.1.148: Cancel closes the request that is on the wire, probe and container read alike, instead of leaving it to time out. The server check is shorter: 2.5 s connect and 3 s for the first byte per player name, and it stops at the first name when nothing answers, so a dead host costs about 6 s and a server refusing all three names about 16 s instead of 36."
 }
