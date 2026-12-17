@@ -1,8 +1,8 @@
 {
-  "versionCode": 171,
-  "versionName": "1.1.146",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.146/EgyMayorStream-1.1.146.apk",
-  "size": 2565564,
-  "sha256": "5327b642aebfa28dd78c2ed89a0759f04d1a1b322f7b71a83170988041cc96ae",
-  "notes": "1.1.146: the Buffer menu in plain seconds. Automatic, then 10 to 100 in tens, one number per row, fixed compact rows so it fits one screen without scrolling. The byte budget still caps what can be held, so a row that asks for more says what it will really get at this rate. Nothing else changed."
+  "versionCode": 172,
+  "versionName": "1.1.147",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.147/EgyMayorStream-1.1.147.apk",
+  "size": 2565803,
+  "sha256": "458faae00b3fcbbd80071fd22cc00f4504ee873c494fcb06457d24bacfe85b05",
+  "notes": "1.1.147: the engine is chosen before the stream starts from facts already held - his manual choice first, then the engine that last worked for this channel or server, then the container (MKV, AVI and TS films are not started on the built-in player on Auto). No new connection: the container check is the same single ranged read the pre-check already makes, and the panel shows READS. A hand-picked engine still wins on any channel."
 }
