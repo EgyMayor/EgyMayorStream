@@ -1,8 +1,8 @@
 {
-  "versionCode": 179,
-  "versionName": "1.1.154",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.154/EgyMayorStream-1.1.154.apk",
-  "size": 2566714,
-  "sha256": "976748027e66d35bab135d062adf02e7dee1b22bc6163c646e680fbc34714ef3",
-  "notes": "1.1.154: a faster launch. The Quran screen is built on first use instead of during launch, and the update check waits until the list is up instead of competing with the catalogue's own requests. Nothing in the player, buffer, engines, surface or error paths was touched."
+  "versionCode": 180,
+  "versionName": "1.1.155",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.155/EgyMayorStream-1.1.155.apk",
+  "size": 2567048,
+  "sha256": "3637ca6c702cf5733ad17987b058c06634036679d9984b8577c6086758707642",
+  "notes": "1.1.155: a scroll that does not rebuild what has not changed. A row bound again no longer builds its text, reads its history keys four times or rewrites its text size and ellipsize; all of that is made once per item and reused, and anything that can change (watch progress, a favourite, a text size, the account) still updates on the rebind. Playback untouched."
 }
