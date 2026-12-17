@@ -1,8 +1,8 @@
 {
-  "versionCode": 173,
-  "versionName": "1.1.148",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.148/EgyMayorStream-1.1.148.apk",
-  "size": 2565992,
-  "sha256": "3cee086b7ab50c4e5933c8289319b0caa559971ad908db0cee880131dff19d70",
-  "notes": "1.1.148: Cancel closes the request that is on the wire, probe and container read alike, instead of leaving it to time out. The server check is shorter: 2.5 s connect and 3 s for the first byte per player name, and it stops at the first name when nothing answers, so a dead host costs about 6 s and a server refusing all three names about 16 s instead of 36."
+  "versionCode": 174,
+  "versionName": "1.1.149",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.149/EgyMayorStream-1.1.149.apk",
+  "size": 2565982,
+  "sha256": "a38818e7c80494bbc64bec946e8184ac1ccb6ab746deede0e6daf08321bc1a75",
+  "notes": "1.1.149: films and series stop opening on the built-in player. Order is now his global choice, his per-type choice from the Player menu, the content-type default (films and series Media3, live built-in), then what last worked on that server. Playing a stream no longer writes a per-type choice, and the old automatic values are cleared once on the first run after the update."
 }
