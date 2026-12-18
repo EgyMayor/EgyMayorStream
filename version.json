@@ -1,8 +1,8 @@
 {
-  "versionCode": 189,
-  "versionName": "1.1.164",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.164/EgyMayorStream-1.1.164.apk",
-  "size": 2570401,
-  "sha256": "a73aeb4b53ee63ac81c69b53ac13d13a2c603d98a3e063329e39fc59bda5781c",
-  "notes": "1.1.164: the INFO panel shows the zap split - the container read, the engine, the connect, the first frame and the total, in milliseconds. Open one live channel and one film, press INFO, and the two ZAP lines are the numbers to send back."
+  "versionCode": 190,
+  "versionName": "1.1.165",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.165/EgyMayorStream-1.1.165.apk",
+  "size": 2570677,
+  "sha256": "4df9044f522a92c683a06848cb38c71ae0773229862978280c502d7bc3c8ddd7",
+  "notes": "1.1.165: the List control lists every container with Auto at the top - TS, M3U8, MP4, MKV, M4V, MOV, FLV, AVI, WEBM, M2TS. A pick made before this update keeps its meaning."
 }
