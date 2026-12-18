@@ -1,8 +1,8 @@
 {
-  "versionCode": 185,
-  "versionName": "1.1.160",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.160/EgyMayorStream-1.1.160.apk",
-  "size": 2569660,
-  "sha256": "6dbbade04afb18c26c7532031a6549580fd1361f17201a95499ec8726ad25fc9",
-  "notes": "1.1.160: the player you pick sticks - your per-kind pick is consulted before an old 'for everything' value, so movies, series and Quran stay on Media3. A mouse click on the screen shows and hides the controls instead of opening the Player menu."
+  "versionCode": 186,
+  "versionName": "1.1.161",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.161/EgyMayorStream-1.1.161.apk",
+  "size": 2569714,
+  "sha256": "60909c84d08b953e0cc9a52a576f4cdfaa9ee2ec44edeb1ac5b19ad563c1dae4",
+  "notes": "1.1.161: the zap is fast again. The container read now stops as soon as it has enough to decide, so a panel that pauses after its first bytes can no longer hold the start."
 }
