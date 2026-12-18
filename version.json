@@ -1,8 +1,8 @@
 {
-  "versionCode": 190,
-  "versionName": "1.1.165",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.165/EgyMayorStream-1.1.165.apk",
-  "size": 2570677,
-  "sha256": "4df9044f522a92c683a06848cb38c71ae0773229862978280c502d7bc3c8ddd7",
-  "notes": "1.1.165: the List control lists every container with Auto at the top - TS, M3U8, MP4, MKV, M4V, MOV, FLV, AVI, WEBM, M2TS. A pick made before this update keeps its meaning."
+  "versionCode": 191,
+  "versionName": "1.1.166",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.166/EgyMayorStream-1.1.166.apk",
+  "size": 2570994,
+  "sha256": "ccfde0dcaba382c3b01f7e4c68c6bdfd7104d562b96133f9e3c071754e866a20",
+  "notes": "1.1.166: the buffer line in INFO keeps learned, effective and buffered apart, and names which limit is binding: the memory budget, the cushion, or a line still filling."
 }
