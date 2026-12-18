@@ -1,8 +1,8 @@
 {
-  "versionCode": 182,
-  "versionName": "1.1.157",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.157/EgyMayorStream-1.1.157.apk",
-  "size": 2567362,
-  "sha256": "999e35d0c6d5608cc970d3c0894feb046f0f5fb75f9e2428ad827c68f831948b",
-  "notes": "1.1.157: selecting a row no longer scrolls the list, and the highlight stays on the right row. The row you are on is not pulled to the top on a return from the player, after marking a favourite, on a view switch, or on Back into the categories, seasons or episodes. Playback untouched."
+  "versionCode": 183,
+  "versionName": "1.1.158",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.158/EgyMayorStream-1.1.158.apk",
+  "size": 2567498,
+  "sha256": "14a17dd871e6853723a18803430eef2cf887a9b5b033324bf279ba97f459883b",
+  "notes": "1.1.158: the volume boost you set on a quiet channel is remembered for that channel and comes back when you open it again. Per channel only, nothing else in the audio path changed."
 }
