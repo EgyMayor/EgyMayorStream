@@ -1,8 +1,8 @@
 {
-  "versionCode": 183,
-  "versionName": "1.1.158",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.158/EgyMayorStream-1.1.158.apk",
-  "size": 2567498,
-  "sha256": "14a17dd871e6853723a18803430eef2cf887a9b5b033324bf279ba97f459883b",
-  "notes": "1.1.158: the volume boost you set on a quiet channel is remembered for that channel and comes back when you open it again. Per channel only, nothing else in the audio path changed."
+  "versionCode": 184,
+  "versionName": "1.1.159",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.159/EgyMayorStream-1.1.159.apk",
+  "size": 2569725,
+  "sha256": "860d1e6e1149676af839d874240e4645c25a5b910a38a281a962740fe4637f37",
+  "notes": "1.1.159: the preview handover keeps a picture instead of a black screen, the false 'not drawing a picture' line is gone and comes down when a frame arrives, a mouse click on empty space shows the controls instead of opening the Player menu, and the container read names the codecs so the app can say when the chosen player cannot decode the stream."
 }
