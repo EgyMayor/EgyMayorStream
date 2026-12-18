@@ -1,8 +1,8 @@
 {
-  "versionCode": 188,
-  "versionName": "1.1.163",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.163/EgyMayorStream-1.1.163.apk",
-  "size": 2570072,
-  "sha256": "394ccc4a41bf47cc1777b786841389f8be8db8e12b3e15754bf94210228b5c6f",
-  "notes": "1.1.163: one player. Expanding the preview carries the same engine and the same connection into the full screen instead of opening a second one, with a fallback to today's reconnect on a box that refuses the surface swap."
+  "versionCode": 189,
+  "versionName": "1.1.164",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.164/EgyMayorStream-1.1.164.apk",
+  "size": 2570401,
+  "sha256": "a73aeb4b53ee63ac81c69b53ac13d13a2c603d98a3e063329e39fc59bda5781c",
+  "notes": "1.1.164: the INFO panel shows the zap split - the container read, the engine, the connect, the first frame and the total, in milliseconds. Open one live channel and one film, press INFO, and the two ZAP lines are the numbers to send back."
 }
