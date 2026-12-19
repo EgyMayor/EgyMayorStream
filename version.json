@@ -1,8 +1,8 @@
 {
-  "versionCode": 191,
-  "versionName": "1.1.166",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.166/EgyMayorStream-1.1.166.apk",
-  "size": 2570994,
-  "sha256": "ccfde0dcaba382c3b01f7e4c68c6bdfd7104d562b96133f9e3c071754e866a20",
-  "notes": "1.1.166: the buffer line in INFO keeps learned, effective and buffered apart, and names which limit is binding: the memory budget, the cushion, or a line still filling."
+  "versionCode": 192,
+  "versionName": "1.1.167",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.167/EgyMayorStream-1.1.167.apk",
+  "size": 2571061,
+  "sha256": "04e817f4097bcec12bd2c95b004361e98aeeace5910ec3b20dbedefa2d01babb",
+  "notes": "1.1.167: the picture no longer waits for the cushion. The start threshold is never learned upward and is capped under a second, so a decodable first frame is drawn as soon as it arrives."
 }
