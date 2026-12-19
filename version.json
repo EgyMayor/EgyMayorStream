@@ -1,8 +1,8 @@
 {
- "versionCode": 209,
- "versionName": "1.1.184",
- "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.184/EgyMayorStream-1.1.184.apk",
- "size": 2581774,
- "sha256": "2d12e3a6cd046b857094430e70208f7239e2f633cd81bd2f151a3472b2310df0",
- "notes": "1.1.184: expanding the corner preview copies its last drawn frame and now waits for that copy before the preview surface is released, so there is no moment with neither the preview nor the frame on screen - the black frames his recording caught are closed. Everything else is 1.1.183: the ZAP line's phases before the stream, live on the TS address, HDMI modes on the DISPLAY line, and the not-drawing warning tied to the picture mark."
+ "versionCode": 210,
+ "versionName": "1.1.185",
+ "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.185/EgyMayorStream-1.1.185.apk",
+ "size": 4909444,
+ "sha256": "46831c6322a0225d24c2bb5bcf8159571561004a5f2dc118b7c82a1b42c62076",
+ "notes": "1.1.185: an address in the connected URL dialog is only ever shown as working when the account's own login proved it - a refusal reads failed, an account with no credentials reads 'not checked, no login yet' and shows no time, and stored host answers are dropped on load. A live channel's cushion now has a floor from the height the panel states (8 s below 720p, 12 s at 720p, 15 s at 1080p, 20 s at 4K, capped 6-30 s), under what the channel has proved and under the memory cap. This build is not shrunk: R8 could not finish in the build window, so the APK is about twice its usual size; the next build returns to the shrunk one."
 }
