@@ -1,8 +1,8 @@
 {
- "versionCode": 212,
- "versionName": "1.1.187",
- "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.187/EgyMayorStream-1.1.187.apk",
- "size": 4909792,
- "sha256": "6b3893a99e11833b807a0358742fa3457fb8e90612c82c6049d0e167110c7141",
- "notes": "1.1.187: the app's own byte source serves a forward skip instead of failing on it, which is what had switched it off for his host; the failure keeps the player's error code so the INFO line says what failed; and a start or a reopen marks itself in progress so the stall watchdog cannot reopen on top of a reopen that is already running. Still not shrunk (R8 does not finish in the build window); the load control has no lever on the built-in player, which is what live runs on."
+ "versionCode": 213,
+ "versionName": "1.1.188",
+ "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.188/EgyMayorStream-1.1.188.apk",
+ "size": 4909820,
+ "sha256": "31c1cd033476d2db81d8bc3729e8beb3fb25c77bbbd36051330cbce20ee89db4",
+ "notes": "1.1.188: the byte source's 64 MB bound is now a roll of the connection instead of an end of stream - past the bound it closes the request and opens a new one for a fresh live edge, keeping the byte count monotonic, so a long channel is never told the stream has finished. Unchanged from 1.1.187: the forward-skip fix, the failure reason on the INFO line, and one reopen at a time. Still not shrunk."
 }
