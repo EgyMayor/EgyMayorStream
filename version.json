@@ -1,8 +1,8 @@
 {
-  "versionCode": 205,
-  "versionName": "1.1.180",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.180/EgyMayorStream-1.1.180.apk",
-  "size": 2576229,
-  "sha256": "ea095d10dbc2c7f525954cf87a5f4f6f58b748ddb1d2b03376c36bd2cb1544c5",
-  "notes": "1.1.180: for live channels the built-in player is fed by our own bounded source, so the wait before it prepares is ours. Films, playlists and older boxes keep the direct address; a channel that fails through the source puts that box back on it for good."
+ "versionCode": 206,
+ "versionName": "1.1.181",
+ "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.181/EgyMayorStream-1.1.181.apk",
+ "size": 2578289,
+ "sha256": "da6cb1533bc2672f34f3a2297d342fcb8ec5ca1873d425a07ab43b815b6af02f",
+ "notes": "1.1.181: the ZAP line opens with the first picture actually drawn, counted from his press; the INFO panel carries the full field list with the path that served the stream on its first line; the connected URL dialog shows each address's answer time in milliseconds, fastest first, and 'failed' when one does not answer; one message slot so the refusal, the stall and the not-drawing lines cannot stack; the container is read from the first bytes for MP4, QuickTime, Matroska, WebM, FLV, AVI and OGG."
 }
