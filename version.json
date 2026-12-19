@@ -1,8 +1,8 @@
 {
-  "versionCode": 192,
-  "versionName": "1.1.167",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.167/EgyMayorStream-1.1.167.apk",
-  "size": 2571061,
-  "sha256": "04e817f4097bcec12bd2c95b004361e98aeeace5910ec3b20dbedefa2d01babb",
-  "notes": "1.1.167: the picture no longer waits for the cushion. The start threshold is never learned upward and is capped under a second, so a decodable first frame is drawn as soon as it arrives."
+  "versionCode": 193,
+  "versionName": "1.1.168",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.168/EgyMayorStream-1.1.168.apk",
+  "size": 2571049,
+  "sha256": "e492b4149f57b71af621524327f2fbe99abb00696558ed26b57e1e63ce3f9586",
+  "notes": "1.1.168: the built-in player goes back to the old path - the preview freezes and stops and the player opens the channel itself, so expanding a live channel costs a reconnect instead of a broken screen."
 }
