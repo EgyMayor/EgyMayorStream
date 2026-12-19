@@ -1,8 +1,8 @@
 {
-  "versionCode": 201,
-  "versionName": "1.1.176",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.176/EgyMayorStream-1.1.176.apk",
-  "size": 2573337,
-  "sha256": "9bafaac46e2287fbd0e9937fc4cb0b519b93ef81513ae95a1fcc4aa5abb9824a",
-  "notes": "1.1.176: two trials for the live start - the built-in player asks for a range from the first byte (learned per server, falls back to a plain read), and the app sends its own name as the user agent."
+  "versionCode": 202,
+  "versionName": "1.1.177",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.177/EgyMayorStream-1.1.177.apk",
+  "size": 2573410,
+  "sha256": "7a471a55207d27dace939e540ec12d3ce879e2451d5ca7d5c791c66508dad1b4",
+  "notes": "1.1.177: switching sections always ends the preview you are leaving, on both the fresh and the cached path."
 }
