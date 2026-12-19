@@ -1,8 +1,8 @@
 {
- "versionCode": 211,
- "versionName": "1.1.186",
- "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.186/EgyMayorStream-1.1.186.apk",
- "size": 4909519,
- "sha256": "80221ad08b0ecf7481cdcba0eaeb91ad87bf0387b99ea241df31c60ecec96a23",
- "notes": "1.1.186: the watch history, live history, last-episode record and report line no longer run between the address arriving and the engine starting - they run after the engine is asked to start, which is where the 4.9 seconds his panel named between ask and engine were spent. Also from 1.1.185: an address is only shown as working when the account's own login proved it, and a live channel's cushion has a floor from the panel's stated height. This build is not shrunk; the next one returns to the shrunk APK."
+ "versionCode": 212,
+ "versionName": "1.1.187",
+ "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.187/EgyMayorStream-1.1.187.apk",
+ "size": 4909792,
+ "sha256": "6b3893a99e11833b807a0358742fa3457fb8e90612c82c6049d0e167110c7141",
+ "notes": "1.1.187: the app's own byte source serves a forward skip instead of failing on it, which is what had switched it off for his host; the failure keeps the player's error code so the INFO line says what failed; and a start or a reopen marks itself in progress so the stall watchdog cannot reopen on top of a reopen that is already running. Still not shrunk (R8 does not finish in the build window); the load control has no lever on the built-in player, which is what live runs on."
 }
