@@ -1,8 +1,8 @@
 {
- "versionCode": 226,
- "versionName": "1.1.201",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.201.apk",
- "size": 4917207,
- "sha256": "395b9ba47cbf4019c983ae2bc27d1bb99e52c5bde6b5fc829a68567ca61d88ff",
- "notes": "1.1.201: changing the speed no longer reconnects. It used to reopen the stream when the picture was being handed straight to the display path (tunneling), and that reopen is what you saw; speed now applies to the player that is already playing, on both players, with no reload and no loss of position. To make that possible tunneling stays off for films. Also on the panel: a LOADER line with the bytes the player read and the bytes it threw away since the last seek, and where the last seek went and whether it was reached - numbers only, they change nothing about how anything plays. Your accounts, favourites and settings are kept."
+ "versionCode": 227,
+ "versionName": "1.1.202",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.202.apk",
+ "size": 4917618,
+ "sha256": "ab4af6a2d260b4b360ad54001ef082e01d7067aeb468f1d59498f09654a5dc02",
+ "notes": "1.1.202: the address check now uses the password your login actually uses. On an account you are editing, the password field is deliberately left empty (\"leave empty to keep the saved one\"), and the check read that empty field and decided the account had no password - so it made no request at all and every address said \"not checked, no login yet\". Both the login and the check now read the same answer, so the list measures with the saved password and shows real verdicts. Nothing else changed. Your accounts, favourites and settings are kept."
 }
