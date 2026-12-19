@@ -1,8 +1,8 @@
 {
- "versionCode": 224,
- "versionName": "1.1.199",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.199.apk",
- "size": 4916978,
- "sha256": "b53fa77535bce2bd55dcacc30a1e06adc20ffad479759ad8c75878e54b5b26e5",
- "notes": "1.1.199: the channel list is back to the way it was in 1.1.197 - open a category and the list is yours to move in, exactly as before. Everything from 1.1.198 is still in this build except that list change: the feed still reads ahead into a buffer sized in seconds (about 20 s at the measured rate, 1 to 4 MB), the player is served from that buffer, and the FEED line still shows what the reader pulled, what the player took and how full the buffer is. Your accounts, favourites and settings are kept."
+ "versionCode": 225,
+ "versionName": "1.1.200",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.200.apk",
+ "size": 4917066,
+ "sha256": "db8cd73dd31e9faa908207b172e26451d4d2ef5a6e9bd577cc8bbba7a677c465",
+ "notes": "1.1.200: the button bar is exactly as it was in 1.1.199 - one row, in its own scroller, nothing moved. Three things changed. The speed picker is the vertical list again instead of a row of chips drawn over the transport row, so the two can no longer overlap, and no other picker on the player can draw into that strip while it is open. The play/pause mark is now centred in the picture instead of the screen, and the note line (Loading, Buffering, an error) sits above it with a gap, so the two never cover each other on any picture shape. Your accounts, favourites and settings are kept."
 }
