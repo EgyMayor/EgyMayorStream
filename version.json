@@ -1,8 +1,8 @@
 {
- "versionCode": 208,
- "versionName": "1.1.183",
- "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.183/EgyMayorStream-1.1.183.apk",
- "size": 2581395,
- "sha256": "9b3cdca451b632d397b0561b8f6ffb7f878cad2c4ec1ac865b51b66d4ba3a8a5",
- "notes": "1.1.183: the ZAP line prints the wait before the stream in phases (press to screen, screen to address, the address ask, ask to engine) so a slow zap is readable; live channels start on the TS address and fall back to the playlist, which puts them back on our own byte source; the DISPLAY line asks the HDMI layer what modes it exposes; and the not-drawing warning shares its proof with the picture mark, so a playing channel can never carry it."
+ "versionCode": 209,
+ "versionName": "1.1.184",
+ "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.184/EgyMayorStream-1.1.184.apk",
+ "size": 2581774,
+ "sha256": "2d12e3a6cd046b857094430e70208f7239e2f633cd81bd2f151a3472b2310df0",
+ "notes": "1.1.184: expanding the corner preview copies its last drawn frame and now waits for that copy before the preview surface is released, so there is no moment with neither the preview nor the frame on screen - the black frames his recording caught are closed. Everything else is 1.1.183: the ZAP line's phases before the stream, live on the TS address, HDMI modes on the DISPLAY line, and the not-drawing warning tied to the picture mark."
 }
