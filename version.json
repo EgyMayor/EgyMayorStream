@@ -1,7 +1,7 @@
 {
  "versionCode": 216,
  "versionName": "1.1.191",
- "apkUrl": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/old-apks/EgyMayorStream-1.1.191.apk",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.191.apk",
  "size": 4910260,
  "sha256": "98f349f6f399ebfbb86083dfd0597240b082404e94aa1610c5d6ea563c06a92e",
  "notes": "1.1.191: the expand asks the engine before it draws anything. The expand path carried 5824 ms between the address and the engine while the same block on the channel tap carried 9 ms; the fresh-start branch was building and laying out the whole control overlay, and reading a saved position it then discarded for a live channel, before it asked the engine to start. The engine is asked first now and the overlay and the bookkeeping follow on the next turn of the main thread. The ZAP line splits the wait into 'ask to pick' and 'pick to engine'. Carries 1.1.189 (catalogue off the UI thread, update check after the first screen, report never opens itself) and 1.1.190. This apk is served from the repository because the release-asset upload is refusing files. Still not shrunk."
