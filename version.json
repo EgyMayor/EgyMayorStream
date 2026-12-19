@@ -1,8 +1,8 @@
 {
-  "versionCode": 204,
-  "versionName": "1.1.179",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.179/EgyMayorStream-1.1.179.apk",
-  "size": 2575238,
-  "sha256": "25d7f40360ca1a40286b00ed21a0265ac3dbb0471468b46f43d504cfe2e2178d",
-  "notes": "1.1.179: the INFO panel shows the heap, whether this box counts as low RAM, how many attempts this stream took, and the exact user agent the server sees."
+  "versionCode": 205,
+  "versionName": "1.1.180",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.180/EgyMayorStream-1.1.180.apk",
+  "size": 2576229,
+  "sha256": "ea095d10dbc2c7f525954cf87a5f4f6f58b748ddb1d2b03376c36bd2cb1544c5",
+  "notes": "1.1.180: for live channels the built-in player is fed by our own bounded source, so the wait before it prepares is ours. Films, playlists and older boxes keep the direct address; a channel that fails through the source puts that box back on it for good."
 }
