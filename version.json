@@ -1,8 +1,8 @@
 {
- "versionCode": 218,
- "versionName": "1.1.193",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.193.apk",
- "size": 4911780,
- "sha256": "6a5fa3c5b05763798e2abe666b888b025c997962d41724dbf33f706dc5bb1298",
- "notes": "1.1.193: an error the player will not name no longer costs this server the fast path on the first occurrence. MEDIA_ERROR_UNKNOWN (1 / -2147483648) now has to happen twice before our own byte supply is turned off for that server, and when it does, the reason records what the supply was doing at that moment: bytes served, the position the player asked for, how long since the last byte, the arrival rate, and whether the connection had just rolled. A named error still turns it off at once. Nothing about the stream, the address or the player engine changed."
+ "versionCode": 219,
+ "versionName": "1.1.194",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.194.apk",
+ "size": 4912723,
+ "sha256": "6e1f0314096e41ade2499416c4791a15d0ab10e5075dcf342145aaa1a709aed5",
+ "notes": "1.1.194: the long watch is fixed. Our byte supply was using the same counter for the stream position and for its 64 MB budget, so at the cap every read asked for zero bytes and zero bytes is end of stream - the channel died for good at exactly 64 MB, which is the 546 s you watched. The budget is per connection now, a reopen builds a fresh source that takes over the position, and the panel says what the last source was doing and which attempt is running instead of 'SOURCE ?'. Also: a picture is no longer held behind a hidden surface until the 3 s fallback; the bytes figure is split into dns, connect, request and first byte; the ZAP line is two lines at the full panel width; and a server turned off by an old build is cleared on the first launch of a new version. Your accounts, favourites and settings are kept."
 }
