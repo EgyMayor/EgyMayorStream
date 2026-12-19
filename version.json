@@ -1,8 +1,8 @@
 {
-  "versionCode": 193,
-  "versionName": "1.1.168",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.168/EgyMayorStream-1.1.168.apk",
-  "size": 2571049,
-  "sha256": "e492b4149f57b71af621524327f2fbe99abb00696558ed26b57e1e63ce3f9586",
-  "notes": "1.1.168: the built-in player goes back to the old path - the preview freezes and stops and the player opens the channel itself, so expanding a live channel costs a reconnect instead of a broken screen."
+  "versionCode": 194,
+  "versionName": "1.1.169",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.169/EgyMayorStream-1.1.169.apk",
+  "size": 2571042,
+  "sha256": "5d46f3763a65cd5bdf707c265e6fa7e14abb9f72966d34272c1dea08d6deb040",
+  "notes": "1.1.169: the blocking update screen, and the same block in the login screen, now show the size next to the required version, from the manifest field the check already fetches."
 }
