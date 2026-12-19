@@ -1,8 +1,8 @@
 {
- "versionCode": 206,
- "versionName": "1.1.181",
- "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.181/EgyMayorStream-1.1.181.apk",
- "size": 2578289,
- "sha256": "da6cb1533bc2672f34f3a2297d342fcb8ec5ca1873d425a07ab43b815b6af02f",
- "notes": "1.1.181: the ZAP line opens with the first picture actually drawn, counted from his press; the INFO panel carries the full field list with the path that served the stream on its first line; the connected URL dialog shows each address's answer time in milliseconds, fastest first, and 'failed' when one does not answer; one message slot so the refusal, the stall and the not-drawing lines cannot stack; the container is read from the first bytes for MP4, QuickTime, Matroska, WebM, FLV, AVI and OGG."
+ "versionCode": 207,
+ "versionName": "1.1.182",
+ "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.182/EgyMayorStream-1.1.182.apk",
+ "size": 2580674,
+ "sha256": "39e9607421d22f1365b5c12c62a28901e847df9be9f25cdf25cf05efd731aa1d",
+ "notes": "1.1.182: the app asks the box for the highest display mode it offers, chosen by the stream's rate and never below the mode the box is in, and puts it back on AUTO when the player closes; expanding the preview carries the preview's last drawn frame into the player and swaps it out on the first rendered frame, so the cut is never black; level match across channels on the audio session, on by default with one switch, with a ramp and a plain statement when the box refuses the effect; the app's own byte supply is per host and reversible again, with the reason on the INFO line; and INFO prints the display modes the box offers against the one the app asked for."
 }
