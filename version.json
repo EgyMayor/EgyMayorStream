@@ -1,8 +1,8 @@
 {
-  "versionCode": 195,
-  "versionName": "1.1.170",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.170/EgyMayorStream-1.1.170.apk",
-  "size": 2571132,
-  "sha256": "4de64dc3cafbf37a1bbe76e127766b72a645b050d7822025458dcc56da4b25c9",
-  "notes": "1.1.170: the stream is asked for before the controls are built - the side panel is built while the channel connects - and the ZAP line now measures from the screen being created."
+  "versionCode": 196,
+  "versionName": "1.1.171",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.171/EgyMayorStream-1.1.171.apk",
+  "size": 2571381,
+  "sha256": "2ae595a94469f1f3c26f306df3bd37328df937be97979e02d09ca2a34013935f",
+  "notes": "1.1.171: the ZAP total freezes at the first frame, and the line now splits waiting for data (bytes) from waiting for the decoder (frame)."
 }
