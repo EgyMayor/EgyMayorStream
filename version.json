@@ -1,8 +1,8 @@
 {
-  "versionCode": 199,
-  "versionName": "1.1.174",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.174/EgyMayorStream-1.1.174.apk",
-  "size": 2572482,
-  "sha256": "9562503393a085b29812e4a38b3c1b119b9e88d4b61a5d874a90ab2129bf4d00",
-  "notes": "1.1.174: the next live channel is already prepared when you press it, on servers that carry two connections and on a box that has never lost a channel to it. If one is ever lost, prepared players turn off for that box permanently."
+  "versionCode": 200,
+  "versionName": "1.1.175",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.175/EgyMayorStream-1.1.175.apk",
+  "size": 2573109,
+  "sha256": "51e0ecd93b75681ea117444f5da839284a47c4dcb5807ba3db217d2f62d38614",
+  "notes": "1.1.175: a live channel no longer waits for the container read before it starts. The read now runs after the picture, as advice. Films are unchanged."
 }
