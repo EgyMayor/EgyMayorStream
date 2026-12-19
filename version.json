@@ -1,8 +1,8 @@
 {
- "versionCode": 210,
- "versionName": "1.1.185",
- "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.185/EgyMayorStream-1.1.185.apk",
- "size": 4909444,
- "sha256": "46831c6322a0225d24c2bb5bcf8159571561004a5f2dc118b7c82a1b42c62076",
- "notes": "1.1.185: an address in the connected URL dialog is only ever shown as working when the account's own login proved it - a refusal reads failed, an account with no credentials reads 'not checked, no login yet' and shows no time, and stored host answers are dropped on load. A live channel's cushion now has a floor from the height the panel states (8 s below 720p, 12 s at 720p, 15 s at 1080p, 20 s at 4K, capped 6-30 s), under what the channel has proved and under the memory cap. This build is not shrunk: R8 could not finish in the build window, so the APK is about twice its usual size; the next build returns to the shrunk one."
+ "versionCode": 211,
+ "versionName": "1.1.186",
+ "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.186/EgyMayorStream-1.1.186.apk",
+ "size": 4909519,
+ "sha256": "80221ad08b0ecf7481cdcba0eaeb91ad87bf0387b99ea241df31c60ecec96a23",
+ "notes": "1.1.186: the watch history, live history, last-episode record and report line no longer run between the address arriving and the engine starting - they run after the engine is asked to start, which is where the 4.9 seconds his panel named between ask and engine were spent. Also from 1.1.185: an address is only shown as working when the account's own login proved it, and a live channel's cushion has a floor from the panel's stated height. This build is not shrunk; the next one returns to the shrunk APK."
 }
