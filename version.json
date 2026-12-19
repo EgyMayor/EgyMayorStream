@@ -1,8 +1,8 @@
 {
- "versionCode": 207,
- "versionName": "1.1.182",
- "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.182/EgyMayorStream-1.1.182.apk",
- "size": 2580674,
- "sha256": "39e9607421d22f1365b5c12c62a28901e847df9be9f25cdf25cf05efd731aa1d",
- "notes": "1.1.182: the app asks the box for the highest display mode it offers, chosen by the stream's rate and never below the mode the box is in, and puts it back on AUTO when the player closes; expanding the preview carries the preview's last drawn frame into the player and swaps it out on the first rendered frame, so the cut is never black; level match across channels on the audio session, on by default with one switch, with a ramp and a plain statement when the box refuses the effect; the app's own byte supply is per host and reversible again, with the reason on the INFO line; and INFO prints the display modes the box offers against the one the app asked for."
+ "versionCode": 208,
+ "versionName": "1.1.183",
+ "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.183/EgyMayorStream-1.1.183.apk",
+ "size": 2581395,
+ "sha256": "9b3cdca451b632d397b0561b8f6ffb7f878cad2c4ec1ac865b51b66d4ba3a8a5",
+ "notes": "1.1.183: the ZAP line prints the wait before the stream in phases (press to screen, screen to address, the address ask, ask to engine) so a slow zap is readable; live channels start on the TS address and fall back to the playlist, which puts them back on our own byte source; the DISPLAY line asks the HDMI layer what modes it exposes; and the not-drawing warning shares its proof with the picture mark, so a playing channel can never carry it."
 }
