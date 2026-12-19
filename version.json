@@ -1,8 +1,8 @@
 {
- "versionCode": 222,
- "versionName": "1.1.197",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.197.apk",
- "size": 4915267,
- "sha256": "6f871b6a8ae2bc17a1463498770b5e0dd12b3490b48dd25db52fd8afae946eb6",
- "notes": "1.1.197: the start measurement can no longer carry a number from an older channel - every mark is cleared at the press itself, so a picture can never read '714312 ms from the tap' again. The first picture also no longer waits for a track scan: the player used to read its track list twice before it started playing, which on a live channel is about a second. And the panel now has its own witness for a freeze: a FEED line saying how many times the player read from us in the last five seconds and how long ago the last read was, so a frozen picture can be told apart from a starved feed. Your accounts, favourites and settings are kept."
+ "versionCode": 223,
+ "versionName": "1.1.198",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.198.apk",
+ "size": 4917164,
+ "sha256": "0660d0c0967f65d4c9d624555d6fb473ce3d9d6a9fef40a26f04dd3148bc03ff",
+ "notes": "1.1.198: the feed now reads ahead. One reader thread per connection pulls continuously into a buffer sized in seconds rather than bytes (about 20 s of the measured rate, clamped between 1 and 4 MB), and the player is served from that buffer, waiting only when it is empty - so a moment of network hiccup no longer reaches the picture. The FEED line now carries two rates, what the reader pulled in the last five seconds and what the player took, plus how full the buffer is in KB. And the channel list now opens with its first item selected and focused in every category, including 'Recently watched (40)', when the list arrives late, and for a category restored at launch as well as one you click. Your accounts, favourites and settings are kept."
 }
