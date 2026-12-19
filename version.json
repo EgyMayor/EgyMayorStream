@@ -1,8 +1,8 @@
 {
- "versionCode": 217,
- "versionName": "1.1.192",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.192.apk",
- "size": 4910811,
- "sha256": "56aa661c424ceff238d339b6852e4e68465a3f991d747356f4c5115dd0f0ef66",
- "notes": "1.1.192: playback is back. 1.1.191 changed the order of the player's start-up and a stream never prepared; that change is reverted, so this build opens a channel exactly as 1.1.190 does. Also: the update offer now always shows - if the check fails its reason is recorded and it asks again five minutes later, and the header at the top right names the newer version so you can press it. Your accounts, favourites and every setting are kept."
+ "versionCode": 218,
+ "versionName": "1.1.193",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.193.apk",
+ "size": 4911780,
+ "sha256": "6a5fa3c5b05763798e2abe666b888b025c997962d41724dbf33f706dc5bb1298",
+ "notes": "1.1.193: an error the player will not name no longer costs this server the fast path on the first occurrence. MEDIA_ERROR_UNKNOWN (1 / -2147483648) now has to happen twice before our own byte supply is turned off for that server, and when it does, the reason records what the supply was doing at that moment: bytes served, the position the player asked for, how long since the last byte, the arrival rate, and whether the connection had just rolled. A named error still turns it off at once. Nothing about the stream, the address or the player engine changed."
 }
