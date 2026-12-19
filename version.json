@@ -1,8 +1,8 @@
 {
- "versionCode": 215,
- "versionName": "1.1.190",
- "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.190/EgyMayorStream-1.1.190.apk",
- "size": 4910252,
- "sha256": "a5c47a9e2ed018a003d2eb700fbaf2a3485dc30379141076019953f1354dd05c",
- "notes": "1.1.190: the pick is its own mark. The ZAP line now splits the wait between the address and the engine into 'ask to pick' and 'pick to engine', and the title/episode writes move off the press path. Carries 1.1.189: the zap list is built on a worker thread instead of the UI thread, the update check waits for the first screen, and the diagnostic report no longer opens itself at startup. Still not shrunk."
+ "versionCode": 217,
+ "versionName": "1.1.192",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.192.apk",
+ "size": 4910811,
+ "sha256": "56aa661c424ceff238d339b6852e4e68465a3f991d747356f4c5115dd0f0ef66",
+ "notes": "1.1.192: playback is back. 1.1.191 changed the order of the player's start-up and a stream never prepared; that change is reverted, so this build opens a channel exactly as 1.1.190 does. Also: the update offer now always shows - if the check fails its reason is recorded and it asks again five minutes later, and the header at the top right names the newer version so you can press it. Your accounts, favourites and every setting are kept."
 }
