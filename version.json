@@ -1,8 +1,8 @@
 {
-  "versionCode": 203,
-  "versionName": "1.1.178",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.178/EgyMayorStream-1.1.178.apk",
-  "size": 2574917,
-  "sha256": "c40ab710b3850413c6d9ae0d40f77d2106b92cf9944dcb4f53b78e7a56267620",
-  "notes": "1.1.178: the built-in player holds the next live channel already prepared, guarded by the box flag and skipped on a low-RAM box. A channel lost while one is prepared turns it off for that box for good."
+  "versionCode": 204,
+  "versionName": "1.1.179",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.179/EgyMayorStream-1.1.179.apk",
+  "size": 2575238,
+  "sha256": "25d7f40360ca1a40286b00ed21a0265ac3dbb0471468b46f43d504cfe2e2178d",
+  "notes": "1.1.179: the INFO panel shows the heap, whether this box counts as low RAM, how many attempts this stream took, and the exact user agent the server sees."
 }
