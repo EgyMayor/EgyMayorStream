@@ -1,8 +1,8 @@
 {
-  "versionCode": 200,
-  "versionName": "1.1.175",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.175/EgyMayorStream-1.1.175.apk",
-  "size": 2573109,
-  "sha256": "51e0ecd93b75681ea117444f5da839284a47c4dcb5807ba3db217d2f62d38614",
-  "notes": "1.1.175: a live channel no longer waits for the container read before it starts. The read now runs after the picture, as advice. Films are unchanged."
+  "versionCode": 201,
+  "versionName": "1.1.176",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.176/EgyMayorStream-1.1.176.apk",
+  "size": 2573337,
+  "sha256": "9bafaac46e2287fbd0e9937fc4cb0b519b93ef81513ae95a1fcc4aa5abb9824a",
+  "notes": "1.1.176: two trials for the live start - the built-in player asks for a range from the first byte (learned per server, falls back to a plain read), and the app sends its own name as the user agent."
 }
