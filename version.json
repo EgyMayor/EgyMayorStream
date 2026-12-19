@@ -1,8 +1,8 @@
 {
-  "versionCode": 194,
-  "versionName": "1.1.169",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.169/EgyMayorStream-1.1.169.apk",
-  "size": 2571042,
-  "sha256": "5d46f3763a65cd5bdf707c265e6fa7e14abb9f72966d34272c1dea08d6deb040",
-  "notes": "1.1.169: the blocking update screen, and the same block in the login screen, now show the size next to the required version, from the manifest field the check already fetches."
+  "versionCode": 195,
+  "versionName": "1.1.170",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.170/EgyMayorStream-1.1.170.apk",
+  "size": 2571132,
+  "sha256": "4de64dc3cafbf37a1bbe76e127766b72a645b050d7822025458dcc56da4b25c9",
+  "notes": "1.1.170: the stream is asked for before the controls are built - the side panel is built while the channel connects - and the ZAP line now measures from the screen being created."
 }
