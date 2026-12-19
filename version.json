@@ -1,8 +1,8 @@
 {
- "versionCode": 221,
- "versionName": "1.1.196",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.196.apk",
- "size": 4914745,
- "sha256": "e3ee3ad3e57698f12c9afbd8ba28124e2c21e6946027835699709a51a8f7d4ba",
- "notes": "1.1.196: a live TS channel is now opened on its TS address instead of being sent to its playlist. A check in front of the start was giving a live TS stream 3 seconds to send its first byte, which a live stream legitimately does not do until it has a keyframe, so healthy channels were moved to the playlist and buffered there. The TS address now goes straight to the player. A playlist channel is the safety net only: it opens on ExoPlayer and falls back to the built-in player once if that fails. Also: the picture now marks the end of the start measurement itself, so a channel that plays can no longer read 'picture not yet'; a freeze that recovers leaves a count and what the source was doing at that moment; the panel says why a stream form is in use; and expanding the corner preview keeps the player and connection the preview already has. Your accounts, favourites and settings are kept."
+ "versionCode": 222,
+ "versionName": "1.1.197",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.197.apk",
+ "size": 4915267,
+ "sha256": "6f871b6a8ae2bc17a1463498770b5e0dd12b3490b48dd25db52fd8afae946eb6",
+ "notes": "1.1.197: the start measurement can no longer carry a number from an older channel - every mark is cleared at the press itself, so a picture can never read '714312 ms from the tap' again. The first picture also no longer waits for a track scan: the player used to read its track list twice before it started playing, which on a live channel is about a second. And the panel now has its own witness for a freeze: a FEED line saying how many times the player read from us in the last five seconds and how long ago the last read was, so a frozen picture can be told apart from a starved feed. Your accounts, favourites and settings are kept."
 }
