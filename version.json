@@ -1,8 +1,8 @@
 {
- "versionCode": 223,
- "versionName": "1.1.198",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.198.apk",
- "size": 4917164,
- "sha256": "0660d0c0967f65d4c9d624555d6fb473ce3d9d6a9fef40a26f04dd3148bc03ff",
- "notes": "1.1.198: the feed now reads ahead. One reader thread per connection pulls continuously into a buffer sized in seconds rather than bytes (about 20 s of the measured rate, clamped between 1 and 4 MB), and the player is served from that buffer, waiting only when it is empty - so a moment of network hiccup no longer reaches the picture. The FEED line now carries two rates, what the reader pulled in the last five seconds and what the player took, plus how full the buffer is in KB. And the channel list now opens with its first item selected and focused in every category, including 'Recently watched (40)', when the list arrives late, and for a category restored at launch as well as one you click. Your accounts, favourites and settings are kept."
+ "versionCode": 224,
+ "versionName": "1.1.199",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.199.apk",
+ "size": 4916978,
+ "sha256": "b53fa77535bce2bd55dcacc30a1e06adc20ffad479759ad8c75878e54b5b26e5",
+ "notes": "1.1.199: the channel list is back to the way it was in 1.1.197 - open a category and the list is yours to move in, exactly as before. Everything from 1.1.198 is still in this build except that list change: the feed still reads ahead into a buffer sized in seconds (about 20 s at the measured rate, 1 to 4 MB), the player is served from that buffer, and the FEED line still shows what the reader pulled, what the player took and how full the buffer is. Your accounts, favourites and settings are kept."
 }
