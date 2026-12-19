@@ -1,8 +1,8 @@
 {
-  "versionCode": 197,
-  "versionName": "1.1.172",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.172/EgyMayorStream-1.1.172.apk",
-  "size": 2571538,
-  "sha256": "cee0ec08750be5d5d2be42d097d20c71a3313b622502d97f52dde7b66eb87cd8",
-  "notes": "1.1.172: the next live channel is warmed before you press it, on servers that have proved they carry two connections. A server that ever stalled while a warm was open is never warmed again."
+  "versionCode": 198,
+  "versionName": "1.1.173",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.173/EgyMayorStream-1.1.173.apk",
+  "size": 2571644,
+  "sha256": "6f8f6f00e21d0fba91fbf70907787eb5d7d9de270091f5f3a2006960d5e2f46a",
+  "notes": "1.1.173: the buffer megabytes now describe the same buffer as the milliseconds, and the allocated pool is named separately. A measurement fix, no playback change."
 }
