@@ -1,8 +1,8 @@
 {
- "versionCode": 213,
- "versionName": "1.1.188",
- "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.188/EgyMayorStream-1.1.188.apk",
- "size": 4909820,
- "sha256": "31c1cd033476d2db81d8bc3729e8beb3fb25c77bbbd36051330cbce20ee89db4",
- "notes": "1.1.188: the byte source's 64 MB bound is now a roll of the connection instead of an end of stream - past the bound it closes the request and opens a new one for a fresh live edge, keeping the byte count monotonic, so a long channel is never told the stream has finished. Unchanged from 1.1.187: the forward-skip fix, the failure reason on the INFO line, and one reopen at a time. Still not shrunk."
+ "versionCode": 215,
+ "versionName": "1.1.190",
+ "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.190/EgyMayorStream-1.1.190.apk",
+ "size": 4910252,
+ "sha256": "a5c47a9e2ed018a003d2eb700fbaf2a3485dc30379141076019953f1354dd05c",
+ "notes": "1.1.190: the pick is its own mark. The ZAP line now splits the wait between the address and the engine into 'ask to pick' and 'pick to engine', and the title/episode writes move off the press path. Carries 1.1.189: the zap list is built on a worker thread instead of the UI thread, the update check waits for the first screen, and the diagnostic report no longer opens itself at startup. Still not shrunk."
 }
