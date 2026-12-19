@@ -1,8 +1,8 @@
 {
- "versionCode": 220,
- "versionName": "1.1.195",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.195.apk",
- "size": 4912962,
- "sha256": "98526f3a94d71f50595357cea3a15ebb4fde625e7ae694e1be7f9a45584d5618",
- "notes": "1.1.195: three fixes. A channel no longer dies seconds after it starts - the player re-reads a few kilobytes it has already seen, and our byte supply refused anything behind the last byte it served; it now keeps the last 256 KB and answers those re-reads. The player surface is never hidden on any path, so a picture is not held back waiting for it to come back. And expanding the corner preview now keeps the player and the connection the preview already has instead of opening a second one. Your accounts, favourites and settings are kept."
+ "versionCode": 221,
+ "versionName": "1.1.196",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.196.apk",
+ "size": 4914745,
+ "sha256": "e3ee3ad3e57698f12c9afbd8ba28124e2c21e6946027835699709a51a8f7d4ba",
+ "notes": "1.1.196: a live TS channel is now opened on its TS address instead of being sent to its playlist. A check in front of the start was giving a live TS stream 3 seconds to send its first byte, which a live stream legitimately does not do until it has a keyframe, so healthy channels were moved to the playlist and buffered there. The TS address now goes straight to the player. A playlist channel is the safety net only: it opens on ExoPlayer and falls back to the built-in player once if that fails. Also: the picture now marks the end of the start measurement itself, so a channel that plays can no longer read 'picture not yet'; a freeze that recovers leaves a count and what the source was doing at that moment; the panel says why a stream form is in use; and expanding the corner preview keeps the player and connection the preview already has. Your accounts, favourites and settings are kept."
 }
