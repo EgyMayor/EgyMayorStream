@@ -1,8 +1,8 @@
 {
-  "versionCode": 196,
-  "versionName": "1.1.171",
-  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.171/EgyMayorStream-1.1.171.apk",
-  "size": 2571381,
-  "sha256": "2ae595a94469f1f3c26f306df3bd37328df937be97979e02d09ca2a34013935f",
-  "notes": "1.1.171: the ZAP total freezes at the first frame, and the line now splits waiting for data (bytes) from waiting for the decoder (frame)."
+  "versionCode": 197,
+  "versionName": "1.1.172",
+  "apkUrl": "https://github.com/EgyMayor/EgyMayorStream/releases/download/distribution-v1.1.172/EgyMayorStream-1.1.172.apk",
+  "size": 2571538,
+  "sha256": "cee0ec08750be5d5d2be42d097d20c71a3313b622502d97f52dde7b66eb87cd8",
+  "notes": "1.1.172: the next live channel is warmed before you press it, on servers that have proved they carry two connections. A server that ever stalled while a warm was open is never warmed again."
 }
