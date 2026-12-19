@@ -1,8 +1,8 @@
 {
- "versionCode": 225,
- "versionName": "1.1.200",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.200.apk",
- "size": 4917066,
- "sha256": "db8cd73dd31e9faa908207b172e26451d4d2ef5a6e9bd577cc8bbba7a677c465",
- "notes": "1.1.200: the button bar is exactly as it was in 1.1.199 - one row, in its own scroller, nothing moved. Three things changed. The speed picker is the vertical list again instead of a row of chips drawn over the transport row, so the two can no longer overlap, and no other picker on the player can draw into that strip while it is open. The play/pause mark is now centred in the picture instead of the screen, and the note line (Loading, Buffering, an error) sits above it with a gap, so the two never cover each other on any picture shape. Your accounts, favourites and settings are kept."
+ "versionCode": 226,
+ "versionName": "1.1.201",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.201.apk",
+ "size": 4917207,
+ "sha256": "395b9ba47cbf4019c983ae2bc27d1bb99e52c5bde6b5fc829a68567ca61d88ff",
+ "notes": "1.1.201: changing the speed no longer reconnects. It used to reopen the stream when the picture was being handed straight to the display path (tunneling), and that reopen is what you saw; speed now applies to the player that is already playing, on both players, with no reload and no loss of position. To make that possible tunneling stays off for films. Also on the panel: a LOADER line with the bytes the player read and the bytes it threw away since the last seek, and where the last seek went and whether it was reached - numbers only, they change nothing about how anything plays. Your accounts, favourites and settings are kept."
 }
