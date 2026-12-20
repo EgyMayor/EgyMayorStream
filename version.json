@@ -1,8 +1,8 @@
 {
- "versionCode": 230,
- "versionName": "1.1.205",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.205.apk",
- "size": 4920112,
- "sha256": "042ce7b5a0eecb3e3d4ad6e4ca7b65b2302d9906a254516a7ba75e822670f9d0",
- "notes": "1.1.205: the address list in Change connected URL is redrawn. Every address now has its number in a column of its own so the list lines up, the address you are on carries the dot and the accent colour, and a second line under it says why: pinned by you, or the quickest that lets you in. The measurement sits on the right, and an address that failed says failed instead of showing an old time. The measurement on the Fastest URL row was invisible and now draws. Nothing else changed. Your accounts, favourites and every setting are kept."
+ "versionCode": 231,
+ "versionName": "1.1.206",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.206.apk",
+ "size": 4920274,
+ "sha256": "6974026bc3c0291a52688a3b1c14338d2b6aca94013e590b1ca4f9dbd0397fd5",
+ "notes": "1.1.206: two fixes for a channel that stops. A channel that was playing when it dropped now keeps its three reconnects even if the first one fails before the picture comes back; before this it gave up after one. And the timing line on the information panel no longer measures a reconnect from a press made minutes earlier, which is why it read pick to engine 355547 ms on a channel that had been playing. Nothing else changed. Your accounts, favourites and every setting are kept."
 }
