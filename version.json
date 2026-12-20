@@ -1,8 +1,8 @@
 {
- "versionCode": 227,
- "versionName": "1.1.202",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.202.apk",
- "size": 4917618,
- "sha256": "ab4af6a2d260b4b360ad54001ef082e01d7067aeb468f1d59498f09654a5dc02",
- "notes": "1.1.202: the address check now uses the password your login actually uses. On an account you are editing, the password field is deliberately left empty (\"leave empty to keep the saved one\"), and the check read that empty field and decided the account had no password - so it made no request at all and every address said \"not checked, no login yet\". Both the login and the check now read the same answer, so the list measures with the saved password and shows real verdicts. Nothing else changed. Your accounts, favourites and settings are kept."
+ "versionCode": 228,
+ "versionName": "1.1.203",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.203.apk",
+ "size": 4918020,
+ "sha256": "c1cc6879b00aa4f0d2b98948a88275d2d10a4786e63f7f4cf762f3c3ef0eeda5",
+ "notes": "1.1.203: your username and password can no longer leave your own server group. The address check now asks only the addresses that belong to the account being checked, and refuses any other address before it connects, so nothing outside your group is ever sent your login. The diagnostic report also no longer carries your login: every line that names an address now names the host only, because a stream address carries your username and password in its path. Nothing else changed. Your accounts, favourites and settings are kept."
 }
