@@ -1,8 +1,8 @@
 {
- "versionCode": 228,
- "versionName": "1.1.203",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.203.apk",
- "size": 4918020,
- "sha256": "c1cc6879b00aa4f0d2b98948a88275d2d10a4786e63f7f4cf762f3c3ef0eeda5",
- "notes": "1.1.203: your username and password can no longer leave your own server group. The address check now asks only the addresses that belong to the account being checked, and refuses any other address before it connects, so nothing outside your group is ever sent your login. The diagnostic report also no longer carries your login: every line that names an address now names the host only, because a stream address carries your username and password in its path. Nothing else changed. Your accounts, favourites and settings are kept."
+ "versionCode": 229,
+ "versionName": "1.1.204",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.204.apk",
+ "size": 4919711,
+ "sha256": "1967c2b0812869ba6e0fd6a221460af7d1c6a36dc273c6a7f1a84a6847322a87",
+ "notes": "1.1.204: a live channel can no longer arrive at the player as a film. Each channel now carries its own type from the list instead of taking it from the list it was built in, which is how a channel could come out with the film buffer, no live watchdog and the built-in player, and sit at Still loading. The information panel and every message on screen now show an address as host and port only, so a screenshot cannot carry your username and password. A film whose file the built-in player cannot read now goes to Media3 on its own, and a film that still will not open is retried once with the type read from the file and then says so instead of waiting. New: a star in the player's top bar puts the channel, the film, or the whole series of an episode into Favourites. Your accounts, favourites and every setting are kept."
 }
