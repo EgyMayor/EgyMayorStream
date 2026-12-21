@@ -1,8 +1,8 @@
 {
- "versionCode": 231,
- "versionName": "1.1.206",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.206.apk",
- "size": 4920274,
- "sha256": "6974026bc3c0291a52688a3b1c14338d2b6aca94013e590b1ca4f9dbd0397fd5",
- "notes": "1.1.206: two fixes for a channel that stops. A channel that was playing when it dropped now keeps its three reconnects even if the first one fails before the picture comes back; before this it gave up after one. And the timing line on the information panel no longer measures a reconnect from a press made minutes earlier, which is why it read pick to engine 355547 ms on a channel that had been playing. Nothing else changed. Your accounts, favourites and every setting are kept."
+ "versionCode": 232,
+ "versionName": "1.1.207",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.207.apk",
+ "size": 4921774,
+ "sha256": "0bc91a85c0907c78514bcd2c7f29b254924020dc59d29ce5554fcc05c94c6d21",
+ "notes": "1.1.207: the information panel now carries a trace, and two playback fixes. The panel is a bounded box in the middle of the screen with wrapped lines, no scrolling and an OK button; it shows this attempt, how many reconnects are left, whether the channel has played, the buffer against its target, the watchdog, the container, the engine, the host only, the player's own error text and a short list of what happened with times. A channel that has played cleanly for five minutes gets one cushion level back, never above the level it started on, so a stream that wobbles no longer stays on the smallest buffer for the rest of the session. Going back to a live channel now lands on the live edge instead of the scene from when it was left. Nothing else changed. Your accounts, favourites and every setting are kept."
 }
