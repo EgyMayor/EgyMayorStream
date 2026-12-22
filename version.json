@@ -1,8 +1,8 @@
 {
- "versionCode": 233,
- "versionName": "1.1.208",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.208.apk",
- "size": 4921389,
- "sha256": "57a0c14c2544f407c90c428969315af4086b62634498d0f4e57f91f6713d2c84",
- "notes": "1.1.208: your username and password can no longer reach the diagnostic report through a player's own error text. Every line the report writes is now cleaned before it is stored, the information panel's event list is cleaned the same way, and an address of any kind - not only http - is cut down to its host. Nothing else changed. Your accounts, favourites and every setting are kept."
+ "versionCode": 234,
+ "versionName": "1.1.209",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.209.apk",
+ "size": 4921505,
+ "sha256": "05e04009bc342723392a2153768c1317e1863efe6abcab1eebbe06a96e47a36b",
+ "notes": "1.1.209: the diagnostic report is cleaned as it is written out, not only as it is written in. If you updated from an older build, lines already stored on the box could still have carried a full address with your username and password in it, and the report is a copy of those lines. Now every line is cleaned as the report is made, whatever is stored, and nothing stored is deleted or changed. Nothing else changed. Your accounts, favourites and every setting are kept."
 }
