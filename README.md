@@ -2,6 +2,8 @@
 
 Each version has its own release. 1.1.70 does not exist.
 
+The current build is 1.1.210. Builds from 1.1.91 on are in the `old-apks` folder of this repository and are listed by [the download page](https://egymayor.github.io/EgyMayorStream/). The table below lists the earlier releases, each of which has its own tagged release.
+
 | Version | Release |
 | --- | --- |
 | 1.1.90 | https://github.com/EgyMayor/EgyMayorStream/releases/tag/distribution-v1.1.90 |
@@ -102,7 +104,7 @@ There is no account to create here and no service to buy. You point the app at t
 
 ## Requirements
 
-- Android 4.4 (API 19) or newer. Built against targetSdk 29.
+- Android 8.0 (API 26) or newer. Built against targetSdk 34.
 - A 32-bit (armeabi-v7a) or 64-bit (arm64-v8a) box. Both are in the same APK.
 - An Xtream Codes account (server, username, password), or an M3U playlist address or file.
 - A remote or a mouse.
@@ -110,7 +112,7 @@ There is no account to create here and no service to buy. You point the app at t
 
 ## Install
 
-1. Download the newest `EgyMayorStream-vX.Y.Z.apk` from this repository.
+1. Download the newest `EgyMayorStream-X.Y.Z.apk` from the `old-apks` folder of this repository, or press Download on [the download page](https://egymayor.github.io/EgyMayorStream/).
 2. On the TV, allow installs from unknown sources for the app you use to open the file. On most boxes this is under Settings, then Security.
 3. Open the file and confirm the install.
 4. Start the app, add your account, and pick a channel.
@@ -136,7 +138,7 @@ A newer version installs over an older one and keeps your accounts, history and 
 
 ## Players and engines
 
-- The built-in player (Android's own MediaPlayer) and ExoPlayer 2.18.6. The engine menu only lists what the build on the box actually has.
+- The built-in player (Android's own MediaPlayer) and Media3 ExoPlayer 1.3.1. The engine menu only lists what the build on the box actually has.
 - Hand the stream to another player installed on the box, such as VLC or MX Player, instead of playing it in the app.
 - The engine can be set per section, so live, movies and series can each use a different one.
 - The engine is remembered per channel and per server: a channel that worked on ExoPlayer opens there next time.
@@ -215,7 +217,7 @@ The published file looks like this:
 
 ## What is in this repository
 
-- The APK of each release, named `EgyMayorStream-vX.Y.Z.apk`.
+- The APK of each release, named `EgyMayorStream-X.Y.Z.apk`.
 - `version.json`, the file the app reads to find an update.
 - `README.md` and `CHANGELOG.md`.
 

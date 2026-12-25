@@ -4,6 +4,12 @@ One entry per release, newest first. The version code is the number the app and 
 
 Releases before 1.1.22 are not listed. The app existed in earlier builds, but there is no record of what changed in them, so nothing is claimed here.
 
+## 1.1.210 (235)
+
+- The server list carried inside the app is now the same list the app downloads, so a box that starts with no connection offers the same servers as one that has just fetched it.
+- The native decoder library is stored uncompressed in the APK and loaded from the archive instead of being unpacked on install. Playback and every other behaviour are unchanged; the download is about 1.3 MB larger.
+- The page, this file and the README now name the build that is actually published.
+
 ## 1.1.53 (78)
 
 - A refresh now fetches only the part that is out of date. The stream list and the category list each have their own cache and their own time stamp, per account and per section.

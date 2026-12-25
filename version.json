@@ -1,8 +1,8 @@
 {
- "versionCode": 234,
- "versionName": "1.1.209",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.209.apk",
- "size": 4921505,
- "sha256": "05e04009bc342723392a2153768c1317e1863efe6abcab1eebbe06a96e47a36b",
- "notes": "1.1.209: the diagnostic report is cleaned as it is written out, not only as it is written in. If you updated from an older build, lines already stored on the box could still have carried a full address with your username and password in it, and the report is a copy of those lines. Now every line is cleaned as the report is made, whatever is stored, and nothing stored is deleted or changed. Nothing else changed. Your accounts, favourites and every setting are kept."
+ "versionCode": 235,
+ "versionName": "1.1.210",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.210.apk",
+ "size": 6327120,
+ "sha256": "2643411d0c98c9eb7b6eb30e75bc34c88c3c20f0a10408e46fecf8b486216516",
+ "notes": "1.1.210: the server list carried inside the app is now the same list the app downloads, so a box that starts with no connection offers the same servers as one that has just fetched it. The decoder library is stored uncompressed in the app file and loaded from it instead of being unpacked on install; playback is unchanged and the download is about 1.3 MB larger. The page, the README and the changelog now name this build. Your accounts, favourites and every setting are kept."
 }
