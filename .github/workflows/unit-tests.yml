@@ -1,7 +1,10 @@
 name: unit tests
 
 # The JVM unit tests only. Nothing here boots an emulator: the emulator cannot boot on the machines this app is built
-# on, so every check in this repository is a Robolectric test on the JVM.
+# on, so every check is a Robolectric test on the JVM.
+#
+# This repository is the distribution branch: it carries the download page, the APKs and the notes. The app's source is
+# kept in a private repository, so when app/ is not here there is nothing to run and the job says so instead of failing.
 on:
   push:
     branches: [ main ]
@@ -22,14 +25,25 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      # The ubuntu runner image already carries the Android SDK, so nothing is installed here. setup-android was tried
-      # first and failed on this image ("Failed to find package 'tools'"), which is why it is not used.
+      # The ubuntu runner image already carries the Android SDK; setup-android failed on it ("Failed to find package
+      # 'tools'"), which is why it is not used here.
       - name: Android SDK present
         run: |
           echo "ANDROID_HOME=$ANDROID_HOME"
           ls "$ANDROID_HOME/platforms" || true
 
+      - name: Is the source in this repository?
+        id: src
+        run: |
+          if [ -f app/build.gradle ]; then
+            echo "present=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "present=false" >> "$GITHUB_OUTPUT"
+            echo "::notice title=No source in this repository::The app source lives in a private repository, so there is nothing to test here. This job runs the unit tests as soon as app/ is present."
+          fi
+
       - name: Gradle cache
+        if: steps.src.outputs.present == 'true'
         uses: actions/cache@v4
         with:
           path: |
@@ -37,20 +51,20 @@ jobs:
             ~/.gradle/wrapper
           key: gradle-${{ hashFiles('**/*.gradle', 'gradle/wrapper/gradle-wrapper.properties') }}
 
-      # The suite is split by class because one job running everything exceeded the window this box needed: the render
-      # tests alone take about two minutes. The same split is used locally, and it is why the second step is a list.
+      # Split by class, the same split used on the machine this is built on: the render tests alone take about two
+      # minutes and one job running everything did not fit the window.
       - name: Unit tests, part 1 (everything except the screen render tests)
+        if: steps.src.outputs.present == 'true'
         run: |
-          cd app/src/test/java/com/egymayor/tv
-          PATS=$(ls *.java | sed 's/\.java$//' | grep -v '^ScreenRenderTest$' | sed 's/^/--tests com.egymayor.tv./' | tr '\n' ' ')
-          cd -
+          PATS=$(cd app/src/test/java/com/egymayor/tv && ls *.java | sed 's/\.java$//' | grep -v '^ScreenRenderTest$' | sed 's/^/--tests com.egymayor.tv./' | tr '\n' ' ')
           ./gradlew testLiteDebugUnitTest $PATS
 
       - name: Unit tests, part 2 (the screen render tests)
+        if: steps.src.outputs.present == 'true'
         run: ./gradlew testLiteDebugUnitTest --tests 'com.egymayor.tv.ScreenRenderTest'
 
       - name: Test reports
-        if: always()
+        if: always() && steps.src.outputs.present == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: test-results
