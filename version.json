@@ -1,8 +1,8 @@
 {
- "versionCode": 240,
- "versionName": "1.1.215",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.215.apk",
- "size": 6343501,
- "sha256": "22ce9db300dc81f424e644a7af1ea23999b7d03bd94a85be28af0c8a8dcd04b5",
- "notes": "1.1.215: pressing OK on the corner preview carries the preview's own player into full screen again, so there is no reload and no loading gap. The old scene is fixed where it actually happens: when a different channel is opened, the previous channel's picture is covered until the new stream paints its own first frame, and the cover comes down with that frame. The panel still says when a player was carried. Nothing else changed. Your accounts, favourites and every setting are kept."
+ "versionCode": 241,
+ "versionName": "1.1.216",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.216.apk",
+ "size": 6343504,
+ "sha256": "82865dd64baa668654c8e09b0a56749603385caf44cfdacdf09bdcaf6035a4f4",
+ "notes": "1.1.216: the failure card is gone - a stream that stops is reported by the one line that says what happened, with Retry, Next and Back still on screen. The info panel is measured with no limit, so it trims its own text instead of pushing OK off the edge. A live match in the preview is no longer called 'not a live channel': the preview and the adopted player both set the live hint. The 1.1.215 cover is off the fresh-open path. The stall watchdog is alive again - it had been dead since 1.1.214. Leaving the screen no longer releases the prepared next player. The dead-channel X is out of both lists. A row prints its category only where the rows come from more than one category: All, Recently watched, Favourites and search. Header labels are no longer vertically clipped. Your accounts, favourites and every setting are kept."
 }

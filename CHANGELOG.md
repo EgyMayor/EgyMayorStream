@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.1.216 (versionCode 241)
+
+- The failure card is gone. A stream that stops is reported by the one line that says what happened, with Retry, Next
+  and Back still on screen.
+- The info panel is measured with no limit, so it trims its own text instead of pushing OK off the edge.
+- A live match in the preview is no longer called "not a live channel": the preview and the adopted player both set
+  the live hint.
+- The 1.1.215 cover is off the fresh-open path.
+- The stall watchdog is alive again; it had been dead since 1.1.214.
+- Leaving the screen no longer releases the prepared next player.
+- The dead-channel X is out of both lists.
+- A row prints its category only where the rows come from more than one category: All, Recently watched, Favourites
+  and search.
+- Header labels are no longer vertically clipped.
+- The header icons are not in this build.
+
+
 One entry per release, newest first. The version code is the number the app and the update check compare, and it goes up with every release.
 
 Releases before 1.1.22 are not listed. The app existed in earlier builds, but there is no record of what changed in them, so nothing is claimed here.
