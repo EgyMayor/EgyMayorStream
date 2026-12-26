@@ -4,6 +4,13 @@ One entry per release, newest first. The version code is the number the app and 
 
 Releases before 1.1.22 are not listed. The app existed in earlier builds, but there is no record of what changed in them, so nothing is claimed here.
 
+## 1.1.212 (237)
+
+- Switch account: Up and Down move between the rows, so an account is reachable with the remote without landing on an arrow first.
+- Left and Right step out to that row's two arrows and back into the row. The arrows are in the same place and still work with a mouse.
+- A direction press that cannot move the focus is handed to the system instead of being swallowed, so no key press dies on this screen.
+- One line at the bottom of that dialog says how to reorder.
+
 ## 1.1.211 (236)
 
 - A channel that stops now says so in a card with three buttons: Retry, Next for the next channel, and Back. The yellow line keeps its words and still starts the channel again when pressed.

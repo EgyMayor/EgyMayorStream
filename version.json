@@ -1,8 +1,8 @@
 {
- "versionCode": 236,
- "versionName": "1.1.211",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.211.apk",
- "size": 6327127,
- "sha256": "2551d55ee3f0b3c87f0ed68372190b19e0c7fc32fc65b9fc39494e78f9caa742",
- "notes": "1.1.211: a channel that stops now says so in a card with three buttons - Retry, Next for the next channel, and Back. The count in the header has its own place on the right, an opening names its three steps and shows a failure with a Retry button, the information panel leads with four numbers, and Size and Columns fill the chosen value instead of marking it with a dot. Three fixes: a save of the accounts cannot be replaced by the previous list, a dialog cannot show an address with your account in it, and a poster that will not load is fetched again once instead of on every scroll. Your accounts, favourites and every setting are kept."
+ "versionCode": 237,
+ "versionName": "1.1.212",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.212.apk",
+ "size": 6327117,
+ "sha256": "d9e9654e63d853294b69eb59cafca65be107802244f1761cdc982944cd14c830",
+ "notes": "1.1.212: on the Switch account screen, Up and Down now move between accounts and never land on an arrow first, Left and Right step out to that account's arrows and back, and a press that cannot move the focus is handed to the system instead of being swallowed. The arrows are where they were and still work with a mouse. Nothing else changed. Your accounts, favourites and every setting are kept."
 }
