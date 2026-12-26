@@ -1,8 +1,8 @@
 {
- "versionCode": 239,
- "versionName": "1.1.214",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.214.apk",
- "size": 6343508,
- "sha256": "ccb9f4ae8e2611505243eef6a8e43cc795515516d7629cc51162c0fb8e526617",
- "notes": "1.1.214: the app no longer takes its own byte supply away from a channel because the platform player stopped without saying why. That memory is now kept per channel address instead of per server, it lasts two minutes instead of thirty, and only our own source failing can set it. The ranged request gets the same treatment. While the supply is off the panel says which figures cannot exist on the platform player's own connection instead of printing question marks, and the source line counts down live. The remote's INFO window now updates about once a second while it is open, and both info surfaces fit between the top and bottom bars with no scrolling. The worst rebuffer now measures stalls after the picture only, every counter starts again with each stream, and a stall left over from an earlier attempt is discarded. A live channel is never carried over from the corner preview on the built-in player, so coming back to a channel shows the live edge and not the old scene. The decoder line says hardware, software or not reported, and the panel records the frames, the time since the last frame and the position when a stall happens. The zap line now names its two clocks. Nothing else changed. Your accounts, favourites and every setting are kept."
+ "versionCode": 240,
+ "versionName": "1.1.215",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.215.apk",
+ "size": 6343501,
+ "sha256": "22ce9db300dc81f424e644a7af1ea23999b7d03bd94a85be28af0c8a8dcd04b5",
+ "notes": "1.1.215: pressing OK on the corner preview carries the preview's own player into full screen again, so there is no reload and no loading gap. The old scene is fixed where it actually happens: when a different channel is opened, the previous channel's picture is covered until the new stream paints its own first frame, and the cover comes down with that frame. The panel still says when a player was carried. Nothing else changed. Your accounts, favourites and every setting are kept."
 }

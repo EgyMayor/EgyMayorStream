@@ -4,6 +4,12 @@ One entry per release, newest first. The version code is the number the app and 
 
 Releases before 1.1.22 are not listed. The app existed in earlier builds, but there is no record of what changed in them, so nothing is claimed here.
 
+## 1.1.215 (240)
+
+- Pressing OK on the corner preview carries the preview's own player into full screen again: no reload, no loading gap, on the built-in engine included.
+- Opening a different channel covers the previous channel's picture until the new stream paints its own first frame. That is the old scene, and it is the only place it happens.
+- The panel still says when a player was carried, so the two paths can be told apart.
+
 ## 1.1.214 (239)
 
 - Our own byte supply is no longer switched off because the platform player stopped without a reason. That memory is kept per channel address, lasts two minutes instead of thirty, and only our own source failing can set it.
