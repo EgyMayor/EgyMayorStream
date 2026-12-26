@@ -1,8 +1,8 @@
 {
- "versionCode": 237,
- "versionName": "1.1.212",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.212.apk",
- "size": 6327117,
- "sha256": "d9e9654e63d853294b69eb59cafca65be107802244f1761cdc982944cd14c830",
- "notes": "1.1.212: on the Switch account screen, Up and Down now move between accounts and never land on an arrow first, Left and Right step out to that account's arrows and back, and a press that cannot move the focus is handed to the system instead of being swallowed. The arrows are where they were and still work with a mouse. Nothing else changed. Your accounts, favourites and every setting are kept."
+ "versionCode": 238,
+ "versionName": "1.1.213",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.213.apk",
+ "size": 6327115,
+ "sha256": "52e0cf582d4a68a328f875aaccff55543f2659971dd61d4ed964bb3d69d7dc29",
+ "notes": "1.1.213: the information panel is now filled with the app's own background instead of a see-through black, so the picture no longer shows through the text, and it carries an OK button on every surface it can open on. It gains one line of engine detail - the tracks the stream carries - and the summary lines the Muse panel shows: the stream's formats, the playing time with speed and buffer fill on one line, the worst rebuffer and when it happened, the lowest buffer and the time spent under 2 seconds, the network rate against the stream's, how far behind live it is, the display refresh rate, and how long a trace has been watching. All of it fits the panel with no scrolling at 1280x720. Nothing else changed. Your accounts, favourites and every setting are kept."
 }

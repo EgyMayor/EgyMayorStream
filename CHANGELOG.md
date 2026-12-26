@@ -4,6 +4,14 @@ One entry per release, newest first. The version code is the number the app and 
 
 Releases before 1.1.22 are not listed. The app existed in earlier builds, but there is no record of what changed in them, so nothing is claimed here.
 
+## 1.1.213 (238)
+
+- The information panel is filled with the app's own background instead of a see-through black, so the picture no longer shows through the text.
+- It has an OK button on every surface it can open on, so it can be closed with the remote from any of them.
+- A TRACKS line says what the stream carries, from what the engine reports.
+- The summary lines the Muse panel shows are added: the stream's formats, the playing time with speed and buffer fill on one line, the worst rebuffer and when it happened, the lowest buffer and the time spent under 2 seconds, the network rate against the stream's, how far behind live it is, the display refresh rate, and how long a trace has been watching.
+- Everything fits the panel with no scrolling at 1280x720.
+
 ## 1.1.212 (237)
 
 - Switch account: Up and Down move between the rows, so an account is reachable with the remote without landing on an arrow first.
