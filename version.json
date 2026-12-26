@@ -1,8 +1,8 @@
 {
- "versionCode": 238,
- "versionName": "1.1.213",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.213.apk",
- "size": 6327115,
- "sha256": "52e0cf582d4a68a328f875aaccff55543f2659971dd61d4ed964bb3d69d7dc29",
- "notes": "1.1.213: the information panel is now filled with the app's own background instead of a see-through black, so the picture no longer shows through the text, and it carries an OK button on every surface it can open on. It gains one line of engine detail - the tracks the stream carries - and the summary lines the Muse panel shows: the stream's formats, the playing time with speed and buffer fill on one line, the worst rebuffer and when it happened, the lowest buffer and the time spent under 2 seconds, the network rate against the stream's, how far behind live it is, the display refresh rate, and how long a trace has been watching. All of it fits the panel with no scrolling at 1280x720. Nothing else changed. Your accounts, favourites and every setting are kept."
+ "versionCode": 239,
+ "versionName": "1.1.214",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.214.apk",
+ "size": 6343508,
+ "sha256": "ccb9f4ae8e2611505243eef6a8e43cc795515516d7629cc51162c0fb8e526617",
+ "notes": "1.1.214: the app no longer takes its own byte supply away from a channel because the platform player stopped without saying why. That memory is now kept per channel address instead of per server, it lasts two minutes instead of thirty, and only our own source failing can set it. The ranged request gets the same treatment. While the supply is off the panel says which figures cannot exist on the platform player's own connection instead of printing question marks, and the source line counts down live. The remote's INFO window now updates about once a second while it is open, and both info surfaces fit between the top and bottom bars with no scrolling. The worst rebuffer now measures stalls after the picture only, every counter starts again with each stream, and a stall left over from an earlier attempt is discarded. A live channel is never carried over from the corner preview on the built-in player, so coming back to a channel shows the live edge and not the old scene. The decoder line says hardware, software or not reported, and the panel records the frames, the time since the last frame and the position when a stall happens. The zap line now names its two clocks. Nothing else changed. Your accounts, favourites and every setting are kept."
 }

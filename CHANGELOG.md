@@ -4,6 +4,18 @@ One entry per release, newest first. The version code is the number the app and 
 
 Releases before 1.1.22 are not listed. The app existed in earlier builds, but there is no record of what changed in them, so nothing is claimed here.
 
+## 1.1.214 (239)
+
+- Our own byte supply is no longer switched off because the platform player stopped without a reason. That memory is kept per channel address, lasts two minutes instead of thirty, and only our own source failing can set it.
+- The ranged request is remembered the same way: per address, with a cooldown, never for good.
+- While the supply is off, the panel names the figures that cannot exist on the platform player's own connection instead of printing question marks, and the source line counts down live.
+- The remote's INFO window updates about once a second while it is open, from its own tick.
+- Both info surfaces fit between the top and bottom bars with no scrolling.
+- The worst rebuffer measures stalls after the picture only; every counter starts again with each stream; a rebuffer older than the current start is discarded.
+- A live channel is never carried over from the corner preview on the built-in player, so coming back to a channel shows the live edge, not the old scene.
+- The decoder line says hardware, software or not reported. The panel records the frames, the time since the last frame and the position when a stall happens.
+- The zap line names its two clocks: the picture from the press, the phases from the last start.
+
 ## 1.1.213 (238)
 
 - The information panel is filled with the app's own background instead of a see-through black, so the picture no longer shows through the text.
