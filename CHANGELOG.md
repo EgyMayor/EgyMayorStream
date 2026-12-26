@@ -4,6 +4,17 @@ One entry per release, newest first. The version code is the number the app and 
 
 Releases before 1.1.22 are not listed. The app existed in earlier builds, but there is no record of what changed in them, so nothing is claimed here.
 
+## 1.1.211 (236)
+
+- A channel that stops now says so in a card with three buttons: Retry, Next for the next channel, and Back. The yellow line keeps its words and still starts the channel again when pressed.
+- The count in the header has its own slot on the right, so the search field no longer changes width when the count changes.
+- An opening names its three steps - the saved list, the provider, the section - and marks the one that is running. A failure appears in the same place, with a Retry button under it.
+- The information panel leads with four numbers: the attempt, the buffer ahead against its target, the decoder, and the stalls. Every line it carried before is still under them.
+- Size and Columns: the chosen value is the one filled with the accent colour, and a line under both groups says what is set.
+- A save of the accounts can no longer be read back as the previous list when the device's keystore is unavailable.
+- A dialog's text is cleaned of addresses like every other surface, so a provider error cannot show an address with the account in it.
+- A poster that will not decode is deleted and fetched once more, instead of being fetched again on every scroll.
+
 ## 1.1.210 (235)
 
 - The server list carried inside the app is now the same list the app downloads, so a box that starts with no connection offers the same servers as one that has just fetched it.

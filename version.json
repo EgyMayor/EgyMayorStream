@@ -1,8 +1,8 @@
 {
- "versionCode": 235,
- "versionName": "1.1.210",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.210.apk",
- "size": 6327120,
- "sha256": "2643411d0c98c9eb7b6eb30e75bc34c88c3c20f0a10408e46fecf8b486216516",
- "notes": "1.1.210: the server list carried inside the app is now the same list the app downloads, so a box that starts with no connection offers the same servers as one that has just fetched it. The decoder library is stored uncompressed in the app file and loaded from it instead of being unpacked on install; playback is unchanged and the download is about 1.3 MB larger. The page, the README and the changelog now name this build. Your accounts, favourites and every setting are kept."
+ "versionCode": 236,
+ "versionName": "1.1.211",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.211.apk",
+ "size": 6327127,
+ "sha256": "2551d55ee3f0b3c87f0ed68372190b19e0c7fc32fc65b9fc39494e78f9caa742",
+ "notes": "1.1.211: a channel that stops now says so in a card with three buttons - Retry, Next for the next channel, and Back. The count in the header has its own place on the right, an opening names its three steps and shows a failure with a Retry button, the information panel leads with four numbers, and Size and Columns fill the chosen value instead of marking it with a dot. Three fixes: a save of the accounts cannot be replaced by the previous list, a dialog cannot show an address with your account in it, and a poster that will not load is fetched again once instead of on every scroll. Your accounts, favourites and every setting are kept."
 }
