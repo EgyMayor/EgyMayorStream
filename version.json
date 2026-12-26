@@ -1,8 +1,8 @@
 {
- "versionCode": 242,
- "versionName": "1.1.217",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.217.apk",
- "size": 6343506,
- "sha256": "b1e8d0237439a6fd501c8582e395183d21cb006364146110e10ad2ba89a73857",
- "notes": "1.1.217: a live channel that hiccups is no longer torn down on the first short stall - the picture has 12 seconds to recover, and the reopen is skipped if it came back while we waited, so a hiccup the player's own retry recovers no longer costs the buffer it had built. A channel that has actually stalled here starts with a deeper cushion - four seconds more, never past the top live tier - and goes back to the short start after two clean starts. INFO shows which cushion was used and why. Nothing else changed. Your accounts, favourites and every setting are kept."
+ "versionCode": 243,
+ "versionName": "1.1.218",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.218.apk",
+ "size": 6343510,
+ "sha256": "ecfaafd05587086e348030180951440228221322c3769ad1ecfd20522e26246c",
+ "notes": "1.1.218: a channel whose address is a playlist now opens on ExoPlayer whatever the Player menu says, on the playlist address itself rather than the first address the channel lists - that was the first attempt spent and the thirty seconds before a picture on those channels. The stop line is shown only when the channel is finally dead: while a retry or a reopen is in flight the screen says the ordinary opening line, and the stop line clears itself the moment the picture arrives. Nothing else changed. Your accounts, favourites and every setting are kept."
 }

@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.218 (versionCode 243)
+
+- A channel whose address is a playlist opens on ExoPlayer whatever the Player menu says, and opens on the playlist
+  address itself rather than the first address the channel lists. That was the first attempt spent and the thirty
+  seconds before a picture on those channels.
+- The stop line appears only when the channel is finally dead: while a retry or a reopen is in flight the screen says
+  the ordinary opening line, and the line clears itself the moment the picture arrives.
+
 ## 1.1.217 (versionCode 242)
 
 - A live channel that hiccups is no longer torn down on the first short stall: the picture has 12 seconds to recover,
