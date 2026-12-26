@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.217 (versionCode 242)
+
+- A live channel that hiccups is no longer torn down on the first short stall: the picture has 12 seconds to recover,
+  and the reopen is skipped if it came back during the wait, so the buffer it had built is kept.
+- A channel that has actually stalled here starts with a deeper cushion - four seconds more, never past the top live
+  tier - and goes back to the short start after two clean starts.
+- INFO shows which cushion was used and why.
+
 ## 1.1.216 (versionCode 241)
 
 - The failure card is gone. A stream that stops is reported by the one line that says what happened, with Retry, Next
