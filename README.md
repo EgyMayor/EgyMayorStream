@@ -2,7 +2,7 @@
 
 Each version has its own release. 1.1.70 does not exist.
 
-The current build is 1.1.218. Builds from 1.1.91 on are in the `old-apks` folder of this repository and are listed by [the download page](https://egymayor.github.io/EgyMayorStream/). The table below lists the earlier releases, each of which has its own tagged release.
+The current build is 1.1.219. Builds from 1.1.91 on are in the `old-apks` folder of this repository and are listed by [the download page](https://egymayor.github.io/EgyMayorStream/). The table below lists the earlier releases, each of which has its own tagged release.
 
 | Version | Release |
 | --- | --- |

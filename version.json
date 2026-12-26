@@ -1,8 +1,8 @@
 {
- "versionCode": 243,
- "versionName": "1.1.218",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.218.apk",
- "size": 6343510,
- "sha256": "ecfaafd05587086e348030180951440228221322c3769ad1ecfd20522e26246c",
- "notes": "1.1.218: a channel whose address is a playlist now opens on ExoPlayer whatever the Player menu says, on the playlist address itself rather than the first address the channel lists - that was the first attempt spent and the thirty seconds before a picture on those channels. The stop line is shown only when the channel is finally dead: while a retry or a reopen is in flight the screen says the ordinary opening line, and the stop line clears itself the moment the picture arrives. Nothing else changed. Your accounts, favourites and every setting are kept."
+ "versionCode": 244,
+ "versionName": "1.1.219",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.219.apk",
+ "size": 6343502,
+ "sha256": "d5421ad87b6e85a842de12a77cc970be1924e1a11c9249ccc86ab4334b24322e",
+ "notes": "1.1.219: a live channel that has not produced a picture tries its other address form after four seconds instead of twelve, while a channel that was playing and then stopped still gets twelve before anything is torn down. The start lines now say \"Starting (12 s)...\" with no advice to switch player - that advice appears only when the channel is finally dead. A channel whose address is a playlist opens on ExoPlayer on the playlist address, and the Built-in player now tries the channel's other address form itself and remembers the one that failed, so it no longer needs Media3 to play a channel once before it works. Nothing else changed. Your accounts, favourites and every setting are kept."
 }

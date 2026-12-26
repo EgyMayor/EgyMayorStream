@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.1.219 (versionCode 244)
+
+- A live channel that has not produced a picture tries its other address form after four seconds instead of twelve;
+  a channel that was playing and then stopped still gets twelve before anything is torn down.
+- The start lines say "Starting (12 s)..." and carry no advice to switch player while the app is still working; that
+  advice appears only when the channel is finally dead.
+- A channel whose address is a playlist opens on ExoPlayer, on the playlist address itself.
+- The Built-in player tries the channel's other address form itself and remembers the one that failed, so it no longer
+  needs Media3 to have played the channel once.
+
 ## 1.1.218 (versionCode 243)
 
 - A channel whose address is a playlist opens on ExoPlayer whatever the Player menu says, and opens on the playlist
