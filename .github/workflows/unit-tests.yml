@@ -22,8 +22,12 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Android SDK
-        uses: android-actions/setup-android@v3
+      # The ubuntu runner image already carries the Android SDK, so nothing is installed here. setup-android was tried
+      # first and failed on this image ("Failed to find package 'tools'"), which is why it is not used.
+      - name: Android SDK present
+        run: |
+          echo "ANDROID_HOME=$ANDROID_HOME"
+          ls "$ANDROID_HOME/platforms" || true
 
       - name: Gradle cache
         uses: actions/cache@v4
