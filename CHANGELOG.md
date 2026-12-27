@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.1.220 (versionCode 245)
+
+- Sorting a large section folds each name once and sorts on the folded keys. Measured on 97,798 names, about two
+  seconds became about a quarter of a second. Default order is untouched.
+- Search reads the name where it is stored, so a keystroke no longer builds and folds a string for every row.
+- Live channel numbers are one number per row instead of a map entry with two strings each, which takes tens of MB
+  off the Live list.
+- The server check is skipped on a server that already answered and whose player name is remembered: one less round
+  trip before a film starts on a known server. A server with no memory still gets the check, and a refusal still says
+  so in the same words.
+- The header row carries the four icons with every label whole, and Settings on the screen at 42 px.
+
 ## 1.1.219 (versionCode 244)
 
 - A live channel that has not produced a picture tries its other address form after four seconds instead of twelve;
