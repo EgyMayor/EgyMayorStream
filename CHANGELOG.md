@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.1.222 (versionCode 247)
+
+- The category column is 35 percent of the width on every screen with the two panes, so counted and Arabic names are
+  not cut. The selected category carries a thin accent bar on its left edge and the channel count sits in a quiet chip.
+- One INFO window: the remote's INFO key opens the same panel the on-screen button does, and the Player, Buffer and
+  List menus cannot be on screen with it. Closing it leaves nothing behind.
+- The player row applies to the section you are in, and says so: inside Live it sets every live channel on every server
+  and account and leaves Films, Series and Quran untouched. It no longer clears other sections' choices.
+- A channel that delivered nothing on Media3 is remembered and opens on Built-in next time, chosen before the start.
+- The panel says "NOTHING ARRIVING" with the time waited and the loader's own words when zero bytes have arrived,
+  instead of calling it buffering. The "platform player owns the connection" line only appears on the built-in player.
+
 ## 1.1.221 (versionCode 246)
 
 - The header buttons take a minimum height from the line they draw and grow when they need it, so no label can be

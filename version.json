@@ -1,8 +1,8 @@
 {
- "versionCode": 246,
- "versionName": "1.1.221",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.221.apk",
- "size": 6343500,
- "sha256": "cd6d0d3a68792bcdd61a49065faf5c5841a60a7655b468f3eb089d2f121dec2c",
- "notes": "1.1.221: the top bar, and the INFO panel's edges. Every header button now takes a MINIMUM height from the line it actually draws and grows if it needs to, so a label cannot be drawn past the bottom of its own button on any box - which is the cut you photographed. The two picture buttons draw their art scaled inside the button instead of at a fixed size, so an icon cannot be cut either. A one-letter account name keeps a 40 dp box, so it is a rounded box and not the narrow pill in your photo. The row keeps a 12 dp inset at both ends so the first and last buttons are not touching the screen edge. In the INFO panel the rows that do not fit are counted honestly (it says how many are not shown) and hidden completely, and the volume and brightness readouts step aside while the panel is open - those were the two stray characters beside it. The player bar fits 640 dp, so \"List: Auto\" is whole. Nothing else changed: no engine, buffer, address or server logic is touched. Your accounts, favourites and every setting are kept."
+ "versionCode": 247,
+ "versionName": "1.1.222",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.222.apk",
+ "size": 6343505,
+ "sha256": "893bed5dbf14c6b7ec791d3c57e8218ad439550e8dcbd0ed20a1a4c8a0c933eb",
+ "notes": "1.1.222: the category column at 35 percent, one INFO window, the player row per section, and the panel telling the truth about a dead connection. The category column is a plain 35 percent of the width on every screen with the two panes, so names like \"BEIN SPORTS 1080I (25)\" and the Arabic ones are no longer cut. The selected category carries a thin accent bar on its left edge, and the channel count sits in a quiet chip. INFO is one window: the remote's key now opens the same panel the button does, and the Player, Buffer and List menus can never be on screen with it. The player row applies to the section you are in - inside Live it sets every live channel and leaves Films, Series and Quran alone - and it says so. A channel that delivered nothing on Media3 is remembered and goes back to Built-in, and the panel now says \"NOTHING ARRIVING\" with the time and the loader's own words instead of calling it buffering. Nothing else changed: no engine rule, buffer, address or server logic. Your accounts, favourites and every setting are kept."
 }
