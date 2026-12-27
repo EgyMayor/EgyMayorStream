@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.1.221 (versionCode 246)
+
+- The header buttons take a minimum height from the line they draw and grow when they need it, so no label can be
+  drawn past the bottom of its own button whatever font the box reports. The two picture buttons draw their art inside
+  the button, so the icons cannot be cut either, and a one-letter account name keeps a 40 dp box instead of drawing as
+  a narrow pill. The row keeps a 12 dp inset at both ends.
+- The INFO panel counts the rows it cannot fit honestly and hides them completely, so no half row and no stray
+  characters are drawn at its edges. The volume and brightness readouts step aside while the panel is open.
+- The player bar fits a 640 dp screen, so "List: Auto" is whole.
+
 ## 1.1.220 (versionCode 245)
 
 - Sorting a large section folds each name once and sorts on the folded keys. Measured on 97,798 names, about two
