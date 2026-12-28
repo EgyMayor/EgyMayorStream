@@ -1,3 +1,12 @@
+# 1.1.224 - 29 December 2026
+
+- Media3 is the default player for every section except Quran radio. Your own pick for a section, what a channel has proved it plays on, and the playlist and high-rate rules still outrank it, and nothing switches engine while a channel plays.
+- The information panel sits between the top line and the transport row: its top edge comes from what the top bar really draws, so the channel name, the LIVE mark and the resolution stay readable, and its bottom edge stops above the transport row while that row is up.
+- Four ways out of the panel: OK, BACK, the remote's OK wherever the focus is, and a press anywhere on the panel.
+- The surface is black from the moment a channel opens until that channel draws its own frame, so a dead channel can no longer show the previous channel's picture.
+- A channel whose engine was marked failed can try that engine again after a fresh open.
+- The panel records the video track, whether this box can decode it, and the player's own error.
+
 # Changelog
 
 ## 1.1.223 (versionCode 248)

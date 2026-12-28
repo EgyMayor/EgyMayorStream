@@ -1,8 +1,8 @@
 {
- "versionCode": 248,
- "versionName": "1.1.223",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.223.apk",
- "size": 6343505,
- "sha256": "3c3ab3b317ec1d8974f86e0067334762fe4bf6da0188447185e5096dbca73299",
- "notes": "1.1.223: the INFO panel's button and its place. OK is now a child of the screen positioned from the panel's own geometry and brought to the front, so the button you see is the button that answers, on the remote, a mouse or a touch; BACK closes the panel too, so there is always a way out. The panel's width, height and position come from one function and are centred on the screen, so it cannot draw past an edge. The lines the player puts over the picture wrap inside the screen instead of running off both sides, the recovery line has its own lane above the transport row, and a channel that delivered nothing on Media3 is remembered and opens on Built-in next time. The player name is remembered per server and rotates before the address form, and a live channel no longer pays the server probe, so a start like the one in your trace costs a couple of seconds instead of fifteen. Nothing else changed: no engine rule, buffer, address or server logic. Your accounts, favourites and every setting are kept."
+ "versionCode": 249,
+ "versionName": "1.1.224",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.224.apk",
+ "size": 6343502,
+ "sha256": "8a6d077ad4d7d9397382ccdabe8e01ba4f320dc3622b11605cb1ec9393622459",
+ "notes": "1.1.224: the information panel, the picture it sits on, and the engine default. Media3 is now the default for every section except Quran radio, so a channel no longer starts on Built-in first; your own pick for a section, what a channel has proved it plays on, and the playlist and rate rules still outrank it. The panel sits between the top line and the transport row: its top edge comes from what the top bar really draws, so the channel name, the LIVE mark and the resolution stay readable, and its bottom edge stops above the transport row when the row is up. Four ways out: OK, BACK, the remote's OK wherever the focus is, and a press anywhere on the panel. The surface is black from the moment a channel opens until that channel draws its own frame, so a dead channel can no longer show the previous channel's picture, and the 'no frames rendered' line is true when it appears. A channel whose engine was marked failed can try that engine again after a fresh open, and the panel now records the video track, whether this box can decode it, and the player's own error, so a HEVC channel can be told apart from an extractor fault. Nothing else changed: no address, server or buffer logic."
 }
