@@ -7,6 +7,16 @@
 - A channel whose engine was marked failed can try that engine again after a fresh open.
 - The panel records the video track, whether this box can decode it, and the player's own error.
 
+# 1.1.225 - 29 December 2026
+
+- The Player menu is as you photographed it: Media3, Built-in, External, then Apply Media3 to Live only and Apply Media3 to Live, Movies, Series, with the engine name following your pick; a second press takes it back.
+- A live channel no longer waits for a buffer it cannot hold. The panel prints the target it can reach beside the one it wants, and says in words when even that is under a second of media.
+- One line at a time over the picture: a new message replaces the old, and the starting line goes the moment the channel draws its first frame.
+- The surface is black from the moment a channel opens until that channel draws its own frame.
+- The panel sits between the top line and the transport row and prints its own rectangle; it also records the video tracks the extractor found and whether this box can decode them.
+- A channel whose engine was marked failed can try it again after a fresh open.
+- Held: the three-column rebuild of the INFO panel.
+
 # Changelog
 
 ## 1.1.223 (versionCode 248)
