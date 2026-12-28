@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.1.223 (versionCode 248)
+
+- INFO: OK closes the panel on the remote, a mouse and a touch, and BACK closes it as well. The button is a child of the
+  screen positioned from the panel's geometry and brought to the front, so nothing drawn over it can take the click.
+- INFO: width, height and position come from one function and are centred on the screen; the panel cannot draw past an
+  edge.
+- The player's message lines wrap inside the screen, and the recovery line has its own lane above the transport row.
+- A channel that delivered nothing on Media3 is remembered and opens on Built-in next time.
+- The player name is remembered per server and rotates before the address form changes; a live channel no longer pays
+  the server probe, and an attempt with another one behind it gives up in two seconds.
+
 ## 1.1.222 (versionCode 247)
 
 - The category column is 35 percent of the width on every screen with the two panes, so counted and Arabic names are
