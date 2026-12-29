@@ -1,3 +1,15 @@
+# 1.1.227 - 29 December 2026
+
+- One counter, one place: stalls and reloads are drawn in the two tiles and no longer repeated in the body, so the
+  panel cannot say 'stalls 1' in one column and 'STALLS 3' in another.
+- FREEZES is spelled right.
+- A number that cannot exist says why: BITRATE reads 'n/a (the player reports no bitrate for this stream)' and HEALTH
+  ahead reads 'n/a (the platform player reports no buffered duration)' instead of a question mark.
+- The cut list is applied field by field, so the settings and echoes he asked to have cut are gone from the body
+  (level match, volume, speed, mode, worst, under 2s, pick, mute, the trace watch clock, 'asked nothing') while every
+  number he reads stays.
+- The panel fits at 1280x720 with nothing dropped: the six lines that fell off the bottom of his screen are back.
+
 # 1.1.224 - 29 December 2026
 
 - Media3 is the default player for every section except Quran radio. Your own pick for a section, what a channel has proved it plays on, and the playlist and high-rate rules still outrank it, and nothing switches engine while a channel plays.

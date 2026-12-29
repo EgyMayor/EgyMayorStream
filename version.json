@@ -1,8 +1,8 @@
 {
- "versionCode": 251,
- "versionName": "1.1.226",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.226.apk",
- "size": 6359885,
- "sha256": "e066829184fdb9cb0c86b9f64efcb1dd9c6ba9070ac871917e1bb754b4b2cae6",
- "notes": "1.1.226: the buffer, the lines over the picture, the preview, and the INFO panel. The buffer's allocator was never told how many bytes the cushion needs - one method was empty - so a 12 MB target sat on a 3 MB allocator and the picture was fed one frame at a time while the sound played clean. It is sized from the stream's own bitrate and the target now, and the cushion is floored by that bitrate instead of being shortened because the box is LOWRAM. One line owns everything the player draws over the picture: it sits at the bottom above the transport row, the first rendered frame clears it unconditionally, and the recovery line says the channel reopened instead of 'App recovered' in the middle of the screen. The corner preview starts the built-in player only once its surface exists, and falls back to the other engine once before it reports a failure. Live stays on the built-in player. The INFO panel is rebuilt: four headings - Player, Buffer, Health, Start - with settings and echoes cut, the allocator printed against its target, and it fits at 1280x720 with nothing dropped. Held: the sound-with-no-picture and full-screen drop work (surface state and video size printing) is not finished, so it is not in this build."
+ "versionCode": 252,
+ "versionName": "1.1.227",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.227.apk",
+ "size": 6359892,
+ "sha256": "c8f01320f2878adefce86832c0cb3308806b637fc67840652ab8a794e8007ea2",
+ "notes": "1.1.227: the INFO panel's own fixes. The counter that contradicted itself is one number in one place: stalls and reloads live in the two tiles and are no longer repeated in the body. FREEZES is spelled right. The two placeholders that read as question marks now give the reason in words - BITRATE says the player reports no bitrate for this stream, and HEALTH ahead says the platform player reports no buffered duration. The settings and echoes he asked to have cut are cut field by field, so LEVEL MATCH, VOLUME, SPEED, MODE, WORST, UNDER, PICK, MUTE and the rest are gone from the body while every number he reads stays. The panel fits at 1280x720 with nothing dropped, so the six lines that used to fall off his screen are back. NOT in this build: the playlist byte source for the built-in player, the panel hang fix with the Muse layout, and the honest dead verdict. Those are next."
 }
