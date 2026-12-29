@@ -1,8 +1,8 @@
 {
- "versionCode": 252,
- "versionName": "1.1.227",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.227.apk",
- "size": 6359892,
- "sha256": "c8f01320f2878adefce86832c0cb3308806b637fc67840652ab8a794e8007ea2",
- "notes": "1.1.227: the INFO panel's own fixes. The counter that contradicted itself is one number in one place: stalls and reloads live in the two tiles and are no longer repeated in the body. FREEZES is spelled right. The two placeholders that read as question marks now give the reason in words - BITRATE says the player reports no bitrate for this stream, and HEALTH ahead says the platform player reports no buffered duration. The settings and echoes he asked to have cut are cut field by field, so LEVEL MATCH, VOLUME, SPEED, MODE, WORST, UNDER, PICK, MUTE and the rest are gone from the body while every number he reads stays. The panel fits at 1280x720 with nothing dropped, so the six lines that used to fall off his screen are back. NOT in this build: the playlist byte source for the built-in player, the panel hang fix with the Muse layout, and the honest dead verdict. Those are next."
+ "versionCode": 253,
+ "versionName": "1.1.228",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.228.apk",
+ "size": 6359888,
+ "sha256": "1e5a7234cd989e5cb025ef3b372912ade520fa08b2954266ca2f3a5a39d2a7da",
+ "notes": "1.1.228: tonight's player work, all of it. The playlist form now plays on the built-in player from our own byte source, so the cushion, the bytes held and the arrival rate are real numbers on his commonest live channel instead of \"n/a\". Each segment is handed to the player as it arrives instead of after the whole file, and the playlist is read ahead of the start, so the wait before the first picture is shorter. The INFO panel no longer asks the player anything while it is being drawn - the codec list alone was being enumerated on every pass - so opening it and closing it is free; it is full width, three columns, and carries a trace of the rate arriving and the cushion held at each step from the tap, plus a SURFACE line that says whether the player had a surface and what size picture it decoded. An error from an attempt that is over comes off the panel with the first frame, Media3 prints its own error code and message, and every failure that used to be swallowed on the surface, the player start and the engine handover now lands on the panel and in the report. A channel is marked dead only when every address it carries has failed, the mark clears on the first frame, and zapping no longer skips a marked channel. The handover between the two players waits out the old connection, and the status line names the engine that can play a channel when the one that failed is not it. NOT in this build: the 16 KB page alignment of the ffmpeg library, which needs a rebuilt artifact."
 }

@@ -1,3 +1,20 @@
+# 1.1.228 - 30 December 2026
+
+- The playlist form plays on the built-in player from our own byte source: the cushion, the bytes held and the
+  arrival rate are measured numbers now, and the panel prints them.
+- A segment is handed to the player as it arrives, and the playlist is read ahead of the start, so the picture comes
+  sooner on the form most of his live channels use.
+- The INFO panel asks the player nothing while it is being drawn, so opening and closing it no longer holds the
+  picture. It is full width with three columns and a trace of the rate and the cushion at each step from the tap.
+- A SURFACE line says whether the player had a surface and what size picture it decoded: the built-in player attaches
+  its surface before it starts and re-attaches it when it comes back.
+- An error from an attempt that is over comes off the panel with the first frame, and Media3 prints its own error
+  code and message instead of a question mark.
+- A channel is marked dead only when every address it carries has failed, the mark clears on the first frame, and
+  Next no longer skips a marked channel.
+- The handover between the two players waits out the old connection, and the status line names the player that can
+  play a channel when the one that failed is not it.
+
 # 1.1.227 - 29 December 2026
 
 - One counter, one place: stalls and reloads are drawn in the two tiles and no longer repeated in the body, so the
