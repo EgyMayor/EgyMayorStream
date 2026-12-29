@@ -7,6 +7,13 @@
 - A channel whose engine was marked failed can try that engine again after a fresh open.
 - The panel records the video track, whether this box can decode it, and the player's own error.
 
+# 1.1.226 - 29 December 2026
+
+- The buffer's allocator is sized from the stream's own bitrate and the target, so it can hold what the panel says it is filling to. The cushion is floored by the bitrate, so a small heap costs bytes, not seconds.
+- One line owns everything drawn over the picture: bottom of the screen, cleared by the first rendered frame, and the recovery line says the channel reopened.
+- The corner preview starts the built-in player on its surface and tries the other engine once before failing. Live stays on the built-in player.
+- The INFO panel is rebuilt with four headings - Player, Buffer, Health, Start - settings cut, and it fits at 1280x720 with nothing dropped.
+
 # 1.1.225 - 29 December 2026
 
 - The Player menu is as you photographed it: Media3, Built-in, External, then Apply Media3 to Live only and Apply Media3 to Live, Movies, Series, with the engine name following your pick; a second press takes it back.
