@@ -1,8 +1,8 @@
 {
- "versionCode": 266,
- "versionName": "1.1.241",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.241.apk",
- "size": 6376266,
- "sha256": "35ffc7d3350873733d3b3a908f23da0a74a7d37770b2698757c64687e574f367",
- "notes": "1.1.241: the update address is new, because the old one was cached on his box and answered 404 for up to ten minutes. Everything from 1.1.240 is in it: Media3 back on the 1.3.1 line, tunneling on for live, the panel's FORM line printing every switch, the decode-fault step to Built-in, the info panel always closing from the remote and never reading the player on the main thread, the bars hiding on their timer again, the attempt figure honest past the budget, READY as the start, the decoder changed once, the proven form and decoder pinned, the wheel on the pane under the pointer, and the 503 wording."
+ "versionCode": 267,
+ "versionName": "1.1.242",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.242.apk",
+ "size": 6376270,
+ "sha256": "2b239b32298c6e243189713578f63dff7c6d8dab7938a052082bf12e41a4fe33",
+ "notes": "1.1.242: the info panel is a snapshot again - built once when it opens, never rebuilt or re-read while it is open, so it cannot hang the box; closing and reopening takes a fresh reading. Two Media3 switches changed: the frame-rate strategy is off for live (the platform's own timing, as the Built-in player uses) and the platform's video decoder is offered first for every stream, not only once one is known. The panel's FORM line prints every switch including fps. Everything from 1.1.241 is in it."
 }
