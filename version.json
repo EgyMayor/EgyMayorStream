@@ -1,8 +1,8 @@
 {
- "versionCode": 261,
- "versionName": "1.1.236",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.236.apk",
- "size": 6376277,
- "sha256": "5242d4fff60f2da9edf66ae8cf278d2dfe4013beaacc60b0c200fac05b618e3e",
- "notes": "1.1.236: everything in the app. A Media3 'decoder cannot keep up' now goes straight to the Built-in player on that channel instead of spending four attempts, and the channel remembers the player that worked. A codec name alone no longer moves a channel onto Media3 - it needs a real refusal on this box. Live is allowed the non-seamless adaptation step and has no bitrate cap, so a player that is dropping frames can move off the track it cannot sustain. The panel's FORM line prints the configuration each attempt used. The info panel never reads the player on the main thread, takes no focus and has no dialog. A rendered frame is no longer the start - READY is - and a picture that never starts says so by its own name and tries decoder, audio, player, never the address form or the agent. A frozen picture changes the decoder once. The form and the decoder that proved themselves are pinned. Nothing is missing from the app. Not in it: 16 KB page alignment, which needs a rebuilt library."
+ "versionCode": 262,
+ "versionName": "1.1.237",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.237.apk",
+ "size": 6524505,
+ "sha256": "bfdc327283d848e16707096011ff613a3f754ab18e41d1f915283b15d289699e",
+ "notes": "1.1.237: 16 KB page alignment. Media3 is on 1.6.1 and the ffmpeg extension on its matching 1.6.1 build; the native library in this APK is 16 KB aligned on arm64-v8a and armeabi-v7a, read out of the built APK. Everything from 1.1.236 is in it: Media3 decode faults go straight to the Built-in player, a codec name alone no longer moves a channel onto Media3, live is allowed the non-seamless step with no bitrate cap, the panel prints its configuration and never reads the player on the main thread, READY is the start, a frozen picture changes the decoder once, and the proven form and decoder are pinned. Nothing is missing."
 }
