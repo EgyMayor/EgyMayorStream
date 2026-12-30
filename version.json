@@ -1,8 +1,8 @@
 {
- "versionCode": 258,
- "versionName": "1.1.233",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.233.apk",
- "size": 6376283,
- "sha256": "5673ce0937d1f9d26a55ed82c6ebcee3e4a113efc672eb1cd754fea83424aca4",
- "notes": "1.1.233: a rendered frame is no longer counted as the start - READY is. A picture that never starts says so by its own name (picture rendered but playback never started, renderer hang) and tries a different decoder, then audio, then player, never the address form or the user agent. A frozen picture changes the decoder once and then stops changing it. The address form that produced a picture is never rotated away from, and the proven decoder is pinned on every attempt. The info panel takes no focus of its own and the old INFO dialog is deleted. Everything from 1.1.232 is in it. Not in it: 16 KB page alignment, which needs a rebuilt library."
+ "versionCode": 259,
+ "versionName": "1.1.234",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.234.apk",
+ "size": 6376278,
+ "sha256": "5fd29e955798cd509236be5f9c3ff7ce5aee93f3a997cf9da00816f3d3512b23",
+ "notes": "1.1.234: the info panel no longer reads the player on the main thread. Opening it costs one post - the sampler thread takes the sample and the panel draws it when it lands - so an INFO press cannot hang the app. The panel takes no focus of its own, and the old INFO dialog is deleted. Also in it, from 1.1.233: a rendered frame is not the start, READY is; a picture that never starts says so by its own name and tries a different decoder, then audio, then player, never the address form or the user agent; a frozen picture changes the decoder once; the form that produced a picture is never rotated away from and the proven decoder is pinned on every attempt. Not in it: 16 KB page alignment, which needs a rebuilt library."
 }
