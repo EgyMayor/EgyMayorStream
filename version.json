@@ -1,8 +1,8 @@
 {
- "versionCode": 262,
- "versionName": "1.1.237",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.237.apk",
- "size": 6524505,
- "sha256": "bfdc327283d848e16707096011ff613a3f754ab18e41d1f915283b15d289699e",
- "notes": "1.1.237: 16 KB page alignment. Media3 is on 1.6.1 and the ffmpeg extension on its matching 1.6.1 build; the native library in this APK is 16 KB aligned on arm64-v8a and armeabi-v7a, read out of the built APK. Everything from 1.1.236 is in it: Media3 decode faults go straight to the Built-in player, a codec name alone no longer moves a channel onto Media3, live is allowed the non-seamless step with no bitrate cap, the panel prints its configuration and never reads the player on the main thread, READY is the start, a frozen picture changes the decoder once, and the proven form and decoder are pinned. Nothing is missing."
+ "versionCode": 263,
+ "versionName": "1.1.238",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.238.apk",
+ "size": 6524502,
+ "sha256": "8a4b89b5ca56740b1f9fee4e4f9372faa099ae77bbdfa7a354e439051ea687ff",
+ "notes": "1.1.238: the info panel always closes from the remote - OK, ENTER and NUMPAD ENTER are answered by the activity on the key-down and consumed on the key-up, BACK closes it, and INFO toggles it. The top and transport bars hide on their timeout again: the timer no longer waits for window focus and re-posts itself forever, and the panel is the only thing that holds them up, re-arming the timer when it closes. The attempt figure no longer reads 18/5 - past the budget it stands alone and says the channel played here so it keeps trying. Everything from 1.1.237 is in it, including 16 KB alignment (Media3 1.6.1, native library 16 KB on both ABIs)."
 }
