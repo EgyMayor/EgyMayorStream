@@ -1,8 +1,8 @@
 {
- "versionCode": 268,
- "versionName": "1.1.243",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.243.apk",
- "size": 6376273,
- "sha256": "f827a45618dd2bc033116ef358d4996f2d0f268dd196bbebd23bea9e1818bb2d",
- "notes": "1.1.243: the attempt figure can no longer read past its budget - one source of truth, so no 8/5; a channel that spends all five attempts without ever playing now says so and stops instead of looping; a stopped channel no longer paints a stale frame as if it were live; the top and transport bars hide on their normal timer with the info panel up, and closing the panel does not force them back; the panel body is three measured columns of white text with no 'more lines not shown' line at all. Everything from 1.1.242 is in it."
+ "versionCode": 269,
+ "versionName": "1.1.244",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.244.apk",
+ "size": 6376270,
+ "sha256": "b518df5f0177e295de6ad8e4db162a3b37800b94c67b384e4628bd35de12324e",
+ "notes": "1.1.244: the switch-and-return fault. A channel that played, that he switched away from and came back to, could be handed the previous channel's player - its decoder and its reference to the surface. Now a player is parked only for a retry of the same channel and released across a switch, and if a configure still fails on a channel that has played, the app retries once with a brand-new player and the panel records FRESH CODEC. Everything from 1.1.243 is in it."
 }
