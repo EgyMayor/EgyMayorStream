@@ -1,8 +1,1 @@
-{
- "versionCode": 256,
- "versionName": "1.1.231",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.231.apk",
- "size": 6376271,
- "sha256": "39cd1333f22d90d82c955a92a5b26ceaa2361a4bd1089d614fa27e49a095fa20",
- "notes": "1.1.231: a channel the server answers 503 for now says it is not on air - his event-time channels - instead of reading like a fault. Everything from 1.1.230 is in it: a rendered frame counts as the start, nothing reconnects while the picture is moving, the attempt figure counts engines actually started, and the decoder memory and rebuild are in. Not in it: 16 KB page alignment, which needs a rebuilt library."
-}
+{"versionCode":257,"versionName":"1.1.232","apk":"old-apks/EgyMayorStream-1.1.232.apk"}
