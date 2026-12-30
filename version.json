@@ -1,8 +1,8 @@
 {
- "versionCode": 267,
- "versionName": "1.1.242",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.242.apk",
- "size": 6376270,
- "sha256": "2b239b32298c6e243189713578f63dff7c6d8dab7938a052082bf12e41a4fe33",
- "notes": "1.1.242: the info panel is a snapshot again - built once when it opens, never rebuilt or re-read while it is open, so it cannot hang the box; closing and reopening takes a fresh reading. Two Media3 switches changed: the frame-rate strategy is off for live (the platform's own timing, as the Built-in player uses) and the platform's video decoder is offered first for every stream, not only once one is known. The panel's FORM line prints every switch including fps. Everything from 1.1.241 is in it."
+ "versionCode": 268,
+ "versionName": "1.1.243",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.243.apk",
+ "size": 6376273,
+ "sha256": "f827a45618dd2bc033116ef358d4996f2d0f268dd196bbebd23bea9e1818bb2d",
+ "notes": "1.1.243: the attempt figure can no longer read past its budget - one source of truth, so no 8/5; a channel that spends all five attempts without ever playing now says so and stops instead of looping; a stopped channel no longer paints a stale frame as if it were live; the top and transport bars hide on their normal timer with the info panel up, and closing the panel does not force them back; the panel body is three measured columns of white text with no 'more lines not shown' line at all. Everything from 1.1.242 is in it."
 }
