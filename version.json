@@ -1,8 +1,8 @@
 {
- "versionCode": 264,
- "versionName": "1.1.239",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.239.apk",
- "size": 6376275,
- "sha256": "a95d8fa09bca475f975f820675e984b993d687e84c5b6f0c8dddfbf2c5d15cdb",
- "notes": "1.1.239: back on the Media3 1.3.1 line that played before, with the two configuration changes undone - the adaptation restriction and the bitrate cap are as they were. Everything else is in it: a Media3 decoder-cannot-keep-up goes straight to the Built-in player on that channel, a codec name alone never moves a channel onto Media3, the info panel always closes from the remote (OK, ENTER, NUMPAD ENTER, BACK, INFO) and never reads the player on the main thread, the top and transport bars hide on their timeout again, the attempt figure reads honestly past the budget, READY is the start, a frozen picture changes the decoder once, the proven form and decoder are pinned, the wheel belongs to the pane under the pointer, and the 503 wording."
+ "versionCode": 265,
+ "versionName": "1.1.240",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.240.apk",
+ "size": 6376272,
+ "sha256": "8e2379e5a7bc8e898c3ff80bb41de3a4cba5c091c6fc1c82a83cee59415df450",
+ "notes": "1.1.240: one switch changed on the Media3 path - tunneling is ON for a live channel (it was off), because on a box with a hardware decoder that is the difference between frames reaching the display in step and out of step. The panel's FORM line now prints every switch: tunnel, async, nonSeamless, cap, load control, extension mode, so his next photo says whether it took. Asynchronous buffer queueing is not reachable in Media3 1.3.1 through its public API - the switch lives on the adapter factory the renderers factory keeps private - so it is not claimed and the line reads async=default. Everything from 1.1.239 is in it."
 }
