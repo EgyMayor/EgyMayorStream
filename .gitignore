@@ -1,0 +1,24 @@
+# Build output
+build/
+app/build/
+.gradle/
+*.aab
+*.ap_
+/app/*.apk
+/app/**/*.apk
+
+# Signing material and machine paths: never in history
+egy.jks
+*.jks
+*.keystore
+keystore.properties
+local.properties
+*.idsig
+
+# Internal engineering log
+HANDOFF.md
+
+# Editor / OS
+.idea/
+*.iml
+.DS_Store

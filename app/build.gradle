@@ -1,0 +1,94 @@
+plugins { id 'com.android.application' }
+android {
+  namespace 'com.egymayor.tv'
+  compileSdk 35
+  defaultConfig {
+    applicationId 'com.egymayor.tv'
+    minSdk 26
+    // Android's install warning is about the target level: Play Protect warns when the target is more than two
+    // versions below the device's Android version. 34 clears it on every phone shipping today and keeps the app's
+    // behaviour on older boxes unchanged, because platform changes are gated on the device's own API level.
+    targetSdk 34
+    versionCode 253
+    versionName (project.hasProperty("diag") ? "1.1.228-diag" : "1.1.228")
+    multiDexEnabled true
+    // Timing readout for the list and poster work. Off in every normal build; a diagnostic build is made with
+    // -Pdiag=1 and then carries the Diag instrumentation, a different APK from the one he runs day to day.
+    buildConfigField "boolean", "DIAG", (project.hasProperty('diag') ? "true" : "false")
+  }
+  // Signing material is read from keystore.properties, which is never committed: the passwords were in this file
+  // until the repository was created, and a repository with a signing password in it is not safe to push anywhere.
+  def ks = new Properties()
+  def ksFile = rootProject.file('keystore.properties')
+  if (ksFile.exists()) ks.load(new FileInputStream(ksFile))
+  // The signing material is not in the repository, so a plain checkout has no keystore. Rather than fail the build, the
+  // release signing config is only attached when the file it names is actually there: a checkout without it builds an
+  // unsigned release APK, and this machine, which has the keystore, signs exactly as before.
+  def ksPath = ks.getProperty('storeFile', '../egy.jks')
+  def hasKs = file(ksPath).exists()
+  signingConfigs { rel { storeFile file(ksPath); storePassword ks.getProperty('storePassword', ''); keyAlias ks.getProperty('keyAlias', 'egy'); keyPassword ks.getProperty('keyPassword', '')
+    enableV1Signing true; enableV2Signing true; enableV3Signing true } }
+  buildTypes { release { signingConfig hasKs ? signingConfigs.rel : null; minifyEnabled false; proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro' } }
+  sourceSets {
+    main {
+      // the timing readout lives in src/diag/java and is only compiled into a -Pdiag=1 build; a normal build
+      // gets the empty stand-in from src/stub/java, so the release APK carries none of it
+      if (project.hasProperty('diag')) java.srcDir 'src/diag/java'
+      else java.srcDir 'src/stub/java'
+    }
+  }
+  flavorDimensions 'engine'
+  productFlavors {
+    full {
+      dimension 'engine'
+      applicationId 'com.egymayor.tv'
+      ndk { abiFilters (project.findProperty('abi') ?: 'armeabi-v7a') }
+      resValue 'string', 'app_name', 'EgyMayor TV'
+    }
+    mpv {
+      dimension 'engine'
+      applicationId 'com.egymayor.liteiptv.mpv'
+      resValue 'string', 'app_name', 'LiteIPTV mpv'
+      ndk { if (project.hasProperty('abi')) abiFilters project.property('abi') else abiFilters 'armeabi-v7a', 'arm64-v8a' }
+    }
+    lite {
+      dimension 'engine'
+      applicationId 'com.egymayor.liteiptv'
+      resValue 'string', 'app_name', 'EgyMayor Stream'
+      // One ABI per build when -Pabi is given, so a build carrying LibVLC can be published as two small files
+      // instead of one that is too big to upload and too big to download over his connection.
+      ndk { if (project.hasProperty('abi')) abiFilters project.property('abi') else abiFilters 'armeabi-v7a', 'arm64-v8a' }
+    }
+  }
+  compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+  lint { abortOnError false; checkReleaseBuilds false }
+  // AGP 8 turns buildConfig off by default; the DIAG field is generated, so it has to be on.
+  buildFeatures { buildConfig true }
+  testOptions { unitTests { includeAndroidResources = true
+    all { maxHeapSize = "768m" } } }
+  // The native libraries are stored uncompressed in the APK and loaded from it, instead of being deflated and
+  // extracted on install. One line, no other change: AGP aligns them, and the platform loads an uncompressed .so
+  // straight out of the archive on API 23 and newer.
+  packaging { jniLibs { useLegacyPackaging false } }
+}
+dependencies {
+  testImplementation 'junit:junit:4.13.2'
+  testImplementation 'org.robolectric:robolectric:4.18.1'
+  testImplementation 'androidx.test:core:1.7.0'
+
+  implementation 'androidx.multidex:multidex:2.0.1'
+  // Media3 1.3.1 is the newest Media3 with a Jellyfin ffmpeg decoder built for it (1.3.1+2) and the newest that
+  // still builds on compileSdk 35 with AGP 7.4.2: one engine, no toolchain move in the same change as the player.
+  implementation 'androidx.media3:media3-exoplayer:1.3.1'
+  implementation 'androidx.media3:media3-exoplayer-hls:1.3.1'
+  implementation 'androidx.media3:media3-datasource:1.3.1'
+  // The local repack (libs/ffmpeg-ext-opus.aar) is built against the ExoPlayer 2 API and cannot load inside Media3,
+  // so lite takes the stock Jellyfin Media3 decoder for now. The opus/vorbis additions are an open item in HANDOFF:
+  // they need the extension rebuilt against Media3 with an NDK build.
+  liteImplementation 'org.jellyfin.media3:media3-ffmpeg-decoder:1.3.1+1'
+  mpvImplementation 'org.jellyfin.media3:media3-ffmpeg-decoder:1.3.1+1'
+  mpvImplementation 'dev.jdtech.mpv:libmpv:1.1.0'
+  mpvImplementation 'org.jetbrains.kotlin:kotlin-stdlib:1.8.22'
+  fullImplementation 'org.videolan.android:libvlc-all:3.6.2'
+}
+tasks.configureEach { t -> if (t.name.startsWith('check') && t.name.endsWith('AarMetadata')) t.enabled = false }

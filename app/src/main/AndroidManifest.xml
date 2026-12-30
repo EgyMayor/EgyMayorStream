@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <uses-permission android:name="android.permission.INTERNET"/>
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+  <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+  <!-- Only for the in-app folder browser on Android 10 and below; on 11 and above it is never requested and never
+       granted, and the browser is not offered there. -->
+  <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="29"/>
+  <!-- Android 11 and up only let an app see the packages it declares an interest in. Without this, the "Open in
+       another player" list would come back empty on every modern phone and box. -->
+  <queries>
+    <intent>
+      <action android:name="android.intent.action.VIEW"/>
+      <data android:mimeType="video/*"/>
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW"/>
+      <data android:mimeType="application/x-mpegURL"/>
+    </intent>
+  </queries>
+  <uses-feature android:name="android.hardware.touchscreen" android:required="false"/>
+  <uses-feature android:name="android.software.leanback" android:required="false"/>
+  <application android:name=".CrashReport" android:label="@string/app_name"
+      android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher_round" android:banner="@drawable/banner"
+      android:usesCleartextTraffic="true" android:theme="@android:style/Theme.DeviceDefault.NoActionBar" android:allowBackup="false" android:largeHeap="true"
+      android:requestLegacyExternalStorage="true">
+    <!-- Launcher is LoginActivity again: the update gate is out of the launch path in this build. -->
+    <activity android:name=".LoginActivity" android:exported="true" android:windowSoftInputMode="adjustResize">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN"/>
+        <category android:name="android.intent.category.LAUNCHER"/>
+        <category android:name="android.intent.category.LEANBACK_LAUNCHER"/>
+      </intent-filter>
+    </activity>
+    <activity android:name=".GateActivity" android:exported="false"/>
+    <provider android:name=".ReportExport" android:authorities="${applicationId}.report" android:exported="false" android:grantUriPermissions="true"/>
+    <receiver android:name=".InstallReceiver" android:exported="false"/>
+    <activity android:name=".MainActivity" android:exported="false" android:windowSoftInputMode="stateHidden|adjustPan"
+        android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode"/>
+    <activity android:name=".AccountsActivity" android:exported="false"
+        android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode"/>
+    <activity android:name=".SeriesActivity" android:exported="false"
+        android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode"/>
+    <activity android:name=".FolderPickerActivity" android:exported="false"
+        android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode"/>
+    <activity android:name=".BackupActivity" android:exported="false"
+        android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode"/>
+    <activity android:name=".PlayerActivity" android:exported="false" android:screenOrientation="sensorLandscape"
+      android:configChanges="orientation|screenSize|keyboardHidden|keyboard|smallestScreenSize|screenLayout|uiMode"/>
+  </application>
+</manifest>

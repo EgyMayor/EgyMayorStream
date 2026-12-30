@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- EgyMayorStream blue icon A - adaptive foreground (flat vector, glow omitted; PNG foreground has glow) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#282D38" android:pathData="M21.95,84.98 L40.18,67.9 L40.18,84.98 Z"/>
+    <path android:fillColor="#3C4352" android:pathData="M40.18,67.9 L62.58,84.98 L40.18,84.98 Z"/>
+    <path android:fillColor="#282D38" android:pathData="M56.13,84.98 L70.18,72.45 L70.18,84.98 Z"/>
+    <path android:fillColor="#3C4352" android:pathData="M70.18,72.45 L83.85,84.98 L70.18,84.98 Z"/>
+    <path android:fillColor="#2196F3" android:pathData="M50.05,28.64 a31.22,31.22 0 1,0 0.01,0 Z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M44.36,36.76 L44.36,52.71 L58.03,44.74 Z"/>
+    <path android:fillColor="#ECEEF2" android:pathData="M72.83,28.64 a17.17,17.17 0 1,0 0.01,0 Z"/>
+</vector>
