@@ -1,8 +1,8 @@
 {
- "versionCode": 253,
- "versionName": "1.1.228",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.228.apk",
- "size": 6359888,
- "sha256": "1e5a7234cd989e5cb025ef3b372912ade520fa08b2954266ca2f3a5a39d2a7da",
- "notes": "1.1.228: tonight's player work, all of it. The playlist form now plays on the built-in player from our own byte source, so the cushion, the bytes held and the arrival rate are real numbers on his commonest live channel instead of \"n/a\". Each segment is handed to the player as it arrives instead of after the whole file, and the playlist is read ahead of the start, so the wait before the first picture is shorter. The INFO panel no longer asks the player anything while it is being drawn - the codec list alone was being enumerated on every pass - so opening it and closing it is free; it is full width, three columns, and carries a trace of the rate arriving and the cushion held at each step from the tap, plus a SURFACE line that says whether the player had a surface and what size picture it decoded. An error from an attempt that is over comes off the panel with the first frame, Media3 prints its own error code and message, and every failure that used to be swallowed on the surface, the player start and the engine handover now lands on the panel and in the report. A channel is marked dead only when every address it carries has failed, the mark clears on the first frame, and zapping no longer skips a marked channel. The handover between the two players waits out the old connection, and the status line names the engine that can play a channel when the one that failed is not it. NOT in this build: the 16 KB page alignment of the ffmpeg library, which needs a rebuilt artifact."
+ "versionCode": 254,
+ "versionName": "1.1.229",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.229.apk",
+ "size": 6376277,
+ "sha256": "aa9ca9055279fb9309b82ffea5167432659b058a910a18f551c6c353c62ad67a",
+ "notes": "1.1.229: the player faults from tonight's photos. A stalled renderer is answered with a new player and the hardware decoder pinned instead of the same one reconnected; the decoder that drew a channel is remembered and a retry never repeats the one that failed; the first attempt on live is the plain player, with FFmpeg, normalize and the custom load control only after a real failure; a codec the built-in player cannot decode opens on Media3 by the pick, before the first frame; the channel that answers and sends nothing says so; the picture that freezes while the audio plays says so; five tries at 2, 4, 8, 16 and 30 seconds, then every 30 while a channel that has played stays open; dead-channel marks are gone; MP2 is named MP2; the Stream Info window is edge to edge with its own title. Not in it: 16 KB page alignment, which needs a rebuilt library."
 }
