@@ -1,8 +1,8 @@
 {
- "versionCode": 254,
- "versionName": "1.1.229",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.229.apk",
+ "versionCode": 255,
+ "versionName": "1.1.230",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.230.apk",
  "size": 6376277,
- "sha256": "aa9ca9055279fb9309b82ffea5167432659b058a910a18f551c6c353c62ad67a",
- "notes": "1.1.229: the player faults from tonight's photos. A stalled renderer is answered with a new player and the hardware decoder pinned instead of the same one reconnected; the decoder that drew a channel is remembered and a retry never repeats the one that failed; the first attempt on live is the plain player, with FFmpeg, normalize and the custom load control only after a real failure; a codec the built-in player cannot decode opens on Media3 by the pick, before the first frame; the channel that answers and sends nothing says so; the picture that freezes while the audio plays says so; five tries at 2, 4, 8, 16 and 30 seconds, then every 30 while a channel that has played stays open; dead-channel marks are gone; MP2 is named MP2; the Stream Info window is edge to edge with its own title. Not in it: 16 KB page alignment, which needs a rebuilt library."
+ "sha256": "b9a71358cdceab504c8a8982e115f5ebb4f034d7e05045b7a2650c549b6d7847",
+ "notes": "1.1.230: the fault his 1.1.229 photo showed. A rendered frame now counts as the start, so the app cannot decide a channel never started while its picture is on the screen, and nothing reconnects while the picture is moving. The attempt figure is the number of engines actually started, rebuilds included. LiveServeTest no longer depends on timing. Everything from 1.1.229 is in it. Not in it: 16 KB page alignment, which needs a rebuilt library."
 }
