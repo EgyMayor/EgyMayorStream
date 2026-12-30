@@ -1,8 +1,8 @@
 {
- "versionCode": 257,
- "versionName": "1.1.232",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.232.apk",
- "size": 6376275,
- "sha256": "243762d7875514c1b9a99f5225243f919dcd381081d07ec120dc38bdcc3eab14",
- "notes": "1.1.232: the scroll wheel belongs to the pane under the pointer - two lists side by side no longer move together. Everything from 1.1.231 and 1.1.230 is in it. Not in it: 16 KB page alignment, which needs a rebuilt library."
+ "versionCode": 258,
+ "versionName": "1.1.233",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.233.apk",
+ "size": 6376283,
+ "sha256": "5673ce0937d1f9d26a55ed82c6ebcee3e4a113efc672eb1cd754fea83424aca4",
+ "notes": "1.1.233: a rendered frame is no longer counted as the start - READY is. A picture that never starts says so by its own name (picture rendered but playback never started, renderer hang) and tries a different decoder, then audio, then player, never the address form or the user agent. A frozen picture changes the decoder once and then stops changing it. The address form that produced a picture is never rotated away from, and the proven decoder is pinned on every attempt. The info panel takes no focus of its own and the old INFO dialog is deleted. Everything from 1.1.232 is in it. Not in it: 16 KB page alignment, which needs a rebuilt library."
 }
