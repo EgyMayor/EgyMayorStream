@@ -1,8 +1,8 @@
 {
- "versionCode": 263,
- "versionName": "1.1.238",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.238.apk",
- "size": 6524502,
- "sha256": "8a4b89b5ca56740b1f9fee4e4f9372faa099ae77bbdfa7a354e439051ea687ff",
- "notes": "1.1.238: the info panel always closes from the remote - OK, ENTER and NUMPAD ENTER are answered by the activity on the key-down and consumed on the key-up, BACK closes it, and INFO toggles it. The top and transport bars hide on their timeout again: the timer no longer waits for window focus and re-posts itself forever, and the panel is the only thing that holds them up, re-arming the timer when it closes. The attempt figure no longer reads 18/5 - past the budget it stands alone and says the channel played here so it keeps trying. Everything from 1.1.237 is in it, including 16 KB alignment (Media3 1.6.1, native library 16 KB on both ABIs)."
+ "versionCode": 264,
+ "versionName": "1.1.239",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.239.apk",
+ "size": 6376275,
+ "sha256": "a95d8fa09bca475f975f820675e984b993d687e84c5b6f0c8dddfbf2c5d15cdb",
+ "notes": "1.1.239: back on the Media3 1.3.1 line that played before, with the two configuration changes undone - the adaptation restriction and the bitrate cap are as they were. Everything else is in it: a Media3 decoder-cannot-keep-up goes straight to the Built-in player on that channel, a codec name alone never moves a channel onto Media3, the info panel always closes from the remote (OK, ENTER, NUMPAD ENTER, BACK, INFO) and never reads the player on the main thread, the top and transport bars hide on their timeout again, the attempt figure reads honestly past the budget, READY is the start, a frozen picture changes the decoder once, the proven form and decoder are pinned, the wheel belongs to the pane under the pointer, and the 503 wording."
 }
