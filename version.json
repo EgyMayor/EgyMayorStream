@@ -1,1 +1,8 @@
-{"versionCode":257,"versionName":"1.1.232","apk":"old-apks/EgyMayorStream-1.1.232.apk"}
+{
+ "versionCode": 257,
+ "versionName": "1.1.232",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.232.apk",
+ "size": 6376275,
+ "sha256": "243762d7875514c1b9a99f5225243f919dcd381081d07ec120dc38bdcc3eab14",
+ "notes": "1.1.232: the scroll wheel belongs to the pane under the pointer - two lists side by side no longer move together. Everything from 1.1.231 and 1.1.230 is in it. Not in it: 16 KB page alignment, which needs a rebuilt library."
+}
