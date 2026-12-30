@@ -1,8 +1,8 @@
 {
- "versionCode": 255,
- "versionName": "1.1.230",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.230.apk",
- "size": 6376277,
- "sha256": "b9a71358cdceab504c8a8982e115f5ebb4f034d7e05045b7a2650c549b6d7847",
- "notes": "1.1.230: the fault his 1.1.229 photo showed. A rendered frame now counts as the start, so the app cannot decide a channel never started while its picture is on the screen, and nothing reconnects while the picture is moving. The attempt figure is the number of engines actually started, rebuilds included. LiveServeTest no longer depends on timing. Everything from 1.1.229 is in it. Not in it: 16 KB page alignment, which needs a rebuilt library."
+ "versionCode": 256,
+ "versionName": "1.1.231",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.231.apk",
+ "size": 6376271,
+ "sha256": "39cd1333f22d90d82c955a92a5b26ceaa2361a4bd1089d614fa27e49a095fa20",
+ "notes": "1.1.231: a channel the server answers 503 for now says it is not on air - his event-time channels - instead of reading like a fault. Everything from 1.1.230 is in it: a rendered frame counts as the start, nothing reconnects while the picture is moving, the attempt figure counts engines actually started, and the decoder memory and rebuild are in. Not in it: 16 KB page alignment, which needs a rebuilt library."
 }
