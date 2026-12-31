@@ -1,0 +1,8 @@
+{
+ "versionCode": 276,
+ "versionName": "1.1.251",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.251.apk",
+ "size": 6378694,
+ "sha256": "ccfc9defaf834528ac02cbf5cfb22f94c9d7e7cbbdfa9a4deaa4ea7a1d70c13e",
+ "notes": "Development build 1.1.251 (versionCode 276), for his own box only, through Settings > Check for a development build. This file is not read by the startup check or the required-version screen: those read version.json and nothing else, so nothing here can force an update on anybody."
+}
