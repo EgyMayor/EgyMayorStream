@@ -1,8 +1,8 @@
 {
- "versionCode": 271,
- "versionName": "1.1.246",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.246.apk",
- "size": 6362304,
- "sha256": "4a96f9875333fd91d233cdab9689bcc37475c4c4b0ca372de66d4d3d3f4d8259",
- "notes": "1.1.246: the four cards are gone from the top of the information panel and the room they took is in the type - attempts against its budget, ahead against its target, the decoder and the stalls with their reloads are the first four lines of the body now, and the body is set as large as it fits (14.5 to 22 sp tried, largest that fits wins) with the leading taking whatever is left; the channel list is quieter (the number in its own right-aligned column, no dividers, a faint tint on every second row, the row the remote is on marked with an accent bar, the channel playing marked with a drawn triangle in a slot that is always there); the player's transport buttons are 44 dp with the accent fill on the focused one and the labelled VIDEO/AUDIO/BUFFER/ENGINE/RATE/DROPS lines sit in a lane clear of the brightness and volume rails; the header's account button is capped and ellipsizes its name so Settings and every other control stays on the screen; and the ffmpeg library is built 16 KB page aligned for arm64-v8a and armeabi-v7a. It also carries the retry matrix (plain, audio flipped, software, nothing repeated), the sound-only ladder, the cleared frame before every step, one load control per live channel, and the cushion as the live start offset."
+ "versionCode": 272,
+ "versionName": "1.1.247",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.247.apk",
+ "size": 6362307,
+ "sha256": "7045f68a3d5d6f990c7e105c987f26034cd466ee7f521b1d9754ee32f6649c3b",
+ "notes": "1.1.247: returning to a channel starts a fresh attempt - every counter and the panel's own diagnostic state are reset at the top of the attempt, so the previous channel's numbers cannot be drawn again; a stream that never sent a single byte stops after one attempt per address and says plainly that the channel will not open, instead of five attempts and a panel that says no engine, and the ladder is kept for streams that are alive and struggling; the release of the outgoing stream is confirmed before the next open is asked for and the panel says so when it was not; no panel line is printed twice (STALLS appeared in two columns from two writers); and the four top cards of the information panel are gone, with attempts, ahead, decoder and stalls as ordinary lines at the head of the body and the room they took given to the type."
 }
