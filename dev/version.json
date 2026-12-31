@@ -1,8 +1,8 @@
 {
-  "versionCode": 302,
-  "versionName": "1.1.277",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.277.apk",
-  "size": 8463223,
-  "sha256": "2ad5dc6b0a2eb087bf2535d89d7c1aebeefd95af93b904c8c68406dc1ce58bab",
-  "notes": "The chosen player's row is marked with an accent bar and a tinted row, so the pick is visible and not only the active cell. A cell under the remote's focus shows a clear ring, separate from the filled in-use cell. Player names are never cut: a long one wraps to two lines without moving the cells."
+  "versionCode": 303,
+  "versionName": "1.1.278",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.278.apk",
+  "size": 8463299,
+  "sha256": "b72f68b1d56b794a803acb4041b44d910550fca1aac0c5c5289d07e1a8e95010",
+  "notes": "The panel no longer says ENGINE External player unless the external engine is the one picked; a pick of IJK with nothing running yet shows IJK. Every engine code now has a test that prints its position, code, name and label and fails on any collision."
 }
