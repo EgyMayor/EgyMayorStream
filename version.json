@@ -1,8 +1,8 @@
 {
- "versionCode": 269,
- "versionName": "1.1.244",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.244.apk",
- "size": 6376270,
- "sha256": "b518df5f0177e295de6ad8e4db162a3b37800b94c67b384e4628bd35de12324e",
- "notes": "1.1.244: the switch-and-return fault. A channel that played, that he switched away from and came back to, could be handed the previous channel's player - its decoder and its reference to the surface. Now a player is parked only for a retry of the same channel and released across a switch, and if a configure still fails on a channel that has played, the app retries once with a brand-new player and the panel records FRESH CODEC. Everything from 1.1.243 is in it."
+ "versionCode": 270,
+ "versionName": "1.1.245",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.245.apk",
+ "size": 6376269,
+ "sha256": "fb568e941755cf95732d24b02cbc517ba90ca4d4654125acfea1227ee00cedbb",
+ "notes": "1.1.245: the retry matrix he asked for - plain, then the same attempt with the audio path flipped, then software decoding, one ticket each per open and nothing repeated; the sound-only state (voice playing, no picture) steps that matrix instead of waiting; the old frame is cleared to black before every step and on every open, so the previous channel's picture is never on screen; a live channel keeps one load control for its whole life; the live start offset is now the cushion he set, so Ahead is not 0.0 s against an 8 s target; every attempt figure goes through one function so 11/5 cannot be printed; an engine that failed here is not tried again in the same open; and the panel body is four columns at 14.5 sp with every line wrapped inside the panel."
 }
