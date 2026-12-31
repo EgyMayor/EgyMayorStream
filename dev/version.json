@@ -1,8 +1,8 @@
 {
- "versionCode": 286,
- "versionName": "1.1.261",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.261.apk",
- "size": 12202079,
- "sha256": "6a40fcfa67feda4bec3afe37b9bc62254e8048bbc3ccc63acca33a34662fc1b9",
- "notes": "Development build 1.1.261 (versionCode 286). The player list now shows what each engine costs: the sizes are measured at build time from the libraries the build actually resolves and carried into the app, so a row's number cannot drift from the library behind it. Media3 7.5 MB, ExoPlayer2 2.8 MB, IJK 4.5 MB, Built-in and External add nothing. This is also the build to take over the air if you are on 1.1.260 - that build has the raised ceiling, so the update should install itself, which is the proof the updater works. One universal file, both processors, five engines: Built-in, Media3 1.11.2, ExoPlayer2 2.19.1, IJK on FFmpeg 4.0, External."
+ "versionCode": 288,
+ "versionName": "1.1.263",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.263.apk",
+ "size": 12204195,
+ "sha256": "c4c2eb1fac14f028619db3a7f34ba5bc2a59301d3c45bbb7e86853a57b1b6d76",
+ "notes": "Test build 1.1.263 (versionCode 288). The player menu no longer carries sizes - they pushed the name column into wrapping. The name column is now wide enough for the longest name, so nothing wraps and the two columns line up on every row. Under the engine rows are two controls: Video decoder for this channel (Automatic, Hardware only, Software only) and Audio decoder (FFmpeg or the platform's own) - the same values the Settings rows write. Also in this build: the box's hardware decoder refusing a stream now falls back to software on IJK and says so; the panel no longer says SOURCE none for ExoPlayer2 or IJK; picking a player clears the older everything-choice that was outranking it; and ExoPlayer2 and IJK draw into the screen's own surface."
 }
