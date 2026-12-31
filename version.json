@@ -1,8 +1,8 @@
 {
- "versionCode": 273,
- "versionName": "1.1.248",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.248.apk",
- "size": 6362307,
- "sha256": "47baab6140d4ac5e27cb6a73b307793f3682dfae5f7411edacf6e66aabe8ff3f",
- "notes": "1.1.248: the connection comes first - the outgoing stream must confirm it let go before the next open is asked for, and the app waits (2 s, up to four waits) instead of hammering a provider that allows one connection; an open that moved no bytes is the connection refused, not the engine failing, so it no longer writes the engine down as failed on that channel (which is also why a Player pick could appear ignored); one open per address, then the verdict 'This channel will not open: no address sent a single byte', with no reconnect and no second open on the same address; retry gaps widened to 4, 8, 14, 22, 30 seconds; a surface change (preview to full screen and back) carries the running player and the attempt state with it and never resets it; the engine name in the Player menu, the header and the panel reads from the engine that is actually running; the Player menu's left button always reads 'Forget this server's player'; and the two Apply rows say what they cover and show whether they are already on."
+ "versionCode": 274,
+ "versionName": "1.1.249",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.249.apk",
+ "size": 6362310,
+ "sha256": "b04abe4e092deb1d1c394479b8f2ef09ab619e9f32837d5c3f1504b6d3b68d78",
+ "notes": "1.1.249: the panel never fails as a whole and never prints a class name - a reader that throws says 'not available yet' and the rest still prints; played and START are taken from the picture, so the panel cannot contradict a channel that is playing; READS and RATE say n/a where they are not measured on that player; the dead-channel verdict is cleared the instant a frame is rendered, and no error or status line is ever drawn over a playing picture; the verdict wraps inside the safe area and the top bar clips its children. Settings is one screen with no scroller: fifteen rows in four columns, measured at 684 of 720 px on a 1280x720 box, and the rare rows sit one press down in named groups (Accounts and history, Cache/reset/help) so nothing was removed to win the space; the two decoder rows now read Audio decoder and Video decoder, because they are two different settings; the update control is its own button, last, at the bottom right, carrying the installed version and naming a newer one on the button itself. Player test scenarios is its own group with three switches (retry wait, empty open, old stream's close) and a first-release preset read out of git history. The development update check reads its own dev file, which the required-version screen never reads, so a development build cannot stop anybody."
 }
