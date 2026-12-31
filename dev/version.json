@@ -1,8 +1,8 @@
 {
- "versionCode": 288,
- "versionName": "1.1.263",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.263.apk",
- "size": 12204195,
- "sha256": "c4c2eb1fac14f028619db3a7f34ba5bc2a59301d3c45bbb7e86853a57b1b6d76",
- "notes": "Test build 1.1.263 (versionCode 288). The player menu no longer carries sizes - they pushed the name column into wrapping. The name column is now wide enough for the longest name, so nothing wraps and the two columns line up on every row. Under the engine rows are two controls: Video decoder for this channel (Automatic, Hardware only, Software only) and Audio decoder (FFmpeg or the platform's own) - the same values the Settings rows write. Also in this build: the box's hardware decoder refusing a stream now falls back to software on IJK and says so; the panel no longer says SOURCE none for ExoPlayer2 or IJK; picking a player clears the older everything-choice that was outranking it; and ExoPlayer2 and IJK draw into the screen's own surface."
+ "versionCode": 289,
+ "versionName": "1.1.264",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.264.apk",
+ "size": 12204222,
+ "sha256": "60e4fe100a56457ee9912062fcd8e8c1c0e1bb8f8cb4d1637f20f4a1ba6a0dc7",
+ "notes": "Test build 1.1.264 (versionCode 289). No automatic player switching: a player you pick either plays or tells you in one sentence that it could not start on this box, and the choice stays exactly as you made it - IJK, ExoPlayer2 and mpv included. Decoder fallback inside a player is still there (that is what turns a refused hardware decoder into a software one); swapping the player itself never happens without you. Also in this build: the panel's SOURCE line tells the truth on every player, the menu has no sizes and nothing wraps, and the menu carries Video decoder and Audio decoder controls."
 }
