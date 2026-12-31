@@ -1,8 +1,18 @@
 {
- "versionCode": 282,
- "versionName": "1.1.257",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.257.apk",
- "size": 16768685,
- "sha256": "43d2d6bfe8abeb4fe651286f5091609c98dd5284b9bcd29ceae892cce9215def",
- "notes": "Development build 1.1.257 (versionCode 282). Built-in is back to its 1.1.254 behaviour: the player you chose for everything wins again, a section choice is second, and the two Apply rows still clear the old everything-choice when they write a section - so the rows work without ever overruling your explicit choice. New engine: IJK on FFmpeg 4.0 with AC3, EAC3 and DTS decoders built in, hardware video and FFmpeg audio, both ABIs, 16 KB aligned; if the box cannot load its libraries the panel says so and Media3 takes over. The player list now has real columns: a fixed-width monospaced name slot, then the video value, then the audio value, at the same place on every row, and a long row wraps instead of being cut off. Not in this build: ExoPlayer2 and mpv rows."
+ "versionCode": 283,
+ "versionName": "1.1.258",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.258-arm64.apk",
+ "size": 21119370,
+ "sha256": "7bbd7863338a48c1a4744e811195494ec52c2af5ec685779071f937e6767b6aa",
+ "arm64": {
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.258-arm64.apk",
+  "size": 21119370,
+  "sha256": "7bbd7863338a48c1a4744e811195494ec52c2af5ec685779071f937e6767b6aa"
+ },
+ "armv7": {
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.258-armv7.apk",
+  "size": 20617572,
+  "sha256": "0e6b16d9ca3c33ac2eff6653b1ab4f7152d386783906cd86fb75b05a72d05323"
+ },
+ "notes": "Development build 1.1.258 (versionCode 283). Every player in one app: Built-in, Media3 1.11.2, ExoPlayer2 2.19.1, IJK on FFmpeg 4.0, mpv 1.1.0, and the External player. One file per chip - the app now reads the entry for its own processor from this file, so a 64-bit box downloads the arm64 build and a 32-bit box the armv7 one, with the size and hash that belong to that file. The native libraries are stored compressed, which is what keeps a file with five engines near 21 MB instead of 38. AC3, EAC3 and DTS: Media3 has its FFmpeg decoder, ExoPlayer2 its own (renamed so both can live in one APK), IJK its own, mpv its own; Built-in still uses the platform's audio, which is why its row says Platform audio."
 }
