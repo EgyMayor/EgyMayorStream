@@ -1,8 +1,8 @@
 {
-  "versionCode": 300,
-  "versionName": "1.1.275",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.275.apk",
-  "size": 8462896,
-  "sha256": "3046585ffd2cadb1ee21972d2a003be76e4232e18c644d223072438a6bbe5146",
-  "notes": "The Player menu is the grid: Auto row, one row per engine with four tappable cells (HW, SW, Platform, FFmpeg), a dash where that engine has no such path, and only the cell in use filled. The two Apply rows name the selected player and Use default players is still there. The bar no longer says External player while another engine is running."
+  "versionCode": 301,
+  "versionName": "1.1.276",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.276.apk",
+  "size": 8462921,
+  "sha256": "a878a540273288501677c56e29a30664370fe59199500f3631f279508f01cc7c",
+  "notes": "The channel number in the bar is the channel's number in its own list, so a channel opened from favourites or search no longer reads 1. Previous and Next fall back to that list when the channel was opened from a filtered one, so Previous works on channel 9."
 }
