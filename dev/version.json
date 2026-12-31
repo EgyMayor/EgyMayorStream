@@ -1,8 +1,8 @@
 {
- "versionCode": 285,
- "versionName": "1.1.260",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.260.apk",
- "size": 12201643,
- "sha256": "509a80bec652ab3aa2cf9a696b3830088444dbfea4138e40a9763312102190e8",
- "notes": "Development build 1.1.260 (versionCode 285). One file for every box: both processors inside, so the update can never be refused for the wrong chip - that failure (INSTALL_FAILED_NO_MATCHING_ABIS) came from the app asking the chip what it could do instead of what it was installed as. The version file is back to one address, one size and one hash, the shape that has always worked. Engines: Built-in, Media3 1.11.2, ExoPlayer2 2.19.1, IJK on FFmpeg 4.0, and the External player, each row naming its version and its two columns. Native libraries are stored compressed, which is what keeps a universal file with five engines at 12 MB. The updater's own 20 MB ceiling, which refused the last build, is gone (300 MB now)."
+ "versionCode": 286,
+ "versionName": "1.1.261",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.261.apk",
+ "size": 12202079,
+ "sha256": "6a40fcfa67feda4bec3afe37b9bc62254e8048bbc3ccc63acca33a34662fc1b9",
+ "notes": "Development build 1.1.261 (versionCode 286). The player list now shows what each engine costs: the sizes are measured at build time from the libraries the build actually resolves and carried into the app, so a row's number cannot drift from the library behind it. Media3 7.5 MB, ExoPlayer2 2.8 MB, IJK 4.5 MB, Built-in and External add nothing. This is also the build to take over the air if you are on 1.1.260 - that build has the raised ceiling, so the update should install itself, which is the proof the updater works. One universal file, both processors, five engines: Built-in, Media3 1.11.2, ExoPlayer2 2.19.1, IJK on FFmpeg 4.0, External."
 }
