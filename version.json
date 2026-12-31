@@ -1,8 +1,8 @@
 {
- "versionCode": 272,
- "versionName": "1.1.247",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.247.apk",
+ "versionCode": 273,
+ "versionName": "1.1.248",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.248.apk",
  "size": 6362307,
- "sha256": "7045f68a3d5d6f990c7e105c987f26034cd466ee7f521b1d9754ee32f6649c3b",
- "notes": "1.1.247: returning to a channel starts a fresh attempt - every counter and the panel's own diagnostic state are reset at the top of the attempt, so the previous channel's numbers cannot be drawn again; a stream that never sent a single byte stops after one attempt per address and says plainly that the channel will not open, instead of five attempts and a panel that says no engine, and the ladder is kept for streams that are alive and struggling; the release of the outgoing stream is confirmed before the next open is asked for and the panel says so when it was not; no panel line is printed twice (STALLS appeared in two columns from two writers); and the four top cards of the information panel are gone, with attempts, ahead, decoder and stalls as ordinary lines at the head of the body and the room they took given to the type."
+ "sha256": "47baab6140d4ac5e27cb6a73b307793f3682dfae5f7411edacf6e66aabe8ff3f",
+ "notes": "1.1.248: the connection comes first - the outgoing stream must confirm it let go before the next open is asked for, and the app waits (2 s, up to four waits) instead of hammering a provider that allows one connection; an open that moved no bytes is the connection refused, not the engine failing, so it no longer writes the engine down as failed on that channel (which is also why a Player pick could appear ignored); one open per address, then the verdict 'This channel will not open: no address sent a single byte', with no reconnect and no second open on the same address; retry gaps widened to 4, 8, 14, 22, 30 seconds; a surface change (preview to full screen and back) carries the running player and the attempt state with it and never resets it; the engine name in the Player menu, the header and the panel reads from the engine that is actually running; the Player menu's left button always reads 'Forget this server's player'; and the two Apply rows say what they cover and show whether they are already on."
 }
