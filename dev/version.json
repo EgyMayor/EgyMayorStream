@@ -1,8 +1,8 @@
 {
-  "versionCode": 293,
-  "versionName": "1.1.268",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.268.apk",
-  "size": 12205290,
-  "sha256": "396d5b5223a741aab8318e2a806b071a27df18bccbf8e8fb214f0af4fa2d15d3",
-  "notes": "Picking a player in the Player menu now restarts the channel that is playing on it at once, and the pick is remembered for that kind of content. The running engine name comes from the live player, so the top bar, the Auto row and the panel agree. Four code paths that still pointed at Media3 now point at ExoPlayer2."
+  "versionCode": 294,
+  "versionName": "1.1.269",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.269.apk",
+  "size": 8460614,
+  "sha256": "8c95df31b5d3bc3376f6507d5a93a240f3041b2d163354c0cd494ebf385f9ae9",
+  "notes": "Media3 is out of the build: the three libraries and its FFmpeg decoder are gone, its engine class is gone, and the player is ExoPlayer2 2.19.1 everywhere. The APK is 3.7 MB smaller. A stream that does not open says so in three seconds, naming the server and its answer."
 }
