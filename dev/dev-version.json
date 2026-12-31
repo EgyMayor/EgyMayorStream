@@ -1,0 +1,8 @@
+{
+ "versionCode": 276,
+ "versionName": "1.1.251",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.251.apk",
+ "size": 6378694,
+ "sha256": "ccfc9defaf834528ac02cbf5cfb22f94c9d7e7cbbdfa9a4deaa4ea7a1d70c13e",
+ "notes": "Development build 1.1.251 (versionCode 276), published for his own box through Settings > Check for a development build. This file is not read by the startup check or by the required-version screen: those read version.json and nothing else, so nothing here can force an update on anybody. 1.1.251: Player test carries every version this app has shipped - 137 presets from 1.1.40 on, generated from the repository's own history, each line saying in a few words what that version differs from Current default in. Reset is first. Freeze holds the real frame on purpose three seconds into a channel. The list opens from Settings and from a new Tests button in the player's top bar, over the picture, and applying a preset there restarts the channel on the new settings while from Settings it applies to the next channel. The engine is chosen in the Player menu only: no preset and no test row writes it, so a pick there always wins. Custom keeps video, audio, format, ladder, learning and the three connect switches. Every row is sized from the font's own line box, so no label is cut."
+}
