@@ -1,8 +1,8 @@
 {
-  "versionCode": 291,
-  "versionName": "1.1.266",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.266.apk",
-  "size": 12204941,
-  "sha256": "8b485faf98fcc986c0d4de4a144e9c6b2bff351c9098d90e506bac39d254b64e",
-  "notes": "ExoPlayer2 2.19.1 is the player for Live, Movies, Series and Quran; Media3 is gone from the player menu and from every path that used it, and a stored Media3 choice now plays on ExoPlayer2. One surface is owned by the screen and handed to the running player on every switch and surface callback; a failed start releases everything and resets instead of leaving a half-dead player."
+  "versionCode": 292,
+  "versionName": "1.1.267",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.267.apk",
+  "size": 12205284,
+  "sha256": "8747e5be453ae4cd790b0445bd9d5c49af4397c2bf9557bf70982d199d13a3c0",
+  "notes": "A stream that does not open now says so within three seconds, naming the server and its answer, instead of a black screen with nothing on it for about 48 seconds. A new channel cancels the previous open's timers, so two opens never overlap on a one-connection account. ExoPlayer2 is the player everywhere, Media3 is out of the menu."
 }
