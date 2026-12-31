@@ -1,8 +1,8 @@
 {
-  "versionCode": 297,
-  "versionName": "1.1.272",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.272.apk",
-  "size": 8461926,
-  "sha256": "bb31f71f68c7ed9ceb0dff37f854a6fc32b7602aefdc1f009928bf4b4b1fc1eb",
-  "notes": "The External player now names the app it opens (VLC or MX Player), says plainly when neither is installed and plays the channel on the built-in player instead, and returns to our own player if the handoff fails. Picking a player works even when nothing is playing here, and the panel no longer shows a buffer figure for a stream running in another app."
+  "versionCode": 298,
+  "versionName": "1.1.273",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.273.apk",
+  "size": 8462043,
+  "sha256": "3b89b0eabe2a6cc714f58cd721f40bbcce1143c957faa761962a8eec3becf1ed",
+  "notes": "The corner preview now uses the player that is actually in the build, so it no longer fails on the default engine. A preview that cannot start says one sentence with the reason and OK still opens the channel full screen, and the pane shows 'No preview' instead of staying black."
 }
