@@ -1,8 +1,8 @@
 {
- "versionCode": 270,
- "versionName": "1.1.245",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.245.apk",
- "size": 6376269,
- "sha256": "fb568e941755cf95732d24b02cbc517ba90ca4d4654125acfea1227ee00cedbb",
- "notes": "1.1.245: the retry matrix he asked for - plain, then the same attempt with the audio path flipped, then software decoding, one ticket each per open and nothing repeated; the sound-only state (voice playing, no picture) steps that matrix instead of waiting; the old frame is cleared to black before every step and on every open, so the previous channel's picture is never on screen; a live channel keeps one load control for its whole life; the live start offset is now the cushion he set, so Ahead is not 0.0 s against an 8 s target; every attempt figure goes through one function so 11/5 cannot be printed; an engine that failed here is not tried again in the same open; and the panel body is four columns at 14.5 sp with every line wrapped inside the panel."
+ "versionCode": 271,
+ "versionName": "1.1.246",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.246.apk",
+ "size": 6362304,
+ "sha256": "4a96f9875333fd91d233cdab9689bcc37475c4c4b0ca372de66d4d3d3f4d8259",
+ "notes": "1.1.246: the four cards are gone from the top of the information panel and the room they took is in the type - attempts against its budget, ahead against its target, the decoder and the stalls with their reloads are the first four lines of the body now, and the body is set as large as it fits (14.5 to 22 sp tried, largest that fits wins) with the leading taking whatever is left; the channel list is quieter (the number in its own right-aligned column, no dividers, a faint tint on every second row, the row the remote is on marked with an accent bar, the channel playing marked with a drawn triangle in a slot that is always there); the player's transport buttons are 44 dp with the accent fill on the focused one and the labelled VIDEO/AUDIO/BUFFER/ENGINE/RATE/DROPS lines sit in a lane clear of the brightness and volume rails; the header's account button is capped and ellipsizes its name so Settings and every other control stays on the screen; and the ffmpeg library is built 16 KB page aligned for arm64-v8a and armeabi-v7a. It also carries the retry matrix (plain, audio flipped, software, nothing repeated), the sound-only ladder, the cleared frame before every step, one load control per live channel, and the cushion as the live start offset."
 }
