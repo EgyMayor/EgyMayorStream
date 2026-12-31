@@ -1,8 +1,8 @@
 {
-  "versionCode": 298,
-  "versionName": "1.1.273",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.273.apk",
-  "size": 8462043,
-  "sha256": "3b89b0eabe2a6cc714f58cd721f40bbcce1143c957faa761962a8eec3becf1ed",
-  "notes": "The corner preview now uses the player that is actually in the build, so it no longer fails on the default engine. A preview that cannot start says one sentence with the reason and OK still opens the channel full screen, and the pane shows 'No preview' instead of staying black."
+  "versionCode": 299,
+  "versionName": "1.1.274",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.274.apk",
+  "size": 8461930,
+  "sha256": "e8ead1f3542b1917a96bc2d3c77a23efb7fdf9fcf19afcb412d8fed05a8fc09f",
+  "notes": "Every remaining place that built the removed Media3 player is gone: the start path now builds ExoPlayer2, the preview builds the engine that is in the build, and the prepared-next-channel feature is switched off on purpose instead of throwing once per channel change. The panel and the preview each say one thing."
 }
