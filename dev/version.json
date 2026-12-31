@@ -1,8 +1,8 @@
 {
-  "versionCode": 294,
-  "versionName": "1.1.269",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.269.apk",
-  "size": 8460614,
-  "sha256": "8c95df31b5d3bc3376f6507d5a93a240f3041b2d163354c0cd494ebf385f9ae9",
-  "notes": "Media3 is out of the build: the three libraries and its FFmpeg decoder are gone, its engine class is gone, and the player is ExoPlayer2 2.19.1 everywhere. The APK is 3.7 MB smaller. A stream that does not open says so in three seconds, naming the server and its answer."
+  "versionCode": 295,
+  "versionName": "1.1.270",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.270.apk",
+  "size": 8460802,
+  "sha256": "2c0c70bcdd5cc098aef76e1a8d7a686fd62ef3fb165410aaeb97bbab8fb20f19",
+  "notes": "ExoPlayer2 now holds a 50 second live cushion with a 2.5 second start, like the reference players, and decodes AC3/EAC3/DTS with its FFmpeg extension before the platform audio path, live included."
 }
