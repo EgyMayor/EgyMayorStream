@@ -1,8 +1,8 @@
 {
- "versionCode": 290,
- "versionName": "1.1.265",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.265.apk",
- "size": 12204085,
- "sha256": "c9127721054e028879e1737c2cdecfb14fb0dd50e7b1575ee6f35d27cff97f9a",
- "notes": "Test build 1.1.265 (versionCode 290). One channel is one player is one connection: leaving a channel now stops and resets the player before releasing it on every engine, including IJK and ExoPlayer2, which only released without stopping and could leave their network thread and socket open - on an account that allows one connection that takes the next channel down with it. A test plays three channels in a row and asserts each player is released and the screen holds none afterwards. Also in this build: no automatic player switching, the truthful SOURCE line, and the menu without sizes."
+  "versionCode": 291,
+  "versionName": "1.1.266",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.266.apk",
+  "size": 12204941,
+  "sha256": "8b485faf98fcc986c0d4de4a144e9c6b2bff351c9098d90e506bac39d254b64e",
+  "notes": "ExoPlayer2 2.19.1 is the player for Live, Movies, Series and Quran; Media3 is gone from the player menu and from every path that used it, and a stored Media3 choice now plays on ExoPlayer2. One surface is owned by the screen and handed to the running player on every switch and surface callback; a failed start releases everything and resets instead of leaving a half-dead player."
 }
