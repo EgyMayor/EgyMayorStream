@@ -1,8 +1,8 @@
 {
-  "versionCode": 292,
-  "versionName": "1.1.267",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.267.apk",
-  "size": 12205284,
-  "sha256": "8747e5be453ae4cd790b0445bd9d5c49af4397c2bf9557bf70982d199d13a3c0",
-  "notes": "A stream that does not open now says so within three seconds, naming the server and its answer, instead of a black screen with nothing on it for about 48 seconds. A new channel cancels the previous open's timers, so two opens never overlap on a one-connection account. ExoPlayer2 is the player everywhere, Media3 is out of the menu."
+  "versionCode": 293,
+  "versionName": "1.1.268",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.268.apk",
+  "size": 12205290,
+  "sha256": "396d5b5223a741aab8318e2a806b071a27df18bccbf8e8fb214f0af4fa2d15d3",
+  "notes": "Picking a player in the Player menu now restarts the channel that is playing on it at once, and the pick is remembered for that kind of content. The running engine name comes from the live player, so the top bar, the Auto row and the panel agree. Four code paths that still pointed at Media3 now point at ExoPlayer2."
 }
