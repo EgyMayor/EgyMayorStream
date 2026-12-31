@@ -1,8 +1,8 @@
 {
- "versionCode": 279,
- "versionName": "1.1.254",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.254.apk",
- "size": 6378686,
- "sha256": "876c962bf10b0b4a57bed2763fb4e75e421f13fad872d180da93946fb01b9550",
- "notes": "Development build 1.1.254 (versionCode 279). A top-bar Options button beside Tests lists the five combinations - Media3 hardware video with platform audio, Media3 hardware with FFmpeg audio, Media3 software with platform audio, Media3 software with FFmpeg audio, Built-in - marks the one in force, and applies a pick to the channel you are watching at once and restarts it. A manual pick always stands over the automatic. The automatic sweep no longer sits on a bad option: a hang abandons it and flicker is detected from decoder re-inits, size changes and frames stopping, each with a line naming the option left and the one tried next. A decoder init failure now reaches the software retry and the per-codec memory even when the failure arrives with no words of its own, a channel that played before says when and on which engine, the sweep leaves one sentence you can read out, and the auto buffer no longer treats the stream's own bitrate echoed by the meter as a measurement."
+ "versionCode": 280,
+ "versionName": "1.1.255",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.255.apk",
+ "size": 6946811,
+ "sha256": "4fea0004c6d9fa3fa544d638d374bc7ddb4879925c914443aed02f7a7a3052a1",
+ "notes": "Development build 1.1.255 (versionCode 280). The player now runs on Media3 1.11.2, the newest Media3, with an FFmpeg decoder built for that exact version (io.put:media3-ffmpeg-decoder:1.11.2+1) in place of the old 1.3.1 decoder. Both ABIs carry a 16 KB aligned native library (verified by readelf on the shipped APK). What is NOT yet verified: that AC3, EAC3 and DTS actually play on 1.11.2. That needs the streams played on a real box; nothing has run on a device here. If a stream plays silent, the INFO panel's decoder lines say which decoder was used, and that is the evidence to send back."
 }
