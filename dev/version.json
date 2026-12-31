@@ -1,8 +1,8 @@
 {
-  "versionCode": 301,
-  "versionName": "1.1.276",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.276.apk",
-  "size": 8462921,
-  "sha256": "a878a540273288501677c56e29a30664370fe59199500f3631f279508f01cc7c",
-  "notes": "The channel number in the bar is the channel's number in its own list, so a channel opened from favourites or search no longer reads 1. Previous and Next fall back to that list when the channel was opened from a filtered one, so Previous works on channel 9."
+  "versionCode": 302,
+  "versionName": "1.1.277",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.277.apk",
+  "size": 8463223,
+  "sha256": "2ad5dc6b0a2eb087bf2535d89d7c1aebeefd95af93b904c8c68406dc1ce58bab",
+  "notes": "The chosen player's row is marked with an accent bar and a tinted row, so the pick is visible and not only the active cell. A cell under the remote's focus shows a clear ring, separate from the filled in-use cell. Player names are never cut: a long one wraps to two lines without moving the cells."
 }
