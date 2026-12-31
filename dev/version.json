@@ -1,8 +1,8 @@
 {
- "versionCode": 276,
- "versionName": "1.1.251",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.251.apk",
- "size": 6378694,
- "sha256": "ccfc9defaf834528ac02cbf5cfb22f94c9d7e7cbbdfa9a4deaa4ea7a1d70c13e",
- "notes": "Development build 1.1.251 (versionCode 276), for his own box only, through Settings > Check for a development build. This file is not read by the startup check or the required-version screen: those read version.json and nothing else, so nothing here can force an update on anybody."
+ "versionCode": 277,
+ "versionName": "1.1.252",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.252.apk",
+ "size": 6378698,
+ "sha256": "90afaea28864a7d54a69da39a09718bee30057f5cfe71bde5dd71301817334d4",
+ "notes": "Development build 1.1.252 (versionCode 277), for his own box only, through Settings > Check for a development build. The decoder faults are fixed (a decoder that will not initialise is named as one, the same format is retried in software, the address and the channel are not poisoned, and the failing codec is remembered per box), and Player test now opens with Automatic sweep: every way this app can play the channel, five tries each, stopping at the first that plays, paced, pausing if two opens in a row bring no bytes, and reporting which combination worked. The real auto buffer is NOT in this build."
 }
