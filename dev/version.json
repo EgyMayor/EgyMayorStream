@@ -1,18 +1,18 @@
 {
- "versionCode": 283,
- "versionName": "1.1.258",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.258-arm64.apk",
- "size": 21119370,
- "sha256": "7bbd7863338a48c1a4744e811195494ec52c2af5ec685779071f937e6767b6aa",
+ "versionCode": 284,
+ "versionName": "1.1.259",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.259-arm64.apk",
+ "size": 8510460,
+ "sha256": "2d7e2beaf1351d8a5a85ae5872ced88713a614337b0cfc44ba6ac17e200d1b10",
  "arm64": {
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.258-arm64.apk",
-  "size": 21119370,
-  "sha256": "7bbd7863338a48c1a4744e811195494ec52c2af5ec685779071f937e6767b6aa"
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.259-arm64.apk",
+  "size": 8510460,
+  "sha256": "2d7e2beaf1351d8a5a85ae5872ced88713a614337b0cfc44ba6ac17e200d1b10"
  },
  "armv7": {
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.258-armv7.apk",
-  "size": 20617572,
-  "sha256": "0e6b16d9ca3c33ac2eff6653b1ab4f7152d386783906cd86fb75b05a72d05323"
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.259-armv7.apk",
+  "size": 8471720,
+  "sha256": "2505b33515006344fb4ef0267644e10a21b5a2f8957658c12a75ae207685c389"
  },
- "notes": "Development build 1.1.258 (versionCode 283). Every player in one app: Built-in, Media3 1.11.2, ExoPlayer2 2.19.1, IJK on FFmpeg 4.0, mpv 1.1.0, and the External player. One file per chip - the app now reads the entry for its own processor from this file, so a 64-bit box downloads the arm64 build and a 32-bit box the armv7 one, with the size and hash that belong to that file. The native libraries are stored compressed, which is what keeps a file with five engines near 21 MB instead of 38. AC3, EAC3 and DTS: Media3 has its FFmpeg decoder, ExoPlayer2 its own (renamed so both can live in one APK), IJK its own, mpv its own; Built-in still uses the platform's audio, which is why its row says Platform audio."
+ "notes": "Development build 1.1.259 (versionCode 284). The updater no longer refuses a big file: its 20 MB ceiling was refusing this app's own release, and it is now 300 MB, so a wrong address is still caught but our own size never is. The download already streamed to disk and the install already streamed into the installer session, so nothing else needed changing. mpv is out at your request: its libraries and its row are gone, which takes the download from 21 MB to 8.5 MB per chip. Still in: Built-in, Media3 1.11.2, ExoPlayer2 2.19.1, IJK on FFmpeg 4.0 and the External player, each row naming its version and its two columns, with one file per chip chosen by the box itself."
 }
