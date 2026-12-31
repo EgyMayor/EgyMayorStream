@@ -1,8 +1,8 @@
 {
-  "versionCode": 299,
-  "versionName": "1.1.274",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.274.apk",
-  "size": 8461930,
-  "sha256": "e8ead1f3542b1917a96bc2d3c77a23efb7fdf9fcf19afcb412d8fed05a8fc09f",
-  "notes": "Every remaining place that built the removed Media3 player is gone: the start path now builds ExoPlayer2, the preview builds the engine that is in the build, and the prepared-next-channel feature is switched off on purpose instead of throwing once per channel change. The panel and the preview each say one thing."
+  "versionCode": 300,
+  "versionName": "1.1.275",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.275.apk",
+  "size": 8462896,
+  "sha256": "3046585ffd2cadb1ee21972d2a003be76e4232e18c644d223072438a6bbe5146",
+  "notes": "The Player menu is the grid: Auto row, one row per engine with four tappable cells (HW, SW, Platform, FFmpeg), a dash where that engine has no such path, and only the cell in use filled. The two Apply rows name the selected player and Use default players is still there. The bar no longer says External player while another engine is running."
 }
