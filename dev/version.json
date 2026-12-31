@@ -1,8 +1,8 @@
 {
-  "versionCode": 296,
-  "versionName": "1.1.271",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.271.apk",
-  "size": 8461420,
-  "sha256": "d517d4a3f5bce2266167ab9746af1194a44db9a37883689cec4f35d6902bd000",
-  "notes": "When the box's hardware decoder refuses a codec, the channel now drops to software decoding by itself, keeps playing, and remembers it per codec - the next channel of that format starts in software. The panel names it in one line."
+  "versionCode": 297,
+  "versionName": "1.1.272",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.272.apk",
+  "size": 8461926,
+  "sha256": "bb31f71f68c7ed9ceb0dff37f854a6fc32b7602aefdc1f009928bf4b4b1fc1eb",
+  "notes": "The External player now names the app it opens (VLC or MX Player), says plainly when neither is installed and plays the channel on the built-in player instead, and returns to our own player if the handoff fails. Picking a player works even when nothing is playing here, and the panel no longer shows a buffer figure for a stream running in another app."
 }
