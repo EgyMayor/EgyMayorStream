@@ -1,18 +1,8 @@
 {
- "versionCode": 284,
- "versionName": "1.1.259",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.259-arm64.apk",
- "size": 8510460,
- "sha256": "2d7e2beaf1351d8a5a85ae5872ced88713a614337b0cfc44ba6ac17e200d1b10",
- "arm64": {
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.259-arm64.apk",
-  "size": 8510460,
-  "sha256": "2d7e2beaf1351d8a5a85ae5872ced88713a614337b0cfc44ba6ac17e200d1b10"
- },
- "armv7": {
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.259-armv7.apk",
-  "size": 8471720,
-  "sha256": "2505b33515006344fb4ef0267644e10a21b5a2f8957658c12a75ae207685c389"
- },
- "notes": "Development build 1.1.259 (versionCode 284). The updater no longer refuses a big file: its 20 MB ceiling was refusing this app's own release, and it is now 300 MB, so a wrong address is still caught but our own size never is. The download already streamed to disk and the install already streamed into the installer session, so nothing else needed changing. mpv is out at your request: its libraries and its row are gone, which takes the download from 21 MB to 8.5 MB per chip. Still in: Built-in, Media3 1.11.2, ExoPlayer2 2.19.1, IJK on FFmpeg 4.0 and the External player, each row naming its version and its two columns, with one file per chip chosen by the box itself."
+ "versionCode": 285,
+ "versionName": "1.1.260",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.260.apk",
+ "size": 12201643,
+ "sha256": "509a80bec652ab3aa2cf9a696b3830088444dbfea4138e40a9763312102190e8",
+ "notes": "Development build 1.1.260 (versionCode 285). One file for every box: both processors inside, so the update can never be refused for the wrong chip - that failure (INSTALL_FAILED_NO_MATCHING_ABIS) came from the app asking the chip what it could do instead of what it was installed as. The version file is back to one address, one size and one hash, the shape that has always worked. Engines: Built-in, Media3 1.11.2, ExoPlayer2 2.19.1, IJK on FFmpeg 4.0, and the External player, each row naming its version and its two columns. Native libraries are stored compressed, which is what keeps a universal file with five engines at 12 MB. The updater's own 20 MB ceiling, which refused the last build, is gone (300 MB now)."
 }
