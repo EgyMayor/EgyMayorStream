@@ -1,8 +1,8 @@
 {
-  "versionCode": 295,
-  "versionName": "1.1.270",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.270.apk",
-  "size": 8460802,
-  "sha256": "2c0c70bcdd5cc098aef76e1a8d7a686fd62ef3fb165410aaeb97bbab8fb20f19",
-  "notes": "ExoPlayer2 now holds a 50 second live cushion with a 2.5 second start, like the reference players, and decodes AC3/EAC3/DTS with its FFmpeg extension before the platform audio path, live included."
+  "versionCode": 296,
+  "versionName": "1.1.271",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.271.apk",
+  "size": 8461420,
+  "sha256": "d517d4a3f5bce2266167ab9746af1194a44db9a37883689cec4f35d6902bd000",
+  "notes": "When the box's hardware decoder refuses a codec, the channel now drops to software decoding by itself, keeps playing, and remembers it per codec - the next channel of that format starts in software. The panel names it in one line."
 }
