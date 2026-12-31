@@ -1,8 +1,8 @@
 {
- "versionCode": 281,
- "versionName": "1.1.256",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.256.apk",
- "size": 6946812,
- "sha256": "2b62add8fbb18c618d058720d7d9734074ab3af2ff0b86485df53bc17adf0e91",
- "notes": "Development build 1.1.256 (versionCode 281). The Apply rows in Player are fixed at the cause: the stored per-section choice was only ever read back for two of the engines, so choosing VLC, the external app or mpv and then applying it wrote a value that read as nothing - it now reads back every engine the build has. A section choice also outranks an old \"everything\" choice instead of being swallowed by it, both Apply rows clear that old value, and clearing a section now clears its flag with it. The player list names every engine in the build with the version it actually links, and each row carries its two columns: hardware or software video, and platform or FFmpeg audio. Built-in reads Platform audio because that is why AC3 goes silent there; the per-stream truth stays in INFO. Still on Media3 1.11.2 with its own FFmpeg decoder; AC3/EAC3/DTS on 1.11.2 is still unverified until it plays on the box."
+ "versionCode": 282,
+ "versionName": "1.1.257",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.257.apk",
+ "size": 16768685,
+ "sha256": "43d2d6bfe8abeb4fe651286f5091609c98dd5284b9bcd29ceae892cce9215def",
+ "notes": "Development build 1.1.257 (versionCode 282). Built-in is back to its 1.1.254 behaviour: the player you chose for everything wins again, a section choice is second, and the two Apply rows still clear the old everything-choice when they write a section - so the rows work without ever overruling your explicit choice. New engine: IJK on FFmpeg 4.0 with AC3, EAC3 and DTS decoders built in, hardware video and FFmpeg audio, both ABIs, 16 KB aligned; if the box cannot load its libraries the panel says so and Media3 takes over. The player list now has real columns: a fixed-width monospaced name slot, then the video value, then the audio value, at the same place on every row, and a long row wraps instead of being cut off. Not in this build: ExoPlayer2 and mpv rows."
 }
