@@ -1,8 +1,8 @@
 {
-  "version": "1.1.279",
   "versionCode": 304,
+  "versionName": "1.1.279",
   "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.279.apk",
   "size": 8463572,
   "sha256": "12c74d31bfe6c4d3aa251d20054cb908145804ccd04addae323921e067eee552",
-  "notes": "Path maps: the player keeps the address form each channel actually plays (it used to be re-picked to .ts for every engine); the channel number, Next/Previous and typed numbers all use the full live list."
+  "notes": "Path maps: the player keeps the address form each channel actually plays (it used to be re-picked to .ts for every engine, so preview and player could open different addresses); the channel number, Next/Previous and typed numbers all use the full live list, whichever list the channel was opened from."
 }
