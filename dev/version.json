@@ -1,8 +1,8 @@
 {
-  "versionCode": 317,
-  "versionName": "1.1.292",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.292.apk",
-  "size": 471540,
-  "sha256": "09cd1db6bfbb517c6a554b243ee87bc1cc4963d85484c251fb5f5f48db9654ed",
-  "notes": "Sound with no picture now says which fault it is: the box's video decoder refusing the channel, or the surface going away after the start. The panel carries it as a PICTURE line and the player screen says the same sentence, so it is not left to guesswork. Everything from 1.1.291 is in this build: the smaller app, the panel columns that cannot be built without a width, V and A read from the player itself, and the preview sending the player name the server was learned to accept."
+  "versionCode": 318,
+  "versionName": "1.1.293",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.293.apk",
+  "size": 472132,
+  "sha256": "75d338b83fd63d50ee9cd52a6884ec34ad8b32cc1c0241107f05f26b33f8351a",
+  "notes": "The INFO panel is the whole screen now: it covers the top bar and the bottom row, five readable columns, and OK closes it. It checks its own columns after every layout and rebuilds them from the panel's real width if any is too narrow to hold a word, saying so in the first characters of its geometry line. A new CODECS line lists what the box's firmware declares for ac3, eac3, dts, hevc and mpeg2, each marked hardware or software. No channel name appears in the panel - it stays on the bar above the picture - while every technical line and all movie and series names remain. Also in this build: sound without picture named, V and A read from the player itself, and the smaller app."
 }
