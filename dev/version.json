@@ -1,8 +1,8 @@
 {
-  "versionCode": 333,
-  "versionName": "1.1.308",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.308.apk",
-  "size": 2576468,
-  "sha256": "590251a7a4d65b9bc6971570f9842230eb08512872019426de75ccdb2411ce24",
-  "notes": "One owner for the provider connection: every path that opens one takes a gate first and the panel's CONNECTIONS line names the holder and counts any takeover or refusal. The repackaging library now links for the device and is stripped; it is still not wired into the player."
+  "versionCode": 334,
+  "versionName": "1.1.309",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.309.apk",
+  "size": 2577372,
+  "sha256": "6e506a09111f39f6338a384495244902d7f24ab32b620ccd16e30b27d7946865",
+  "notes": "The corner preview now hands its running player and its connection to the full screen instead of opening a second one: the panel says CARRY carried, or CARRY started fresh and why, and a carry counts only when a frame is proved on the new surface. Each path has its own name in the one-connection gate (player, preview, check, warm), the player never waits, a check yields 1.2 s then takes over, and a release is checked by identity so a stale release cannot free a live connection."
 }
