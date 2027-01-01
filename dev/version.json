@@ -1,8 +1,8 @@
 {
-  "versionCode": 367,
-  "versionName": "1.1.337",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.337.apk",
-  "size": 494584,
-  "sha256": "ce6103848e9222f8c5f3f14e5afcf2fa5419bf3ac2c17fc2b9bab234ff748b33",
-  "notes": "1.1.337: the open path is back to 1.1.312, the build that played in full screen. The address is handed over in one call with its header map again, the surface test is 1.1.312's, and the security retry and the wait-for-layout are gone - all three were added after 312 and each moved the path further from the one that worked. Kept from tonight: the panel lines, the cache ceiling from the device, no native library, the Java muxer (still off), the settings layout, and the screen letting go of its windows when it leaves."
+  "versionCode": 368,
+  "versionName": "1.1.338",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.338.apk",
+  "size": 494996,
+  "sha256": "4a866f35c76d8fdf720acee1f31e4de635a9f38324a36e4cdf13b613e7e95efa",
+  "notes": "1.1.338: the INFO panel now asks the box itself which AC-3, E-AC-3 and DTS decoders it has, and prints the answer as one line: AUDIO DECODERS <abi> AC3 <name|none> EAC3 <name|none> DTS <name|none>. The muxer carries none of those three formats today, so a channel using one arrives silent; several TV boxes ship an AC-3 decoder already and only need the track carried through, and this line says whether this one does. Nothing else changed - the open path is still 1.1.312's."
 }
