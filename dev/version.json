@@ -1,8 +1,8 @@
 {
-  "versionCode": 359,
-  "versionName": "1.1.329",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.329.apk",
-  "size": 5081744,
-  "sha256": "3a5ad7b17e949796619be88f0efde33fb2533dbfb1a3443bc6e68c05fd89df61",
-  "notes": "1.1.329: the repackaging stage is switched on for one case only - a transport-stream channel that has already failed on the direct path in this open, never one that plays direct, and never again after it refused our output. If the stage cannot start, the direct stream plays exactly as before. The error line now prints the class with the method, because a release build is obfuscated and a frame printed as F:466 named nothing."
+  "versionCode": 361,
+  "versionName": "1.1.331",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.331.apk",
+  "size": 493128,
+  "sha256": "66be3e40e38ca30014a5b2c01d24d262eec1c847d99a6b7a4b0ad26a6a1fb104",
+  "notes": "1.1.331: the native library is gone. libremux and both of its .so files (4.6 MB) are deleted, with the FFmpeg build tree and the script that built them; the Java muxer is the only repack path, behind the same three calls. The APK went from 5,081,744 to 493,128 bytes. A build gate now fails if any native library comes back. The built-in player names the audio codec it cannot decode, so a channel with AC3, EAC3, DTS or TrueHD says so on screen instead of playing picture with silence - that decoder is the next item."
 }
