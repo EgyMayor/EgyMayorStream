@@ -1,8 +1,8 @@
 {
-  "versionCode": 342,
-  "versionName": "1.1.317",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.317.apk",
-  "size": 5065360,
-  "sha256": "28755f34798016ca243fc9a74e23908a7010591b5d9ec67c7100d1777252de2d",
-  "notes": "1.1.317: one audio focus request for the app (the sound that never came back after another app played), the software decoder remembered per channel, the player name rotated on a start that would repeat, and the focused channel's host resolved before the open."
+  "versionCode": 343,
+  "versionName": "1.1.318",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.318.apk",
+  "size": 5081744,
+  "sha256": "e8e21ab7f2f10c03efd7120a03011872beeb3e7a3ac2111e9745e8f6c2bef1d3",
+  "notes": "1.1.318: our own byte supply now holds a floor before the first byte and again after the buffer runs dry, and never holds the picture longer than 1.5 s for a bank it may never fill."
 }
