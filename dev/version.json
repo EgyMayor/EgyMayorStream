@@ -1,8 +1,8 @@
 {
-  "versionCode": 375,
-  "versionName": "1.1.345",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.345.apk",
-  "size": 497668,
-  "sha256": "25e53c8716d619c859eeeb713679479860682759208a338cdf055b30a8f445ec",
-  "notes": "1.1.345: the full screen now hands the player exactly the headers the preview does - the User-Agent, and nothing else. It was also sending Range: bytes=0-, and that was the only difference anyone found all night between the hand-over that plays and the one this box refuses at prepare. A live channel has no byte range to ask for. If this build still refuses, the next one is a bisect of 1.1.322-1.326, where the full-screen-only surface path was deleted."
+  "versionCode": 376,
+  "versionName": "1.1.346",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.346.apk",
+  "size": 497444,
+  "sha256": "3eca934e3b59c53bf860148546658a21fa831dd00d4ee1290e8f601736eaccf5",
+  "notes": "1.1.346: the open now copies Muse, the app that plays this channel full screen on the same box. Three differences, and nothing else: a Referer header derived from the address itself (scheme://host:port/, credentials stripped), the surface handed over with setSurface(Surface) instead of setDisplay(SurfaceHolder), and a reset before the hand-over. The automatic address probe after a failure is off - Muse's own notes record that a probe can consume the one-connection slot and then the player opens nothing - and the panel keeps the last probe result."
 }
