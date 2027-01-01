@@ -1,8 +1,8 @@
 {
-  "versionCode": 307,
-  "versionName": "1.1.282",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.282.apk",
-  "size": 8463994,
-  "sha256": "94104b941c9bf478246a6507868093f6b8a440ddeae255ed98db39a68730c676",
-  "notes": "Next and Previous no longer jump to the first channel: the playing channel is resolved by identity before a step is taken, and if it cannot be placed the buttons say so and stay put. Also carries the IJK release fix from 1.1.281."
+  "versionCode": 308,
+  "versionName": "1.1.283",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.283.apk",
+  "size": 8464137,
+  "sha256": "f43a7747be89d9e776e8e1ba22aac73e901d6b29ee19c275a501d7a82fc639f0",
+  "notes": "IJK's row now says plainly that it cannot start on this box, and picking it says so at the press instead of opening a channel that cannot play. ExoPlayer2 and Built-in are unchanged. This is the interim build while the built-in-only version is prepared."
 }
