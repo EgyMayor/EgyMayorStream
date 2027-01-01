@@ -70,6 +70,62 @@ then poll the URL. A 404 from Pages right after a commit is normal, not a failur
 
 ---
 
+## Size: where the 5,065,360 bytes go
+
+All figures below are measured from the published APK `EgyMayorStream-1.1.316.apk` (5,065,360 bytes, sha256
+`408c5fef...ecd06b`), read with `unzip -v` and by listing the entries. Nothing here is an estimate unless it says so.
+
+| entry | bytes in the APK | note |
+| --- | ---: | --- |
+| `lib/arm64-v8a/libremux.so` | 2,274,624 | stored, not deflated |
+| `lib/armeabi-v7a/libremux.so` | 2,304,692 | stored, not deflated |
+| `classes.dex` | 325,414 | 697,996 raw, deflated to 53% |
+| `res/` (23 entries) | 140,392 | 139,952 of it `.webp` channel and provider icons |
+| `AndroidManifest.xml` | 1,831 | 6,504 raw |
+| `assets/` | 3,870 | `servers.json.enc` 3,849, `engine-sizes.json` 31 |
+| `resources.arsc` | 2,256 | |
+| `META-INF/` | 169 | |
+| zip directory and alignment padding | 12,112 | the difference between the entries and the file |
+
+So 4,579,316 bytes of 5,065,360, **90.4%**, is the one native library, twice: 2,274,624 for arm64 and 2,304,692 for
+armeabi-v7a. Everything the app itself is made of (dex, resources, manifest, assets) is 473,932 bytes, which is the
+"476 KB" the app weighed before the native library existed.
+
+Inside `libremux.so` for arm64 (2,274,624 bytes): `.text` 1,357,904, `.rodata` 261,968, `.eh_frame` and
+`.eh_frame_hdr` 235,776 (10.4%, unwind tables), `.rela.dyn` 128,448, and the rest in `.dynsym`, `.dynstr`, `.data.rel.ro`,
+`.plt`, `.got` and headers. Our own code is three C files, and their compiled `.text` is 7,013 bytes in total
+(`remux.c` 783, `remux_core.c` 2,523, `remux_live.c` 3,707). Everything else in the library is FFmpeg, statically linked
+and then stripped: the `.so` declares only `libm`, `liblog`, `libdl` and `libc` as needed, and there is no `.symtab`.
+
+### Why it is this big
+
+- **FFmpeg is the bulk of it.** We link `libavformat`, `libavcodec`, `libswresample` and `libavutil` into the one
+  library. In the arm64 tree those archives are 5,797,648 + 15,195,930 + 477,574 + 2,979,180 bytes before the linker
+  throws away what is not reachable; the linker keeps about 2.27 MB of it.
+- **It ships for two chip families**, so the same code is counted twice: 2.27 MB for arm64, 2.30 MB for armeabi-v7a.
+- **The libraries are stored, not deflated.** With `useLegacyPackaging false` the platform maps the library straight out
+  of the APK, which requires the entry to be STORED and page-aligned. The trade is real and measured: deflating the same
+  two files would take them from 4,579,316 to 2,099,929 bytes (`gzip -9`: 1,056,773 and 1,043,156), saving 2,479,387
+  bytes and about half the APK, and that is the configuration that did not load. Smaller and dead is worse than bigger and
+  working.
+- **No library is linked that we do not need.** The link line is avformat, avcodec, swresample, avutil, `m`, `log`; the
+  tree also contains `libavdevice.a`, `libavfilter.a` and `libswscale.a`, and none of them is on the link line or in the
+  `.so`. Removing them would save nothing today. The lever is inside `libavcodec.a`: it is 15.2 MB of objects on arm64,
+  most of it decoders, demuxers and parsers this app never calls.
+
+### What would bring it down, and what each saves
+
+1. **One APK per chip family.** Measured: an arm64-only APK is 5,065,360 - 2,304,692 = **2,760,668 bytes**, and an
+   armeabi-v7a-only APK is **2,790,736 bytes**. Roughly 45% off each, at the cost of two files to publish and the owner
+   having to install the right one. It also breaks the one-universal-file release rule, so it is his call.
+2. **Trimming FFmpeg to what the app calls** (demuxers, decoders, parsers, protocols). Not measured: it needs a rebuild
+   with a trimmed configuration. Expect a meaningful cut of the 2.27 MB, but treat any number as an estimate until the
+   APK is built and listed.
+3. **Building FFmpeg without unwind tables** (`-fno-asynchronous-unwind-tables`). The unwind sections are 235,776 bytes
+   of the arm64 library, measured. How much of that the linker would actually drop is an estimate until it is built.
+4. **Deflating the libraries.** Saves 2,479,387 bytes, measured, and breaks loading. Listed so nobody tries it again.
+5. **Resources.** 139,952 bytes of icons. Whatever is cut here is noise next to the library.
+
 ## 2. Fixes worth knowing about, with their real causes
 
 ### 2.1 The native probe returned null for four builds
