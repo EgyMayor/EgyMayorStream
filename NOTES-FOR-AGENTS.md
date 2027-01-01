@@ -487,6 +487,27 @@ add a retry after it, which would have left a channel drawing nothing for anothe
 same build: the repackaging pipe is off by default (`REPACK_ENABLED = false`), because a pipe that costs a playing
 channel is worse than no pipe - it comes back only after it is proven on his box.
 
+## Published ledger
+
+Every version published to this repo, with the numbers read back from the served file (not from the build log). A build
+that appears on the shelf without an entry here is an intruder, not a surprise: it did not come from this tree.
+
+| version | code | bytes | sha256 | commit | what it carried |
+| --- | --- | ---: | --- | --- | --- |
+| 1.1.316 | 341 | 5,065,360 | `408c5fef...ecd06b` | `9b38373a` | the retry ladder: no identical start twice, the address form changes instead |
+| 1.1.317 | 342 | 5,065,360 | `28755f34...252de2d` | `c78a49e5` | one app-level audio focus request, software decoder remembered per channel, UA rotation on a repeat, DNS-only prefetch |
+| 1.1.318 | 343 | 5,081,744 | `e8e21ab7...c2bef1d3` | `959808b0` | the bank floors on our own source (600 ms start, 800 ms resume, 1.5 s cap) |
+| 1.1.319 | 344 | 5,081,744 | `9fe1c908...eab11480d` | `1673e1dc` | full screen restored: the 1.1.315 surface rule reverted, the two hand-overs back, the pipe off, bank lines, device cushion ceiling |
+| 1.1.322 | 352 | 5,065,360 | `2683da1b...957053fc1` | `1f6b45bb` | our own byte source out of the open path: the player is handed the provider URL directly |
+
+**1.1.320 and 1.1.321 do not exist in this repo.** His panel photographed a build reporting 1.1.321 (351); there is no
+commit for it, no `old-apks/EgyMayorStream-1.1.320.apk` or `-1.1.321.apk`, and `dev/version.json` never pointed at either
+(it read 344/1.1.319 before and after). So those two were built somewhere else and installed on his box without ever being
+published here. What that means: a version number can move on his device without the shelf moving, and the panel's evidence
+from such a build is evidence about the code it was built from, which we cannot see. The rule from here: nothing is
+installed on his box that is not in this ledger first, and every build from this tree gets its entry in the same run it is
+published.
+
 ## 6. Message block: @agent
 
 Anything written in this section is meant for another assistant working on an app for the same provider. A line that
