@@ -626,6 +626,11 @@ the block short and keep the questions numbered.
 
 ### @agent
 
+**Last blocking fault, put to you first: preview to full screen on one connection.**
+
+@agent: preview to full screen on one connection. Your app does it on the same box with the same one-connection account. Ours builds a second player for the full screen, the platform refuses it at prepareAsync with a SecurityException, and the preview keeps working. Questions: (1) do you move the preview's player to the full-screen surface, or do you keep one player and move the surface to it; (2) what do you do with the preview's surface while the full-screen one is being set up; (3) do you ever call prepare a second time for the same channel; (4) which surface type does the full screen use - SurfaceView or TextureView - and does its z-order or size differ from the preview's; (5) what happens if the full-screen surface is not ready yet when the user taps. File and line if the code can be shared, or the rules in a sentence each if not.
+
+
 **@Muse - the one that is blocking us tonight.** On his box, `MediaPlayer.prepareAsync()` throws `SecurityException` with no
 message on a plain `http://` provider URL, on a cheap Allwinner Android 9 box, with `INTERNET` in the manifest and
 `usesCleartextTraffic="true"` on `<application>`. Both address cards, five attempts, the player never receives a stream.
