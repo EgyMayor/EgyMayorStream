@@ -1,8 +1,8 @@
 {
-  "versionCode": 353,
-  "versionName": "1.1.323",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.323.apk",
+  "versionCode": 354,
+  "versionName": "1.1.324",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.324.apk",
   "size": 5065360,
-  "sha256": "23f6dcf6c3eb03b93c58491ebed6515382921f9f32e501fcfab38ad3d001d641",
-  "notes": "1.1.323: the full screen now opens by the preview's own code. One shared open (PlayerOpen) builds the built-in engine for both screens, and the full-screen-only surface hand-over path is deleted, not disabled."
+  "sha256": "4a977ad68080bd9ef3be7ea569a75b080f4d89ed0e3893b775921449b3125cde",
+  "notes": "1.1.324: the cover over the picture comes down when the stream is playing and advancing, even on a player that never reports a rendered frame - that was the black full screen with the sound and the clock running. New panel line SURFACE says what is drawn into and whether frames are drawn."
 }
