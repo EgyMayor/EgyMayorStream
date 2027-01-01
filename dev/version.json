@@ -1,8 +1,8 @@
 {
-  "versionCode": 327,
-  "versionName": "1.1.302",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.302.apk",
-  "size": 476072,
-  "sha256": "59da994e6e0fbd5a02ba466d4e74ae4e529f2fd5727cbf6cf5c43273a5a7694c",
-  "notes": "A failed attempt now hands over to the channel's other address at once instead of waiting for the previous connection to be confirmed closed: that wait was 2.7 to 3.3 seconds of every start that needed a second address. Two attempts ending with the same refusal and no picture stop there and name it, so a channel the box's own player cannot decode says so instead of spending four attempts and fifteen seconds. The panel no longer reads ERROR none while attempts are failing. A start that throws now reports the exception's class and the line it threw at instead of 'Built-in player: null'. The corner preview tries the channel's other address on its first error, the retry that lets the full screen survive the same refusal. Sound with no picture is named on the built-in player too."
+  "versionCode": 328,
+  "versionName": "1.1.303",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.303.apk",
+  "size": 476124,
+  "sha256": "4ad4f5d1322e4c53cdeb8ab7dd2bcb7a45558ad807673472f3a7d6e9420e7ed9",
+  "notes": "The panel no longer claims a picture it cannot see: when the player reports a frame but the screen has not confirmed one it says exactly that, instead of reading picture up over a black screen with sound. Sound with no picture is now judged on the confirmed frame, so it names the case on the built-in player. A failed attempt hands over to the other address at once, removing the 2.7 to 2.9 second hole between a failure and the next attempt. Two attempts ending with the same refusal and no picture stop there and name it, including the box's own player refusing this channel's video. ERROR never reads none during a failure, and a start that throws reports the exception class and the line instead of 'Built-in player: null'. The corner preview tries the channel's other address on its first error."
 }
