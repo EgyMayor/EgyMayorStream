@@ -1,8 +1,8 @@
 {
-  "versionCode": 310,
-  "versionName": "1.1.285",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.285.apk",
-  "size": 639705,
-  "sha256": "a5613577d92345069c8e902951a668b9d5d08a26d5e494061e66fc508a65439e",
-  "notes": "A dead address now costs six seconds instead of twenty-six: each attempt has a hard deadline and the app moves to the channel's other address 250 ms later. The corner preview works again on the built-in player. The player no longer starts before its surface exists, which is what left the picture black until something redrew. The panel separates a decoded frame from a frame on the screen, and the address form that worked is remembered per channel."
+  "versionCode": 311,
+  "versionName": "1.1.286",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.286.apk",
+  "size": 639527,
+  "sha256": "a983b59bece623109cf77a73b534967330b320e54e07e62802206ca8d09c77ff",
+  "notes": "The Tests button, the player options menu and the Live list type menu are gone, with the code only they used; the form is decided automatically from the stream. The INFO panel takes the full screen and names the audio codec and the decoder this device would use, in the shape you showed. A cushion that is not in effect now says so instead of printing a number. Sound with no picture is closed off: the player never starts, and never adopts a prepared player, without a surface to draw into."
 }
