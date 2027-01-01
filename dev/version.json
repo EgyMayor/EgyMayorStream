@@ -1,8 +1,8 @@
 {
-  "versionCode": 304,
-  "versionName": "1.1.279",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.279.apk",
-  "size": 8463572,
-  "sha256": "12c74d31bfe6c4d3aa251d20054cb908145804ccd04addae323921e067eee552",
-  "notes": "Path maps: the player keeps the address form each channel actually plays (it used to be re-picked to .ts for every engine, so preview and player could open different addresses); the channel number, Next/Previous and typed numbers all use the full live list, whichever list the channel was opened from."
+  "versionCode": 305,
+  "versionName": "1.1.280",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.280.apk",
+  "size": 8463656,
+  "sha256": "99726cff017d0d68846ff2ddf832003e7d3b6b195107e6b9c111e6345b92b984",
+  "notes": "IJK now loads: it asks for libijkplayer.so, the one native library this build ships, instead of the missing libijkffmpeg/libijksdl names that stopped it starting - a pick of IJK should finally switch. A pick that cannot load says so at the press. A dash in the player grid is no longer focusable or selectable; the remote skips it."
 }
