@@ -1,8 +1,8 @@
 {
-  "versionCode": 306,
-  "versionName": "1.1.281",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.281.apk",
-  "size": 8463942,
-  "sha256": "15ca71d88a62aaa1aa2251ab5fb5eeaaf8256b0b3dde5875c580172b1dd72ff7",
-  "notes": "Leaving IJK no longer kills what follows: its release now detaches, stops, resets and releases in that order with the reconnect loop switched off first, the shared surface is refreshed afterwards, and the next player waits a moment for IJK's connection to close before it opens."
+  "versionCode": 307,
+  "versionName": "1.1.282",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.282.apk",
+  "size": 8463994,
+  "sha256": "94104b941c9bf478246a6507868093f6b8a440ddeae255ed98db39a68730c676",
+  "notes": "Next and Previous no longer jump to the first channel: the playing channel is resolved by identity before a step is taken, and if it cannot be placed the buttons say so and stay put. Also carries the IJK release fix from 1.1.281."
 }
