@@ -1,8 +1,8 @@
 {
-  "versionCode": 332,
-  "versionName": "1.1.307",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.307.apk",
-  "size": 3545496,
-  "sha256": "527b0d93a56fe9852feefa71bbf561e5c19f489f5c0ffa4e3f0f2e744d791e41",
-  "notes": "This build carries the repackaging library: FFmpeg 6.0's transport-stream demuxer and MP4 muxer are now inside the app for both ABIs, so a channel whose container the box's own player will not parse can be repackaged into one it will, with the video and audio copied rather than re-encoded. The repackaging itself is not switched on yet: the Stream Info panel now has a REPACK line that says whether the library loaded on this box and which demuxer and muxer it found, which is the evidence needed before the pipe starts using it. Everything from 1.1.306 is in, including the AUDIO PATH line and the playlist redirect fix that lets the app's own source serve a channel and hold the cushion."
+  "versionCode": 333,
+  "versionName": "1.1.308",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.308.apk",
+  "size": 2576468,
+  "sha256": "590251a7a4d65b9bc6971570f9842230eb08512872019426de75ccdb2411ce24",
+  "notes": "One owner for the provider connection: every path that opens one takes a gate first and the panel's CONNECTIONS line names the holder and counts any takeover or refusal. The repackaging library now links for the device and is stripped; it is still not wired into the player."
 }
