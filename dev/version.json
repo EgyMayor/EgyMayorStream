@@ -1,8 +1,8 @@
 {
-  "versionCode": 312,
-  "versionName": "1.1.287",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.287.apk",
-  "size": 639640,
-  "sha256": "68ae1a09787d4a900a2ea5459d570c40f489b2734b27ba188d599528cf185ccc",
-  "notes": "The corner preview waits for its own surface and says so when it has none. The INFO panel takes the room between the top bar and the bottom row, covers neither, and starts with the build number. A server already seen opens on the form that answered there, so no dead attempt. Nothing opens a second connection while a channel plays: the background channel and its warm-up request are gone for good."
+  "versionCode": 315,
+  "versionName": "1.1.290",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.290.apk",
+  "size": 641736,
+  "sha256": "06a46460be7971ecfbf4ffe94020c11dbe75958c8726f64c8801202af7150f5a",
+  "notes": "The corner preview now lays its box out at its real size before the player is asked to start, and waits for the surface without a deadline instead of giving up after eight seconds. When it still has no picture it says which fault it is in words - box not on screen, no size, picture not in the box, surface not created, surface not valid, or the player refused the surface - and the INFO panel carries the same sentence, so a photo of the panel names it. Also in this build: the info bar in his photo's shape, the player grid and the panel reading one truth, a line per address attempt, and mpv and VLC out of the engine list."
 }
