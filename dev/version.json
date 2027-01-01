@@ -1,8 +1,8 @@
 {
-  "versionCode": 376,
-  "versionName": "1.1.346",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.346.apk",
-  "size": 497444,
-  "sha256": "3eca934e3b59c53bf860148546658a21fa831dd00d4ee1290e8f601736eaccf5",
-  "notes": "1.1.346: the open now copies Muse, the app that plays this channel full screen on the same box. Three differences, and nothing else: a Referer header derived from the address itself (scheme://host:port/, credentials stripped), the surface handed over with setSurface(Surface) instead of setDisplay(SurfaceHolder), and a reset before the hand-over. The automatic address probe after a failure is off - Muse's own notes record that a probe can consume the one-connection slot and then the player opens nothing - and the panel keeps the last probe result."
+  "versionCode": 377,
+  "versionName": "1.1.347",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.347.apk",
+  "size": 497724,
+  "sha256": "3a1568e4a5076c374fc8e3e33fdf9474d944780d414f114c10b4d0e51e61864e",
+  "notes": "1.1.347: full screen no longer creates a player. The preview's running player is adopted - same player, same connection, only the surface changes - and if the adoption fails the screen says why instead of quietly opening a second player. That is the fault he proved on the box at 1:57: with the preview switched off, full screen plays; with it on, the second player is refused at prepare. The panel now has one line: OPEN adopted / no preview player to carry / adoption failed, with the number of players alive at prepare. Nothing else was changed."
 }
