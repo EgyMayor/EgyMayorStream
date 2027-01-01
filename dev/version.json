@@ -1,8 +1,8 @@
 {
-  "versionCode": 358,
-  "versionName": "1.1.328",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.328.apk",
-  "size": 5065360,
-  "sha256": "c8d652c66492bb4734ccf4a3d33211d573df5362b2991c96b7ee0ff176352e32",
-  "notes": "1.1.328: the Java transport-stream to fragmented-MP4 muxer is in the build behind the same three calls the native library sits behind, and the repackaging stage now answers from Java. Nothing in the open path changes yet: the repackaging flag is still off, so every channel opens exactly as it did in 1.1.327. The native library is still in the APK. Proven on the build machine against FFmpeg 6.0: 75 of 75 and 200 of 200 frames decoded from our own file, every decoded frame identical to the source, audio sample bytes identical, duration exact, no decoder errors. New panel line PUMP: what the pump is doing, how many samples it holds, fragments written, and why it stopped."
+  "versionCode": 359,
+  "versionName": "1.1.329",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.329.apk",
+  "size": 5081744,
+  "sha256": "3a5ad7b17e949796619be88f0efde33fb2533dbfb1a3443bc6e68c05fd89df61",
+  "notes": "1.1.329: the repackaging stage is switched on for one case only - a transport-stream channel that has already failed on the direct path in this open, never one that plays direct, and never again after it refused our output. If the stage cannot start, the direct stream plays exactly as before. The error line now prints the class with the method, because a release build is obfuscated and a frame printed as F:466 named nothing."
 }
