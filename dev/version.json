@@ -1,8 +1,8 @@
 {
-  "versionCode": 320,
-  "versionName": "1.1.295",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.295.apk",
-  "size": 473176,
-  "sha256": "e672883000a46e5a516240d7a6610d22a43dc1c727773e2b25297bc187a54fbb",
-  "notes": "Three things fixed in one build. The stream is asked for before the controls are built, so the player is connecting while its buttons are made. The corner preview lets go of a carried player before it opens, and waits for that connection to close - a running stream left behind is this account's second connection, which the panel closes and which arrived as a player error at position 0. And sound with no picture now says which of the three cases it is: the surface went away after the start, the decoder took the track and produced no frame, or the channel carries no video track at all - and a lost surface is put back once before anything is said."
+  "versionCode": 321,
+  "versionName": "1.1.296",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.296.apk",
+  "size": 473908,
+  "sha256": "c91fed947c086ca3aa6f871b56303692031ab21b99b09089421bed147d7925c5",
+  "notes": "1.1.295 broke the full player on every channel: it asked for the stream before the controls the start reads existed, so the start threw before it ever resolved an address and the screen sat at 0:00 with nothing wrong reported. This build asks for the stream after those controls exist and before the lists and the grid are built, so the speed win stays and the start runs. A start that throws now says so on the START line and in ERROR instead of reading clean. A channel that never gets an address says that in words. The no-picture verdict only fires when a start really ran and the byte counters have stopped moving, re-attaches once and names it once. The corner preview records the address it handed the player, so a preview failure names the address instead of only the player's error code."
 }
