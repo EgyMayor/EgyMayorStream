@@ -1,8 +1,8 @@
 {
-  "versionCode": 340,
-  "versionName": "1.1.315",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.315.apk",
+  "versionCode": 341,
+  "versionName": "1.1.316",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.316.apk",
   "size": 5065360,
-  "sha256": "6e32d7270e016f83bd2b0003df837d0f633ea027b132c97c2a25e9ec8a9843c2",
-  "notes": "Sound with no picture is now caught in about two seconds and the player is rebuilt instead of waiting for the box's own fallback: that wait cost 54 s and five attempts on a channel that only played once the platform took the software decoder. The channel is remembered per box, so its next open rebuilds at once. The panel names it: 'audio running, no video frames for N s'. A running player is never re-pointed at a new surface any more (that is what left sound over black); the surface is set before the start and a surface that must change rebuilds the player. The top bar also shows how long the channel, film or episode has been playing, next to LIVE."
+  "sha256": "408c5fef97761122e6c6b80c2128d34a6433abcc869b8f89c7b44172daecd06b",
+  "notes": "A retry is never the same start twice. Every start is recorded per channel; when the next attempt would be the same address with the same engine, the ladder changes the address form instead - the same channel as a playlist rather than a raw transport stream goes through a different parser - and when there is nothing left to change it names the channel and stops instead of spending four attempts on one wall. That is what turned 4 seconds of play into 42 seconds on screen."
 }
