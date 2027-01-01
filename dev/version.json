@@ -1,8 +1,8 @@
 {
-  "versionCode": 326,
-  "versionName": "1.1.301",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.301.apk",
-  "size": 475964,
-  "sha256": "14057051a69d517e93739b67643a8797350f38b65d650ab508ef34212d5c7372",
-  "notes": "A failed attempt hands over to the next address at once instead of waiting for the previous connection to be confirmed closed (that wait was 3.3 s of a 7.2 s start). Two attempts that end with the same refusal and no picture stop there and name it: if the box's own player refused the video on both addresses, the screen says so instead of spending four attempts and fifteen seconds. The panel no longer reads ERROR none while attempts are failing: the last attempt's own words are kept and shown. A channel with sound and no picture now gets that verdict on the built-in player too, which is the player this box runs. The corner preview tries the channel's other address on its first error, the retry that lets the full screen survive the same refusal."
+  "versionCode": 327,
+  "versionName": "1.1.302",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.302.apk",
+  "size": 476072,
+  "sha256": "59da994e6e0fbd5a02ba466d4e74ae4e529f2fd5727cbf6cf5c43273a5a7694c",
+  "notes": "A failed attempt now hands over to the channel's other address at once instead of waiting for the previous connection to be confirmed closed: that wait was 2.7 to 3.3 seconds of every start that needed a second address. Two attempts ending with the same refusal and no picture stop there and name it, so a channel the box's own player cannot decode says so instead of spending four attempts and fifteen seconds. The panel no longer reads ERROR none while attempts are failing. A start that throws now reports the exception's class and the line it threw at instead of 'Built-in player: null'. The corner preview tries the channel's other address on its first error, the retry that lets the full screen survive the same refusal. Sound with no picture is named on the built-in player too."
 }
