@@ -1,8 +1,8 @@
 {
-  "versionCode": 352,
-  "versionName": "1.1.322",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.322.apk",
+  "versionCode": 353,
+  "versionName": "1.1.323",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.323.apk",
   "size": 5065360,
-  "sha256": "2683da1b0f64be9749d9f53a53b0ef9e9968a04177acd851a1d79f5957053fc1",
-  "notes": "1.1.322: our own byte source is out of the open path. The player is handed the provider URL directly, so no local source can serve 0 bytes and fail prepareAsync. Full screen restored (surface handed over on every request, two hand-overs after a start), repackaging off."
+  "sha256": "23f6dcf6c3eb03b93c58491ebed6515382921f9f32e501fcfab38ad3d001d641",
+  "notes": "1.1.323: the full screen now opens by the preview's own code. One shared open (PlayerOpen) builds the built-in engine for both screens, and the full-screen-only surface hand-over path is deleted, not disabled."
 }
