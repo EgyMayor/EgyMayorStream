@@ -1,8 +1,8 @@
 {
-  "versionCode": 372,
-  "versionName": "1.1.342",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.342.apk",
-  "size": 496972,
-  "sha256": "3e7ec0b498c5c9f3faa89506723433f8b6171a60f242559ecac8f946c421aa31",
-  "notes": "1.1.342: the panel now prints the hand-over itself, both sides, one line each: CALL preview and CALL full. Each says the form used (plain string, Uri with headers, or Uri), the address with the credentials taken out, which header keys were passed, whether the address is the remote stream or the app's own local source, and for a local one what the pump was doing. The preview plays this channel and the full screen refuses the same address on the same engine within 100 ms, so the difference has to be in this call - and now one photo of the panel shows it. The open path is unchanged."
+  "versionCode": 374,
+  "versionName": "1.1.344",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.344.apk",
+  "size": 497660,
+  "sha256": "6b668f3cdf586c22cc352923ef95a57b44ab170104aa263d169eb23ca4cc19f8",
+  "notes": "1.1.344: the carry works. The preview's running player is handed to the full screen instead of a second player being built: same player, same connection, only the surface changes. The branch that does this has existed for weeks and its adopt() already supported the built-in player - but nothing ever put the preview's player into it, so the branch could never run and every open built its own player, which is the second player on a one-connection account that the box refuses at prepare. That is now wired: if the preview is playing the channel being opened, its player is taken for the full screen, and if the swap cannot draw a frame the inherited player is released and the channel is opened the old way, exactly once."
 }
