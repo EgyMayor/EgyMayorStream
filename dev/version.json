@@ -1,8 +1,8 @@
 {
-  "versionCode": 357,
-  "versionName": "1.1.327",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.327.apk",
+  "versionCode": 358,
+  "versionName": "1.1.328",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.328.apk",
   "size": 5065360,
-  "sha256": "7dc84a60fb332193db3ec3c40df6f89b3de3957a97cf9c5f5225be316230a804",
-  "notes": "1.1.327: a security-class refusal gets one plain retry of the same address without headers; the warm second built-in player is only opened on a host that has proved it carries a second connection, which is his one-connection rule; a refused warm player now reports its exception chain instead of vanishing."
+  "sha256": "c8d652c66492bb4734ccf4a3d33211d573df5362b2991c96b7ee0ff176352e32",
+  "notes": "1.1.328: the Java transport-stream to fragmented-MP4 muxer is in the build behind the same three calls the native library sits behind, and the repackaging stage now answers from Java. Nothing in the open path changes yet: the repackaging flag is still off, so every channel opens exactly as it did in 1.1.327. The native library is still in the APK. Proven on the build machine against FFmpeg 6.0: 75 of 75 and 200 of 200 frames decoded from our own file, every decoded frame identical to the source, audio sample bytes identical, duration exact, no decoder errors. New panel line PUMP: what the pump is doing, how many samples it holds, fragments written, and why it stopped."
 }
