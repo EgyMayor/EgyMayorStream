@@ -1,8 +1,8 @@
 {
-  "versionCode": 365,
-  "versionName": "1.1.335",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.335.apk",
-  "size": 493952,
-  "sha256": "40895f9b06d3a9efee8f328b19028b231770fcd161f0b88d1e40b5e8af8bdfac",
-  "notes": "1.1.335: the player screen lets go of everything when it leaves the foreground - dialogs dismissed, player and parked players released, and on destroy the surface detached (callback removed, surface released, view hidden) and the window background cleared. That is the large blue rectangle that was left drawing over the home screen. Idempotent, so a stop, a destroy and a crash handler in any order is one leave. Also in this build: the first attempt of an open uses the same address the preview uses (the Format preference and the proven-address rule now apply only after that attempt has failed)."
+  "versionCode": 366,
+  "versionName": "1.1.336",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.336.apk",
+  "size": 495036,
+  "sha256": "c3dfae46929df5522d31f3e722fd1fc89e56674a47b471b76a31bf1f7281fd0a",
+  "notes": "1.1.336: the cache ceiling is derived from the device instead of a fixed 200 MB. A quarter of the free space on the cache volume, never below 24 MB, never above 96 MB, and never more than free space minus a 64 MB reserve, so the app cannot starve the system. Enforced at launch and on every poster trim, oldest first, never the file the current screen is using. The panel prints CACHE: used, ceiling, memory class and free space."
 }
