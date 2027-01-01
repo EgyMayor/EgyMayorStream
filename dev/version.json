@@ -1,8 +1,8 @@
 {
-  "versionCode": 318,
-  "versionName": "1.1.293",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.293.apk",
-  "size": 472132,
-  "sha256": "75d338b83fd63d50ee9cd52a6884ec34ad8b32cc1c0241107f05f26b33f8351a",
-  "notes": "The INFO panel is the whole screen now: it covers the top bar and the bottom row, five readable columns, and OK closes it. It checks its own columns after every layout and rebuilds them from the panel's real width if any is too narrow to hold a word, saying so in the first characters of its geometry line. A new CODECS line lists what the box's firmware declares for ac3, eac3, dts, hevc and mpeg2, each marked hardware or software. No channel name appears in the panel - it stays on the bar above the picture - while every technical line and all movie and series names remain. Also in this build: sound without picture named, V and A read from the player itself, and the smaller app."
+  "versionCode": 319,
+  "versionName": "1.1.294",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.294.apk",
+  "size": 472572,
+  "sha256": "e4656281936472be805aafcf6b4d6572102621e7f9db18471fe7b649530e80c1",
+  "notes": "The INFO panel is laid out properly at last. The lines are dealt across six columns so the columns end level instead of the last one carrying the trace and deciding the height on its own, and OK has moved out of the text entirely - it sits at the top beside the title, so nothing can ever run under it. The type size and the column count are now chosen together from one measurement of the room the panel really has, and if a surface ever cannot hold every line the panel still shows all of them and its geometry line says by how much it missed. Everything from 1.1.293 is here: the full-screen panel, the CODECS line from the box's own firmware, no channel name in the panel, sound without picture named, and the smaller app."
 }
