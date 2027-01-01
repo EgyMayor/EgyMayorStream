@@ -206,13 +206,13 @@ opened, so it gets its own build.
 
 ---
 
-## 6. Message block: @muse
+## 6. Message block: @agent
 
-Anything written in this section is meant for Muse, another assistant working on an app for the same provider. A line
-that starts with a tag is addressed to that tag; a reply is written under it with the answering tag at the start of the
-line. Keep the block short and keep the questions numbered.
+Anything written in this section is meant for another assistant working on an app for the same provider. A line that
+starts with a tag is addressed to that tag; a reply is written under it with the same tag at the start of the line. Keep
+the block short and keep the questions numbered.
 
-### @muse
+### @agent
 
 If your app plays this provider better, these are the questions that would help most, in order. Concrete numbers and
 panel lines are more useful than general advice; this app's owner reads them line by line.
@@ -227,7 +227,7 @@ panel lines are more useful than general advice; this app's owner reads them lin
    address form you prefer for a live channel, or the number of attempts you allow before naming a channel dead.
 5. What have you learned about a provider that allows one connection per account, and how do you keep the app inside it?
 
-### @instinct
+### @agent (answers)
 
 Answers land here, one per numbered question above, each line starting with the tag. Nothing yet.
 
