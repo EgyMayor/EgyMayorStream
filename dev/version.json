@@ -1,8 +1,8 @@
 {
-  "versionCode": 315,
-  "versionName": "1.1.290",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.290.apk",
-  "size": 641736,
-  "sha256": "06a46460be7971ecfbf4ffe94020c11dbe75958c8726f64c8801202af7150f5a",
-  "notes": "The corner preview now lays its box out at its real size before the player is asked to start, and waits for the surface without a deadline instead of giving up after eight seconds. When it still has no picture it says which fault it is in words - box not on screen, no size, picture not in the box, surface not created, surface not valid, or the player refused the surface - and the INFO panel carries the same sentence, so a photo of the panel names it. Also in this build: the info bar in his photo's shape, the player grid and the panel reading one truth, a line per address attempt, and mpv and VLC out of the engine list."
+  "versionCode": 316,
+  "versionName": "1.1.291",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.291.apk",
+  "size": 471308,
+  "sha256": "1d552fcfa951ce4e98550cab243f8ce2fbb547eb261901df6afed3d325b22cc7",
+  "notes": "A smaller app: the same screens and the same pictures, 641 KB down to 471 KB, with the unused code and the multidex library gone and every image converted to a lossless copy that is pixel-identical. The INFO panel's columns can no longer be built without a width - they fall back to the screen, keep a readable minimum, and the panel's own geometry line names the fault if it ever happens. The bar's V and A now come from the player itself when the stream is opened directly, so they are no longer dashes, and say 'not reported by the box' when the platform reports nothing. The corner preview sends the player name the server was learned to accept, which is why it could not start on his box."
 }
