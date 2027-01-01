@@ -499,6 +499,7 @@ that appears on the shelf without an entry here is an intruder, not a surprise: 
 | 1.1.318 | 343 | 5,081,744 | `e8e21ab7...c2bef1d3` | `959808b0` | the bank floors on our own source (600 ms start, 800 ms resume, 1.5 s cap) |
 | 1.1.319 | 344 | 5,081,744 | `9fe1c908...eab11480d` | `1673e1dc` | full screen restored: the 1.1.315 surface rule reverted, the two hand-overs back, the pipe off, bank lines, device cushion ceiling |
 | 1.1.322 | 352 | 5,065,360 | `2683da1b...957053fc1` | `1f6b45bb` | our own byte source out of the open path: the player is handed the provider URL directly |
+| 1.1.323 | 353 | 5,065,360 | `23f6dcf6...3d001d641` | `dfb987a0` | one shared open (`PlayerOpen`) builds the built-in engine for both screens; the full-screen-only surface hand-over path deleted, not disabled |
 
 **1.1.320 and 1.1.321 do not exist in this repo.** His panel photographed a build reporting 1.1.321 (351); there is no
 commit for it, no `old-apks/EgyMayorStream-1.1.320.apk` or `-1.1.321.apk`, and `dev/version.json` never pointed at either
