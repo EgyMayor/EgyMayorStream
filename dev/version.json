@@ -1,8 +1,8 @@
 {
-  "versionCode": 356,
-  "versionName": "1.1.326",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.326.apk",
+  "versionCode": 357,
+  "versionName": "1.1.327",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.327.apk",
   "size": 5065360,
-  "sha256": "48d96fc910f5211fc7f6cd0a8def5f7613d948ef172c5f963fe9486a8ff188b7",
-  "notes": "1.1.326: the ERROR line prints the whole exception chain and the masked address the player was asked to fetch, so a security-class failure names its cause and its step. The cover is cosmetic only - it can hide, never gate, and lifting it is not counted as a frame. Settings fills the screen."
+  "sha256": "7dc84a60fb332193db3ec3c40df6f89b3de3957a97cf9c5f5225be316230a804",
+  "notes": "1.1.327: a security-class refusal gets one plain retry of the same address without headers; the warm second built-in player is only opened on a host that has proved it carries a second connection, which is his one-connection rule; a refused warm player now reports its exception chain instead of vanishing."
 }
