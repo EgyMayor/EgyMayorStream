@@ -1,8 +1,8 @@
 {
-  "versionCode": 325,
-  "versionName": "1.1.300",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.300.apk",
-  "size": 475244,
-  "sha256": "64b91dff580fa8f0d944d279222484dc835d0bb636b48eb679054d6bbf7373a4",
-  "notes": "The panel can no longer come up blank: it prints PANEL could not be built with the fault and the build number if building it ever fails, and the fault that emptied it (a line reading past its data) is fixed. The panel carries the stream's codecs on one line each: video codec, resolution, frame rate, decoder and hardware or software; audio codec, sample rate, channels, decoder and hardware or software. The player's top bar carries the channel's name. A decoded frame that never reached the screen now has its surface put back at about 12 s instead of about 38 s. The other address form is no longer tried on a channel that is buffering with its video track known."
+  "versionCode": 326,
+  "versionName": "1.1.301",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.301.apk",
+  "size": 475964,
+  "sha256": "14057051a69d517e93739b67643a8797350f38b65d650ab508ef34212d5c7372",
+  "notes": "A failed attempt hands over to the next address at once instead of waiting for the previous connection to be confirmed closed (that wait was 3.3 s of a 7.2 s start). Two attempts that end with the same refusal and no picture stop there and name it: if the box's own player refused the video on both addresses, the screen says so instead of spending four attempts and fifteen seconds. The panel no longer reads ERROR none while attempts are failing: the last attempt's own words are kept and shown. A channel with sound and no picture now gets that verdict on the built-in player too, which is the player this box runs. The corner preview tries the channel's other address on its first error, the retry that lets the full screen survive the same refusal."
 }
