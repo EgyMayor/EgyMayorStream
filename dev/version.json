@@ -1,8 +1,8 @@
 {
-  "versionCode": 321,
-  "versionName": "1.1.296",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.296.apk",
-  "size": 473908,
-  "sha256": "c91fed947c086ca3aa6f871b56303692031ab21b99b09089421bed147d7925c5",
-  "notes": "1.1.295 broke the full player on every channel: it asked for the stream before the controls the start reads existed, so the start threw before it ever resolved an address and the screen sat at 0:00 with nothing wrong reported. This build asks for the stream after those controls exist and before the lists and the grid are built, so the speed win stays and the start runs. A start that throws now says so on the START line and in ERROR instead of reading clean. A channel that never gets an address says that in words. The no-picture verdict only fires when a start really ran and the byte counters have stopped moving, re-attaches once and names it once. The corner preview records the address it handed the player, so a preview failure names the address instead of only the player's error code."
+  "versionCode": 322,
+  "versionName": "1.1.297",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.297.apk",
+  "size": 474228,
+  "sha256": "6709f80e4e15b089e5e14d16f261dcb95631fe77fa99cadbbf0d40146c4161e1",
+  "notes": "The blank Stream Info panel is fixed: Zap.line read past its segment list and threw, which left the panel empty; it now loops over its five segments. The panel can no longer come up blank - if building it fails it prints PANEL could not be built with the fault and the build number. The ZAP line prints again, so the seconds before the first picture are named on it. The PREVIEW line reaches the panel for the first time and carries the preview's reason, box and address."
 }
