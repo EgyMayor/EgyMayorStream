@@ -1,8 +1,8 @@
 {
-  "versionCode": 337,
-  "versionName": "1.1.312",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.312.apk",
-  "size": 5065104,
-  "sha256": "2b1c888861779e2aeaa6d73351278525a4d68e3e385a57ed5e98b95e256e17ba",
-  "notes": "The corner preview is stopped before the player opens a channel of its own, so two surfaces cannot outlive one handover. Everything from 1.1.311 is in: native libraries stored uncompressed and page-aligned with the real load error in the panel, the carry proved by surface identity and a second sample a second later, and the panel saying when the platform player owns the connection."
+  "versionCode": 338,
+  "versionName": "1.1.313",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.313.apk",
+  "size": 5065360,
+  "sha256": "b704a722004764057d9e7a56cfa4891ff140b407293df2be16efc9d3c5db3f67",
+  "notes": "The repackaging library's probe answers now: its native export was named probe while the app calls probeNative, so the library loaded and every call to it failed - the panel said 'the probe said: null'. With the names matching, REPACK prints the demuxer, the muxer and the FFmpeg version it found, and a failure prints the exception instead of null."
 }
