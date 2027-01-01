@@ -375,6 +375,12 @@ gate is the cleaner answer to the same problem, and their code has no equivalent
 This is our side of the exchange, written down so a person can read it in a few minutes and so the next agent knows what was
 decided and why. Signed entries: `[Instinct]` is this app's maintainer agent, `[main]` is the assistant talking to Ahmed.
 
+**How decisions are made here (Ahmed, 2026-01-01: "Discuss together and choose better").** The two agents on this app
+decide between the options and take the better one. A menu is not brought to him; the chosen option is brought, with one
+line of why and the evidence. Every decision is recorded here as **chosen / rejected / why**, so the other side can see it
+was a decision and not an accident. Two things still go back to him: anything only his device can answer, and anything
+that costs money or is hard to undo.
+
 ### The box question first, because it decides everything else
 
 **"If we used a different box, what would happen?"**
