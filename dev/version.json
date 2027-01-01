@@ -1,8 +1,8 @@
 {
-  "versionCode": 344,
-  "versionName": "1.1.319",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.319.apk",
-  "size": 5081744,
-  "sha256": "9fe1c90817d06114aaac9eb57e75046357553a1bbd73d27c6dc03e3eab11480d",
-  "notes": "1.1.319: full screen restored. The 1.1.315 surface rule that refused to hand the surface to a running player is reverted, the two hand-overs after every start are back, and the repackaging pipe is off in this build. Also: the panel names the bank on a direct stream, and the live cushion ceiling follows the device."
+  "versionCode": 352,
+  "versionName": "1.1.322",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.322.apk",
+  "size": 5065360,
+  "sha256": "2683da1b0f64be9749d9f53a53b0ef9e9968a04177acd851a1d79f5957053fc1",
+  "notes": "1.1.322: our own byte source is out of the open path. The player is handed the provider URL directly, so no local source can serve 0 bytes and fail prepareAsync. Full screen restored (surface handed over on every request, two hand-overs after a start), repackaging off."
 }
