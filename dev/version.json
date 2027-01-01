@@ -1,8 +1,8 @@
 {
-  "versionCode": 366,
-  "versionName": "1.1.336",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.336.apk",
-  "size": 495036,
-  "sha256": "c3dfae46929df5522d31f3e722fd1fc89e56674a47b471b76a31bf1f7281fd0a",
-  "notes": "1.1.336: the cache ceiling is derived from the device instead of a fixed 200 MB. A quarter of the free space on the cache volume, never below 24 MB, never above 96 MB, and never more than free space minus a 64 MB reserve, so the app cannot starve the system. Enforced at launch and on every poster trim, oldest first, never the file the current screen is using. The panel prints CACHE: used, ceiling, memory class and free space."
+  "versionCode": 367,
+  "versionName": "1.1.337",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.337.apk",
+  "size": 494584,
+  "sha256": "ce6103848e9222f8c5f3f14e5afcf2fa5419bf3ac2c17fc2b9bab234ff748b33",
+  "notes": "1.1.337: the open path is back to 1.1.312, the build that played in full screen. The address is handed over in one call with its header map again, the surface test is 1.1.312's, and the security retry and the wait-for-layout are gone - all three were added after 312 and each moved the path further from the one that worked. Kept from tonight: the panel lines, the cache ceiling from the device, no native library, the Java muxer (still off), the settings layout, and the screen letting go of its windows when it leaves."
 }
