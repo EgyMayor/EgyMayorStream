@@ -1,8 +1,8 @@
 {
-  "versionCode": 312,
-  "versionName": "1.1.287",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.287.apk",
-  "size": 639640,
-  "sha256": "68ae1a09787d4a900a2ea5459d570c40f489b2734b27ba188d599528cf185ccc",
-  "notes": "The corner preview waits for its own surface and says so when it has none. The INFO panel takes the room between the top bar and the bottom row, covers neither, and starts with the build number. A server already seen opens on the form that answered there, so no dead attempt. Nothing opens a second connection while a channel plays: the background channel and its warm-up request are gone for good."
+  "versionCode": 313,
+  "versionName": "1.1.288",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.288.apk",
+  "size": 640685,
+  "sha256": "bbf4ac40297f5d76f6adebb26add117e20a764622962d327e891c560b4f68a61",
+  "notes": "Info bar in the shape of his photo: resolution, engine, section, then the video and audio codec with the decoder that plays it and whether it is hardware or software. The player grid fills the same cells the panel's DECODER line prints. A line per address attempt in the panel: which address, which form, how long, how it ended. mpv and VLC removed from the engine list and the code that could start them."
 }
