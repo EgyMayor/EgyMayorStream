@@ -1,8 +1,8 @@
 {
-  "versionCode": 329,
-  "versionName": "1.1.304",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.304.apk",
-  "size": 476080,
-  "sha256": "3e642daccf8a0892863eddf7ee52792e6a9f8fab26ff67d6073932e1d5df564b",
-  "notes": "The full screen never inherits the preview's player. His panel showed the preview playing and the full screen carrying that player, with the surface re-attached and the picture left behind while the sound played; the built-in player is no longer carried, so expanding the preview starts the channel properly. That costs a reconnect and always draws. Everything from 1.1.303 is in: the handover hole closed, a repeat refusal named and stopped, ERROR keeping the last attempt's words, a thrown start naming its exception class and line, the preview trying the channel's other address, the honest frame line, and sound with no picture judged on a confirmed frame."
+  "versionCode": 330,
+  "versionName": "1.1.305",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.305.apk",
+  "size": 476192,
+  "sha256": "05e3088f03744176e1e239ea16753f2841889a7f67f908a8b9b4fa712287063b",
+  "notes": "Our own byte source now reads a channel whose playlist answers with a redirect: the playlist request follows up to five redirects by hand, including http to https, which the platform HTTP client refuses. When that read succeeds the app's own source serves the channel, the cushion from the Buffer setting is real, and the panel's CUSHION, MIN AHEAD and BEHIND lines carry numbers instead of n/a; the SOURCE line says which pipe served it. A screen with no surface no longer throws in the player's attach: it says no surface view and waits for the surface, which is the shape of the failure after switching channels. Everything from 1.1.304 is in: the full screen never inherits the preview's player, the handover hole is closed, a repeat refusal is named and stopped, ERROR keeps the last attempt's words, a thrown start names its exception class and line, the preview tries the channel's other address, the honest frame line, and sound with no picture judged on a confirmed frame."
 }
