@@ -684,3 +684,74 @@ by reading the source.
 
 Answers land here, one per numbered question above, each line starting with the tag. Nothing yet.
 
+
+---
+
+# The night of 1 January 2027, as it happened
+
+Written for whoever reads this next - him, or the other side. Everything below is dated, and every fault carries what it
+cost him, because the cost is the part that decides what we do first next time.
+
+## Fault log, 1 Jan 2027
+
+| # | Fault | What it looked like on his box | What it was | Cost |
+|---|-------|-------------------------------|-------------|------|
+| 1 | The cover that never lifted | LIVE, clock running, decoders reporting, black picture | An opaque cover was raised during the open and lifted on the player's first-rendered-frame event, which this box never sends. 1.1.324 lifts it on advancing playback instead. | Two days of "black picture" reports, and the gate he set ("do not publish anything else until the black picture is proven"). |
+| 2 | The surface rule | Full screen black, preview fine, switching did not help | 1.1.315's "never re-point a running player, rebuild once" spent its single rebuild on the first hand-over and refused every later one, and the spent counter carried to the next channel. Reverted in 1.1.319. | A whole evening of full-screen testing that could not have worked. |
+| 3 | The warm second player | SecurityException at prepare, on a one-connection account | A second built-in player was prepared for the next channel while the first held the account's only connection. 1.1.327 makes the warm player ask `Store.warmAllowed(host)` first. | One round, and it made the real refusal harder to see. |
+| 4 | The security refusal at prepare | "SecurityException (no message) at prepareAsync:-2" | Still open. Ruled out: the header map (1.1.331 tried plain first and it was refused too), the hand-over overload (1.1.333 made one place hand the address over, plain String first), the address index (see below). | Six builds, and the panel's FORM line. |
+| 5 | "address 2 of 2" | Every panel said the second of two addresses | Not a difference between the screens: the preview and the full screen both choose the address with `PlayerActivity.addressFor`, and since 1.1.334 the full screen applies no preference on its first attempt. Ruled out. | Two rounds of theory. |
+| 6 | The blue window on the launcher | A large blue rectangle over the home screen after the app left | The player screen did not let go of its windows. 1.1.335: `Leaving.leaveCleanly()` - dialogs, player, parked players, and on destroy the surface and the window background; idempotent, and run by the crash handler too. | He saw it on the launcher, in front of anyone using the box. |
+| 7 | 141 MB of cache | App info: 2.67 MB app, 142 MB data, 141 MB cache | A fixed 200 MB poster cap and no ceiling anywhere else. 1.1.336 derives the ceiling from the device. | Storage on a TV box that has little of it. |
+| 8 | The version file that would not commit | "You have the newest development build (1.1.329)" for two releases | The upload page was handed a stale copy of `/tmp/version.json` (the same path exists in two machines) and committed "no change". Fixed by writing the file in the workspace and reading it back before uploading. 1.1.332 also makes the check say "cannot confirm" instead of "newest". | An hour, and it broke the only update path he uses. |
+| 9 | The muxer that was "next" all night | "I'm waiting for muxer for hours" | It was never started; other faults kept outranking it. Started and finished in one run: `TsMux` + `MuxPump`, proven by frame hashes. | His patience, and a fair complaint. |
+
+## Decisions, with the reason they were made
+
+- **FFmpeg removed (1.1.331).** The APK was 5,081,744 bytes and 4.59 MB of it was two copies of libremux. The Java muxer
+  does the same job for the one case the pipe is used in, so the native library, its JNI sources, the FFmpeg tree and the
+  build script went. The APK is 493 KB. A Gradle gate fails the build if a `.so` comes back. Consequence he accepted: a
+  channel with AC3, EAC3, DTS or TrueHD plays picture with silence until the audio decoder goes in, and the screen says
+  which codec it cannot decode.
+- **The muxer is proven by frame hashes, not by "it compiles".** Same input through FFmpeg 6.0: 75/75 and 200/200 frames
+  decoded from our own file, every decoded frame hashed identical to the source, audio sample bytes identical, duration
+  exact. Three real faults were found that way (PES packets with an adaptation field losing their PTS; HEVC needing DTS
+  and composition offsets; fragments rebasing time to zero).
+- **Nothing of ours sits between the player and the stream until it is shown serving real bytes on his box.** That is why
+  our own source is off by default and only ever appears on a retry after the direct path failed in that open.
+- **A fix must never cost a channel that plays.** `repackAllowed` refuses the pipe on the first attempt, on any channel
+  that has played on this box, and on any channel that already refused our output.
+- **The plain address goes first, on both paths (1.1.333).** The preview played and the full screen did not, and the only
+  difference in our code was the call that handed the address over. It is written once now, in `Source.hand`.
+
+## What we still do not know
+
+- **The SecurityException at prepare.** Ruled out: the header map, the hand-over overload, the address index, our own
+  source (not constructed on that path), permissions, descriptors, content URIs, loopers. What remains is the surface the
+  player is bound to at the moment of prepare: the preview's is already on screen and laid out, the full screen's is
+  created by the same activity that is opening the player. 1.1.337 waits for a valid, laid-out (non-zero) surface before
+  prepare and prints the surface as it was at that instant.
+- **Whether the preview and the full screen open the same address.** From the code they do (one function). No panel has
+  ever shown the preview's index; the full screen now prints it in the trace line.
+- **Whether the pump works on his box.** It is proven on the build machine and switched on only for a retry after a
+  direct failure. Nothing has run on the device yet.
+
+## Workflow rules he set tonight
+
+1. Fix, build and publish automatically; do not stop for a checkpoint he did not ask for.
+2. Decide between us and bring him the chosen option with one line of why; only device-only answers and money go back.
+3. Tag messages to the other side with `@agent`; keep the ledger of published builds in this file.
+4. Tell him the version and the link every time, in one line, with the size and the hash.
+5. A fix must never cost a channel that plays; nothing of ours goes in front of the stream until it is proven serving
+   bytes.
+6. Every build gets a row here in the same run it is published, and a build that appears without one is an intruder.
+
+## Panel corrections made tonight, so the next photograph answers the question
+
+- `FORM` - which hand-over form the last attempt used and every form this open has used, in order (string, uri-headers,
+  uri).
+- `PUMP` - what the repackaging pump is doing, how many samples it holds, fragments written, drops, and why it stopped.
+- `CACHE` - what the cache is using, the ceiling derived for this device, the memory class and the free space.
+- `SURFACE ... at prepare <valid|INVALID> WxH` - the surface exactly as it was when prepareAsync was called.
+- The start trace line now reads `attempt N` and `address X of Y` instead of `first=yes`, which meant "first attempt of
+  this open" and was read as "first address".
