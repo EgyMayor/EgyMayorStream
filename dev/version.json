@@ -1,8 +1,8 @@
 {
-  "versionCode": 341,
-  "versionName": "1.1.316",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.316.apk",
+  "versionCode": 342,
+  "versionName": "1.1.317",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.317.apk",
   "size": 5065360,
-  "sha256": "408c5fef97761122e6c6b80c2128d34a6433abcc869b8f89c7b44172daecd06b",
-  "notes": "A retry is never the same start twice. Every start is recorded per channel; when the next attempt would be the same address with the same engine, the ladder changes the address form instead - the same channel as a playlist rather than a raw transport stream goes through a different parser - and when there is nothing left to change it names the channel and stops instead of spending four attempts on one wall. That is what turned 4 seconds of play into 42 seconds on screen."
+  "sha256": "28755f34798016ca243fc9a74e23908a7010591b5d9ec67c7100d1777252de2d",
+  "notes": "1.1.317: one audio focus request for the app (the sound that never came back after another app played), the software decoder remembered per channel, the player name rotated on a start that would repeat, and the focused channel's host resolved before the open."
 }
