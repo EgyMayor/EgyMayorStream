@@ -1,8 +1,8 @@
 {
-  "versionCode": 370,
-  "versionName": "1.1.340",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.340.apk",
-  "size": 496604,
-  "sha256": "6bc452884aa5bc4cfa09246865ec6a98404c556c204dc419a4767d7c5b816c99",
-  "notes": "1.1.340: the preview now lets go of everything before the full screen builds a player. It was stopping its stream but PARKING a healthy player instead of releasing it - right for a zap inside the list, wrong before a full-screen open, because a parked player still holds the socket and the account allows one connection. That is why the full screen got no bytes at all and the platform reported a SecurityException at prepare with no message. The panel's CONNECTIONS line could not see a parked player, which is why it read 0 while the connection was held. Nothing else changed."
+  "versionCode": 372,
+  "versionName": "1.1.342",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.342.apk",
+  "size": 496972,
+  "sha256": "3e7ec0b498c5c9f3faa89506723433f8b6171a60f242559ecac8f946c421aa31",
+  "notes": "1.1.342: the panel now prints the hand-over itself, both sides, one line each: CALL preview and CALL full. Each says the form used (plain string, Uri with headers, or Uri), the address with the credentials taken out, which header keys were passed, whether the address is the remote stream or the app's own local source, and for a local one what the pump was doing. The preview plays this channel and the full screen refuses the same address on the same engine within 100 ms, so the difference has to be in this call - and now one photo of the panel shows it. The open path is unchanged."
 }
