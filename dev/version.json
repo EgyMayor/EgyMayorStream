@@ -1,8 +1,8 @@
 {
-  "versionCode": 364,
-  "versionName": "1.1.334",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.334.apk",
-  "size": 493332,
-  "sha256": "503c3f7fea0abc59e5178d7242e497cff5d4307c0759dd1a495a17585b54c969",
-  "notes": "1.1.334: the first attempt of an open now uses the same address the preview uses. Both screens already picked the address with the same function, but the full screen applied the Format preference and the proven-address rule on top before the first attempt, and either can move it to the other address. Those two rules now apply only after the first attempt has failed in that open. The start trace line names the address index, how many there are, and whether it was the first attempt."
+  "versionCode": 365,
+  "versionName": "1.1.335",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.335.apk",
+  "size": 493952,
+  "sha256": "40895f9b06d3a9efee8f328b19028b231770fcd161f0b88d1e40b5e8af8bdfac",
+  "notes": "1.1.335: the player screen lets go of everything when it leaves the foreground - dialogs dismissed, player and parked players released, and on destroy the surface detached (callback removed, surface released, view hidden) and the window background cleared. That is the large blue rectangle that was left drawing over the home screen. Idempotent, so a stop, a destroy and a crash handler in any order is one leave. Also in this build: the first attempt of an open uses the same address the preview uses (the Format preference and the proven-address rule now apply only after that attempt has failed)."
 }
