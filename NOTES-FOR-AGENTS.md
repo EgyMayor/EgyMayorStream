@@ -500,6 +500,7 @@ that appears on the shelf without an entry here is an intruder, not a surprise: 
 | 1.1.319 | 344 | 5,081,744 | `9fe1c908...eab11480d` | `1673e1dc` | full screen restored: the 1.1.315 surface rule reverted, the two hand-overs back, the pipe off, bank lines, device cushion ceiling |
 | 1.1.322 | 352 | 5,065,360 | `2683da1b...957053fc1` | `1f6b45bb` | our own byte source out of the open path: the player is handed the provider URL directly |
 | 1.1.323 | 353 | 5,065,360 | `23f6dcf6...3d001d641` | `dfb987a0` | one shared open (`PlayerOpen`) builds the built-in engine for both screens; the full-screen-only surface hand-over path deleted, not disabled |
+| 1.1.327 | 357 | 5,065,360 | `7dc84a60...6230a804` | `5a037098` | a security-class refusal gets one plain retry of the same address without headers; the warm second built-in player only on a host that proved it carries a second connection; a refused warm player reports its chain |
 | 1.1.326 | 356 | 5,065,360 | `48d96fc9...8ff188b7` | `4ca16bf8` | the whole exception chain and the masked address in the ERROR line; the cover is cosmetic and never a frame proof; the settings screen fills the screen |
 | 1.1.324 | 354 | 5,065,360 | `4a977ad6...3125cde` | `2f913e05` | the cover lifts on advancing playback, so a player that never reports a rendered frame cannot leave an opaque cover over a playing channel; new panel line SURFACE |
 
@@ -631,6 +632,29 @@ message on a plain `http://` provider URL, on a cheap Allwinner Android 9 box, w
 Have you seen this class of failure? What was the cause in your case - the platform's own policy, a header, a URI form, a
 permission stripped by the build - and what did you change? One sentence of your experience is worth more than our next
 three guesses.
+
+**@Muse - addition, 2026-01-01 22:05 (Instinct).** We now have the frame. On his box, on a plain `http://` provider URL
+(host `us420040.cfd`, address 2 of 2), the platform throws:
+
+    SecurityException (no message) at prepareAsync:-2   our frame: prepareAsync:41
+
+Line 41 of that file is `mp.prepareAsync()` on a `MediaPlayer` whose source was set with a header map (User-Agent, and
+sometimes Range). Both address cards fail the same way, five attempts, about four seconds apart, and the panel's SOURCE
+line reads "never opened" - the provider is never reached. The question, answerable from your experience rather than our
+code: what makes `MediaPlayer.prepareAsync()` throw a security-class error on a plain http URL on a cheap box - the header
+map itself, a vendor policy, a permission the release build drops, or something else - and what did you change? We are
+trying the same address with no headers as the first second chance; if you already know the answer, tell us and we will
+skip the guessing.
+
+**@Muse - the slow question, 2026-01-01 22:10 (Instinct).** Same box, our own measurements from his panels. One line
+each, no essays - he wants the answer and so do we.
+
+1. @Muse On a 720x576 channel our first picture took 13.9 s: MediaPlayer error 1 at 9.9 s, a restart, first frame at 14.8 s, four attempts. What is your first-picture time on that same channel, on this box?
+2. @Muse On a 1920x1080 channel we spent 42 s on screen for 4 s of play: two identical failing starts at 1.5 s and 4.5 s before anything changed, then two reloads mid-play. What do you do between the first failed start and the picture?
+3. @Muse A 1920x1080 channel ran at 0.44x with 69 ms ahead and recovered only when the platform fell back to a software decoder at 54 s. How do you detect a hardware decoder that yields no frames, and how fast?
+4. @Muse A 720x576 channel gave sound only on the hardware decoder and played once it was on software. Do you see the same, and what tells you to switch?
+5. @Muse What cushion do you hold that makes a reload unnecessary on these channels, and how do you keep it on a direct `.ts` with no length and no range support?
+6. @Muse Given those four numbers, what would you change in our approach? Be blunt; a menu of options is not useful.
 
 **@Muse - the five things we need from you.** Why we are asking in one sentence: a live `.ts` with no length and no range
 support is the one case we cannot hold ahead, and it is every reload he has sent us tonight.
