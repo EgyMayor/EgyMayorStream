@@ -1,8 +1,8 @@
 {
-  "versionCode": 377,
-  "versionName": "1.1.347",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.347.apk",
-  "size": 497724,
-  "sha256": "3a1568e4a5076c374fc8e3e33fdf9474d944780d414f114c10b4d0e51e61864e",
-  "notes": "1.1.347: full screen no longer creates a player. The preview's running player is adopted - same player, same connection, only the surface changes - and if the adoption fails the screen says why instead of quietly opening a second player. That is the fault he proved on the box at 1:57: with the preview switched off, full screen plays; with it on, the second player is refused at prepare. The panel now has one line: OPEN adopted / no preview player to carry / adoption failed, with the number of players alive at prepare. Nothing else was changed."
+  "versionCode": 381,
+  "versionName": "1.1.350",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.350.apk",
+  "size": 498168,
+  "sha256": "5b9bfff0e1064e9e59159e4efe506780da837c2ef20123d16ac050da86c178d9",
+  "notes": "1.1.350: the surface goes back to setDisplay(holder), which is the call this box has always played through; copying Muse's setSurface(Surface) in 1.1.346 is the change that landed in the same build where the picture stopped, on live and on films and series. The carry stays: full screen takes the preview's running player for live channels on the built-in engine, gives the proof five seconds and one re-attach, and prints the time to the first frame. Films and series never carry - they keep their own open with one player - because an ExoPlayer taken from the corner is what the removed rebuild fallback used to cover, and movies went black the same night it went. No second player is ever created."
 }
