@@ -1,8 +1,8 @@
 {
-  "versionCode": 381,
-  "versionName": "1.1.350",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.350.apk",
-  "size": 498168,
-  "sha256": "5b9bfff0e1064e9e59159e4efe506780da837c2ef20123d16ac050da86c178d9",
-  "notes": "1.1.350: the surface goes back to setDisplay(holder), which is the call this box has always played through; copying Muse's setSurface(Surface) in 1.1.346 is the change that landed in the same build where the picture stopped, on live and on films and series. The carry stays: full screen takes the preview's running player for live channels on the built-in engine, gives the proof five seconds and one re-attach, and prints the time to the first frame. Films and series never carry - they keep their own open with one player - because an ExoPlayer taken from the corner is what the removed rebuild fallback used to cover, and movies went black the same night it went. No second player is ever created."
+  "versionCode": 383,
+  "versionName": "1.1.352",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.352.apk",
+  "size": 498796,
+  "sha256": "1dabc565f3481ea1d70078b1a52dffe6d6430d4cdf919eaa785720e561fef289",
+  "notes": "1.1.352: films and series go back to the 1.1.345 path exactly - nothing on that screen releases a warm player any more, which is the one change tonight that reached VOD at all. Live keeps its own work: the preview stands down completely after the carry (no watchdog, no retry, nothing warm, nothing armed) and re-arms once when the player screen closes, so nothing can take the single connection from the stream that is playing. The panel adds one line: how long the picture lived from the first frame to the connection dying, and how many hand-overs happened after the picture - so one photo says whether the far end closed it or we did."
 }
