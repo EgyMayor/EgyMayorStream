@@ -1,8 +1,8 @@
 {
-  "versionCode": 311,
-  "versionName": "1.1.286",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.286.apk",
-  "size": 639527,
-  "sha256": "a983b59bece623109cf77a73b534967330b320e54e07e62802206ca8d09c77ff",
-  "notes": "The Tests button, the player options menu and the Live list type menu are gone, with the code only they used; the form is decided automatically from the stream. The INFO panel takes the full screen and names the audio codec and the decoder this device would use, in the shape you showed. A cushion that is not in effect now says so instead of printing a number. Sound with no picture is closed off: the player never starts, and never adopts a prepared player, without a surface to draw into."
+  "versionCode": 312,
+  "versionName": "1.1.287",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.287.apk",
+  "size": 639640,
+  "sha256": "68ae1a09787d4a900a2ea5459d570c40f489b2734b27ba188d599528cf185ccc",
+  "notes": "The corner preview waits for its own surface and says so when it has none. The INFO panel takes the room between the top bar and the bottom row, covers neither, and starts with the build number. A server already seen opens on the form that answered there, so no dead attempt. Nothing opens a second connection while a channel plays: the background channel and its warm-up request are gone for good."
 }
