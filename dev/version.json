@@ -1,8 +1,8 @@
 {
-  "versionCode": 331,
-  "versionName": "1.1.306",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.306.apk",
-  "size": 476260,
-  "sha256": "7123f1b9e59ecb71b297d47e51bd704e366b0b84e8fbc8645e302e3a3b7c68f1",
-  "notes": "The panel now names which audio path is live, on its own line: as it arrives, transformed, or reverted. The transform itself is not in this build, so it reads as it arrives, and the rule that will govern it is written and tested: off unless asked for, never attempted on a source the platform encoder does not declare, and abandoned inside the same open after three seconds without sound while the picture plays. Everything from 1.1.305 is in: the playlist read follows redirects so our own source and its cushion can take over, a screen with no surface no longer throws in the player's attach, the full screen never inherits the preview's player, the handover hole is closed, a repeat refusal is named and stopped, ERROR keeps the last attempt's words, a thrown start names its exception class and line, the preview tries the channel's other address, and the frame line tells the truth about what the screen confirmed."
+  "versionCode": 332,
+  "versionName": "1.1.307",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.307.apk",
+  "size": 3545496,
+  "sha256": "527b0d93a56fe9852feefa71bbf561e5c19f489f5c0ffa4e3f0f2e744d791e41",
+  "notes": "This build carries the repackaging library: FFmpeg 6.0's transport-stream demuxer and MP4 muxer are now inside the app for both ABIs, so a channel whose container the box's own player will not parse can be repackaged into one it will, with the video and audio copied rather than re-encoded. The repackaging itself is not switched on yet: the Stream Info panel now has a REPACK line that says whether the library loaded on this box and which demuxer and muxer it found, which is the evidence needed before the pipe starts using it. Everything from 1.1.306 is in, including the AUDIO PATH line and the playlist redirect fix that lets the app's own source serve a channel and hold the cushion."
 }
