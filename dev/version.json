@@ -1,8 +1,8 @@
 {
-  "versionCode": 368,
-  "versionName": "1.1.338",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.338.apk",
-  "size": 494996,
-  "sha256": "4a866f35c76d8fdf720acee1f31e4de635a9f38324a36e4cdf13b613e7e95efa",
-  "notes": "1.1.338: the INFO panel now asks the box itself which AC-3, E-AC-3 and DTS decoders it has, and prints the answer as one line: AUDIO DECODERS <abi> AC3 <name|none> EAC3 <name|none> DTS <name|none>. The muxer carries none of those three formats today, so a channel using one arrives silent; several TV boxes ship an AC-3 decoder already and only need the track carried through, and this line says whether this one does. Nothing else changed - the open path is still 1.1.312's."
+  "versionCode": 369,
+  "versionName": "1.1.339",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.339.apk",
+  "size": 496552,
+  "sha256": "7d02d834717c1c74aca7696586e3ab3a4b5ec04b43e0cb79967baeddd133365a",
+  "notes": "1.1.339: three new lines in the INFO panel measure the address the platform player refuses, instead of us guessing why. ADDRESS says the scheme, host, port, path shape and whether there is a query - never the path itself. CLEARTEXT asks the device's own network security policy whether cleartext to that host is permitted, rather than trusting the manifest. REDIRECT makes one small request after a failure, redirects not followed, and prints the status, the content type and where it points - the only way to see a redirect to a scheme the platform will not follow. The probe never runs while the app holds a connection, and never between the player and the stream. The open path is unchanged from 1.1.337."
 }
