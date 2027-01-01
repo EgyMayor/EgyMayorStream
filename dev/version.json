@@ -1,8 +1,8 @@
 {
-  "versionCode": 309,
-  "versionName": "1.1.284",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.284.apk",
-  "size": 639035,
-  "sha256": "7655b2ec3f905ab82481e3f49ac5ad907f137e8e8257158ebcfe8d0b4a1a9519",
-  "notes": "The stripped build he asked for: IJK, ExoPlayer2 and the External player are gone, with their libraries and settings, and the app plays on the built-in player only. 8.5 MB down to 639 KB. The new engine is not in this build."
+  "versionCode": 310,
+  "versionName": "1.1.285",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.285.apk",
+  "size": 639705,
+  "sha256": "a5613577d92345069c8e902951a668b9d5d08a26d5e494061e66fc508a65439e",
+  "notes": "A dead address now costs six seconds instead of twenty-six: each attempt has a hard deadline and the app moves to the channel's other address 250 ms later. The corner preview works again on the built-in player. The player no longer starts before its surface exists, which is what left the picture black until something redrew. The panel separates a decoded frame from a frame on the screen, and the address form that worked is remembered per channel."
 }
