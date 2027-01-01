@@ -1,8 +1,8 @@
 {
-  "versionCode": 322,
-  "versionName": "1.1.297",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.297.apk",
-  "size": 474228,
-  "sha256": "6709f80e4e15b089e5e14d16f261dcb95631fe77fa99cadbbf0d40146c4161e1",
-  "notes": "The blank Stream Info panel is fixed: Zap.line read past its segment list and threw, which left the panel empty; it now loops over its five segments. The panel can no longer come up blank - if building it fails it prints PANEL could not be built with the fault and the build number. The ZAP line prints again, so the seconds before the first picture are named on it. The PREVIEW line reaches the panel for the first time and carries the preview's reason, box and address."
+  "versionCode": 323,
+  "versionName": "1.1.298",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.298.apk",
+  "size": 474896,
+  "sha256": "bac8c0077df2a45d2cbfbbc30cedb0101394cbc69f4726d6ff27a40008b8147c",
+  "notes": "The Stream Info panel no longer comes up blank: Zap.line read past its five segments and threw, which the panel's catch swallowed; it now loops over its segments, and if building the panel ever fails it prints PANEL could not be built with the fault and the build number. The panel now carries the stream's codecs: VIDEO codec, resolution, frame rate, decoder and whether it is hardware or software, and AUDIO codec, sample rate, channels, decoder and hardware or software, from the same values the top bar reads. The player's top bar carries the current channel's name. The 30-second start is diagnosed but not changed in this build."
 }
