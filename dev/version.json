@@ -1,8 +1,8 @@
 {
-  "versionCode": 319,
-  "versionName": "1.1.294",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.294.apk",
-  "size": 472572,
-  "sha256": "e4656281936472be805aafcf6b4d6572102621e7f9db18471fe7b649530e80c1",
-  "notes": "The INFO panel is laid out properly at last. The lines are dealt across six columns so the columns end level instead of the last one carrying the trace and deciding the height on its own, and OK has moved out of the text entirely - it sits at the top beside the title, so nothing can ever run under it. The type size and the column count are now chosen together from one measurement of the room the panel really has, and if a surface ever cannot hold every line the panel still shows all of them and its geometry line says by how much it missed. Everything from 1.1.293 is here: the full-screen panel, the CODECS line from the box's own firmware, no channel name in the panel, sound without picture named, and the smaller app."
+  "versionCode": 320,
+  "versionName": "1.1.295",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.295.apk",
+  "size": 473176,
+  "sha256": "e672883000a46e5a516240d7a6610d22a43dc1c727773e2b25297bc187a54fbb",
+  "notes": "Three things fixed in one build. The stream is asked for before the controls are built, so the player is connecting while its buttons are made. The corner preview lets go of a carried player before it opens, and waits for that connection to close - a running stream left behind is this account's second connection, which the panel closes and which arrived as a player error at position 0. And sound with no picture now says which of the three cases it is: the surface went away after the start, the decoder took the track and produced no frame, or the channel carries no video track at all - and a lost surface is put back once before anything is said."
 }
