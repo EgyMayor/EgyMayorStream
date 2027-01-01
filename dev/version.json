@@ -1,8 +1,8 @@
 {
-  "versionCode": 334,
-  "versionName": "1.1.309",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.309.apk",
-  "size": 2577372,
-  "sha256": "6e506a09111f39f6338a384495244902d7f24ab32b620ccd16e30b27d7946865",
-  "notes": "The corner preview now hands its running player and its connection to the full screen instead of opening a second one: the panel says CARRY carried, or CARRY started fresh and why, and a carry counts only when a frame is proved on the new surface. Each path has its own name in the one-connection gate (player, preview, check, warm), the player never waits, a check yields 1.2 s then takes over, and a release is checked by identity so a stale release cannot free a live connection."
+  "versionCode": 335,
+  "versionName": "1.1.310",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.310.apk",
+  "size": 2581992,
+  "sha256": "7998f13296e52bce4037ce808a8fc2c5c69552ca6ee098e74a7631be377a9099",
+  "notes": "The repackaging stage is wired. A channel that already failed once on the direct path, on a transport-stream address, is now handed a fragmented MP4 instead: the app's own byte source keeps its one connection to the provider, FFmpeg copies the video and audio (no re-encode) through a pipe, and the built-in player reads the result. The panel's SOURCE line says 'our data source, repackaged TS to fMP4' and names the pipe's own reason if it stops. A channel that plays today never goes through the pipe."
 }
