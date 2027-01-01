@@ -1,8 +1,8 @@
 {
-  "versionCode": 369,
-  "versionName": "1.1.339",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.339.apk",
-  "size": 496552,
-  "sha256": "7d02d834717c1c74aca7696586e3ab3a4b5ec04b43e0cb79967baeddd133365a",
-  "notes": "1.1.339: three new lines in the INFO panel measure the address the platform player refuses, instead of us guessing why. ADDRESS says the scheme, host, port, path shape and whether there is a query - never the path itself. CLEARTEXT asks the device's own network security policy whether cleartext to that host is permitted, rather than trusting the manifest. REDIRECT makes one small request after a failure, redirects not followed, and prints the status, the content type and where it points - the only way to see a redirect to a scheme the platform will not follow. The probe never runs while the app holds a connection, and never between the player and the stream. The open path is unchanged from 1.1.337."
+  "versionCode": 370,
+  "versionName": "1.1.340",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.340.apk",
+  "size": 496604,
+  "sha256": "6bc452884aa5bc4cfa09246865ec6a98404c556c204dc419a4767d7c5b816c99",
+  "notes": "1.1.340: the preview now lets go of everything before the full screen builds a player. It was stopping its stream but PARKING a healthy player instead of releasing it - right for a zap inside the list, wrong before a full-screen open, because a parked player still holds the socket and the account allows one connection. That is why the full screen got no bytes at all and the platform reported a SecurityException at prepare with no message. The panel's CONNECTIONS line could not see a parked player, which is why it read 0 while the connection was held. Nothing else changed."
 }
