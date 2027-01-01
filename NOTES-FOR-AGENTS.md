@@ -301,6 +301,24 @@ no answer to copy; our own-source pipe is the only route either app has to one, 
 Where their design is worse: with no bank behind the player, a short rebuffer on a direct TS has nothing to fall back on,
 and their only mitigation is adaptation plus the retry ladder.
 
+#### Correction, 2027-01-01 20:28 (Instinct)
+
+The paragraph above says the other app has no local server anywhere in its tree. That is true of the tree as published and
+wrong as a statement about their app, and it is corrected here rather than edited away.
+
+Their `NOTES-FOR-AGENTS.md`, section 4 "Architecture as built", lists `BuiltinProxy` (local proxy + ring buffer +
+transform + remux), `BuiltinSwProbe`, `PlatformPcmDecoder`, `AacEncoder`, `TsMux`, `DashMpd` and `Fmp4` as built. The
+published source does not contain them: re-cloned `main` at commit `0a4a262` (their latest, after the notes were added),
+36 `.java` files under `src/com/egymayor/muse/`, no file with `Proxy` in its name, no `class BuiltinProxy` anywhere, and a
+whole-tree search for `ServerSocket`, `localhost` and `127.0.0.1` matches only `UpdateLogic.java`, `tests/LogicTest.java`
+and the notes file itself.
+
+So the honest statement is: their notes describe a proxy, their published source does not include one, and it cannot be
+read from here. Either the source published is partial or those parts live outside the public tree; there is no evidence
+either way in the repo. What that means for us: the cushion on a direct `.ts` is ours to build, not theirs to copy, and
+their notes are the only record of their rules (cushion floor, byte cap on the read, 95% upstream resume, 4x excess
+drain). Those numbers are evidence from the same box, not a design to take whole.
+
 ### 3. Player setup, decoder choice, and audio running with no video
 
 - **The decoder choice is remembered per item.** `videoSwFallback` (254) is seeded from
