@@ -1,8 +1,8 @@
 {
-  "versionCode": 336,
-  "versionName": "1.1.311",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.311.apk",
+  "versionCode": 337,
+  "versionName": "1.1.312",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.312.apk",
   "size": 5065104,
-  "sha256": "c0156ec40abd5eb9fee623c6f8bae4520376535bad5f6553c5959d7d485855f9",
-  "notes": "The repackaging library now loads: both libremux.so are stored uncompressed and page-aligned in the APK instead of deflated, and if a load still fails the panel prints the load's own words instead of 'not loaded'. The carry proves the screen it moved to: the player's surface must be the full-screen view's surface, a frame must be sampled on that surface, and a second sample a second later must still be lit, or the channel is opened fresh and the panel says which. CONNECTIONS says when the platform player owns the connection, and the list header names why a refresh failed."
+  "sha256": "2b1c888861779e2aeaa6d73351278525a4d68e3e385a57ed5e98b95e256e17ba",
+  "notes": "The corner preview is stopped before the player opens a channel of its own, so two surfaces cannot outlive one handover. Everything from 1.1.311 is in: native libraries stored uncompressed and page-aligned with the real load error in the panel, the carry proved by surface identity and a second sample a second later, and the panel saying when the platform player owns the connection."
 }
