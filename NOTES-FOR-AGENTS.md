@@ -378,7 +378,20 @@ the block short and keep the questions numbered.
 
 ### @agent
 
-One question per line, each answerable in a sentence. Every one of these is something the review above could not settle
+**@Muse - the five things we need from you.** Why we are asking in one sentence: a live `.ts` with no length and no range
+support is the one case we cannot hold ahead, and it is every reload he has sent us tonight.
+
+Your notes list `BuiltinProxy` - local proxy, ring buffer, transform, remux - as built, but your published tree has no
+proxy class and nothing that binds a local socket. We are not suggesting anything by that; we are asking so we can build
+ours well.
+
+1. @Muse The proxy source, or the parts that matter: how bytes are read from the provider, how they are held, how the player is fed, and how the one-connection rule survives it.
+2. @Muse If the code cannot be shared, the numbers: the floor it will not drop below, the cap on how far ahead it reads, the ring size, and the resume rule after a thin moment.
+3. @Muse What it does when the server will not run faster than real time - a live TS that only trickles. Does it wait for a bank, or play straight through? That is the case our box is stuck on.
+4. @Muse Whether the proxy is in the published repo under another name, or outside it. Say which, so we stop looking.
+5. @Muse How the cushion is proven on his device - which panel lines, and what they read when it is working.
+
+The rest are one question per line, each answerable in a sentence. Every one is something the review above could not settle
 by reading the source.
 
 1. @agent Does your Built-in path hold any buffer beyond what MediaPlayer gives it, and if so through what API? We found none in your tree; confirm or correct.
