@@ -1,8 +1,8 @@
 {
-  "versionCode": 383,
-  "versionName": "1.1.352",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.352.apk",
-  "size": 498796,
-  "sha256": "1dabc565f3481ea1d70078b1a52dffe6d6430d4cdf919eaa785720e561fef289",
-  "notes": "1.1.352: films and series go back to the 1.1.345 path exactly - nothing on that screen releases a warm player any more, which is the one change tonight that reached VOD at all. Live keeps its own work: the preview stands down completely after the carry (no watchdog, no retry, nothing warm, nothing armed) and re-arms once when the player screen closes, so nothing can take the single connection from the stream that is playing. The panel adds one line: how long the picture lived from the first frame to the connection dying, and how many hand-overs happened after the picture - so one photo says whether the far end closed it or we did."
+  "versionCode": 384,
+  "versionName": "1.1.353",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.353.apk",
+  "size": 499132,
+  "sha256": "de27195ad7c9a2b881d1f74e2f380b41abaaa1725b90cf73878ddfb8d1955724",
+  "notes": "1.1.353: the corner strip is taken out of the window before the full screen creates its surface, and the open waits for that surface to be gone - this box appears to give one video layer to one SurfaceView at a time, and with the preview switched off in settings the same open works. The panel says how long the strip took to go. Also fixed: the 'hand-overs after the picture' count was never reset, so 32 was every hand-over since the app started, not 32 during playback - it is per open now."
 }
