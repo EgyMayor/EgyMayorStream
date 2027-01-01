@@ -1,8 +1,8 @@
 {
-  "versionCode": 330,
-  "versionName": "1.1.305",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.305.apk",
-  "size": 476192,
-  "sha256": "05e3088f03744176e1e239ea16753f2841889a7f67f908a8b9b4fa712287063b",
-  "notes": "Our own byte source now reads a channel whose playlist answers with a redirect: the playlist request follows up to five redirects by hand, including http to https, which the platform HTTP client refuses. When that read succeeds the app's own source serves the channel, the cushion from the Buffer setting is real, and the panel's CUSHION, MIN AHEAD and BEHIND lines carry numbers instead of n/a; the SOURCE line says which pipe served it. A screen with no surface no longer throws in the player's attach: it says no surface view and waits for the surface, which is the shape of the failure after switching channels. Everything from 1.1.304 is in: the full screen never inherits the preview's player, the handover hole is closed, a repeat refusal is named and stopped, ERROR keeps the last attempt's words, a thrown start names its exception class and line, the preview tries the channel's other address, the honest frame line, and sound with no picture judged on a confirmed frame."
+  "versionCode": 331,
+  "versionName": "1.1.306",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.306.apk",
+  "size": 476260,
+  "sha256": "7123f1b9e59ecb71b297d47e51bd704e366b0b84e8fbc8645e302e3a3b7c68f1",
+  "notes": "The panel now names which audio path is live, on its own line: as it arrives, transformed, or reverted. The transform itself is not in this build, so it reads as it arrives, and the rule that will govern it is written and tested: off unless asked for, never attempted on a source the platform encoder does not declare, and abandoned inside the same open after three seconds without sound while the picture plays. Everything from 1.1.305 is in: the playlist read follows redirects so our own source and its cushion can take over, a screen with no surface no longer throws in the player's attach, the full screen never inherits the preview's player, the handover hole is closed, a repeat refusal is named and stopped, ERROR keeps the last attempt's words, a thrown start names its exception class and line, the preview tries the channel's other address, and the frame line tells the truth about what the screen confirmed."
 }
