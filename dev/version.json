@@ -1,8 +1,8 @@
 {
-  "versionCode": 361,
-  "versionName": "1.1.331",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.331.apk",
-  "size": 493128,
-  "sha256": "66be3e40e38ca30014a5b2c01d24d262eec1c847d99a6b7a4b0ad26a6a1fb104",
-  "notes": "1.1.331: the native library is gone. libremux and both of its .so files (4.6 MB) are deleted, with the FFmpeg build tree and the script that built them; the Java muxer is the only repack path, behind the same three calls. The APK went from 5,081,744 to 493,128 bytes. A build gate now fails if any native library comes back. The built-in player names the audio codec it cannot decode, so a channel with AC3, EAC3, DTS or TrueHD says so on screen instead of playing picture with silence - that decoder is the next item."
+  "versionCode": 363,
+  "versionName": "1.1.333",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.333.apk",
+  "size": 493140,
+  "sha256": "5d617f66d78bf3ee0a7e769295610b9b6315264c8ec1c581fec01c296e7d6fe6",
+  "notes": "1.1.333: the address reaches the platform player in one place now, the same place for the preview and the full screen. The plain String form goes first (no content resolver, no URI grant - the form the preview used), then the Uri with headers, then the Uri alone; only a security refusal moves to the next form. Also in this build: the development check says 'cannot confirm' instead of 'you have the newest' when the version file cannot be read or is older than the installed build."
 }
