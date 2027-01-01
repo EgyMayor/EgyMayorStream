@@ -1,8 +1,8 @@
 {
-  "versionCode": 316,
-  "versionName": "1.1.291",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.291.apk",
-  "size": 471308,
-  "sha256": "1d552fcfa951ce4e98550cab243f8ce2fbb547eb261901df6afed3d325b22cc7",
-  "notes": "A smaller app: the same screens and the same pictures, 641 KB down to 471 KB, with the unused code and the multidex library gone and every image converted to a lossless copy that is pixel-identical. The INFO panel's columns can no longer be built without a width - they fall back to the screen, keep a readable minimum, and the panel's own geometry line names the fault if it ever happens. The bar's V and A now come from the player itself when the stream is opened directly, so they are no longer dashes, and say 'not reported by the box' when the platform reports nothing. The corner preview sends the player name the server was learned to accept, which is why it could not start on his box."
+  "versionCode": 317,
+  "versionName": "1.1.292",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.292.apk",
+  "size": 471540,
+  "sha256": "09cd1db6bfbb517c6a554b243ee87bc1cc4963d85484c251fb5f5f48db9654ed",
+  "notes": "Sound with no picture now says which fault it is: the box's video decoder refusing the channel, or the surface going away after the start. The panel carries it as a PICTURE line and the player screen says the same sentence, so it is not left to guesswork. Everything from 1.1.291 is in this build: the smaller app, the panel columns that cannot be built without a width, V and A read from the player itself, and the preview sending the player name the server was learned to accept."
 }
