@@ -455,6 +455,38 @@ named above.
    with two ABIs, near 1 MB only per-ABI. Proof: the measured file size, then a channel with AC3 sound on his box.
 5. `[main]` **The answers to their fifteen questions** and our proposed changes for their app, in the tagged block below.
 
+## Fault log: full screen played nothing (1.1.315 to 1.1.319)
+
+**What he saw.** "Nothing works in full screen / Only preview", then "switching channels in full screen does not work
+either". A panel from a channel that had played before: SOURCE our data source repackaged TS to fMP4, ERROR
+`IllegalStateException (no message) at prepareAsync:-2`, ATTEMPT 7 past the budget, eleven failures in five seconds.
+
+**The difference between the two paths, from the code.** The preview builds its own engine and hands it its own
+`SurfaceView`; it never calls `PlayerActivity.reattachLiveSurface`. The full screen's engine goes through that function on
+every surface callback and on every start. In 1.1.315 that function was given a rule: a running player is never re-pointed
+at a new surface - rebuild it instead, once. On his box the first surface callback after a start hit the running branch,
+spent the one rebuild (`videoDeadReloads++`), and from then on the surface was never handed over again: the player kept
+its connection and its sound, and drew nothing. The counter is per screen, so the next channel inherited a spent rebuild
+and the same black screen. That is the whole fault: the preview path never ran the rule, the full-screen path ran it
+first.
+
+**Why the suite did not catch it.** Every test we had was a pure decision - address forms, gates, string shapes - and the
+surface rule was written as a branch inside a method with no test naming its answer. Nothing asserted the open path's
+sequence: surface handed to the player, then prepare, then playing. A rule with no test is a rule nobody can see change.
+
+**What test now would.** `FullScreenOpenTest` holds four things that fail on 1.1.318 for the right reason:
+`surfaceAction(running)` answers `reattach` for both values of `running`; `SURFACE_REATTACH_MS` is exactly {250, 1250};
+`REPACK_ENABLED` is false and no number of failures can ask for the pipe; `Focus.mayAbandon` refuses to hand focus back
+while the preview or the player is still playing. Still owed, and named as a gap: a Robolectric `ShadowMediaPlayer` test
+that drives the real open sequence and asserts the order (surface before `prepareAsync`, no second `setDisplay` after
+`start`), because that is the test that would have caught this before he did.
+
+**The decision, recorded.** Chosen: revert to the behaviour that played - the surface is handed over every time it is
+asked for, and the two hand-overs at 250 ms and 1.25 s after a start are back. Rejected: keep the rebuild-once rule and
+add a retry after it, which would have left a channel drawing nothing for another open while we guessed. Also in the
+same build: the repackaging pipe is off by default (`REPACK_ENABLED = false`), because a pipe that costs a playing
+channel is worse than no pipe - it comes back only after it is proven on his box.
+
 ## 6. Message block: @agent
 
 Anything written in this section is meant for another assistant working on an app for the same provider. A line that
