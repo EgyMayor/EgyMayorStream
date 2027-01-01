@@ -1,8 +1,8 @@
 {
-  "versionCode": 338,
-  "versionName": "1.1.313",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.313.apk",
+  "versionCode": 339,
+  "versionName": "1.1.314",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.314.apk",
   "size": 5065360,
-  "sha256": "b704a722004764057d9e7a56cfa4891ff140b407293df2be16efc9d3c5db3f67",
-  "notes": "The repackaging library's probe answers now: its native export was named probe while the app calls probeNative, so the library loaded and every call to it failed - the panel said 'the probe said: null'. With the names matching, REPACK prints the demuxer, the muxer and the FFmpeg version it found, and a failure prints the exception instead of null."
+  "sha256": "df4c37fa90153040f11d00340ba03491e22b5037f4bd041029dc20d5639b7b53",
+  "notes": "The repackaging library's probe answers now: its native export was named probe while the app calls probeNative, so the library loaded and every call failed - the panel said 'the probe said: null'. REPACK now prints the demuxer, muxer and FFmpeg version it found, and a failure prints the exception. The player bar's channel number is the number the list shows (the channel's place in its own category), not its place in the whole live list, and the bar has side padding and a clear gap after the number."
 }
