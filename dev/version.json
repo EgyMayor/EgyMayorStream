@@ -1,8 +1,8 @@
 {
-  "versionCode": 324,
-  "versionName": "1.1.299",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.299.apk",
-  "size": 474992,
-  "sha256": "d277dcbe70b081c26ab76f3232aef767313499f1842c8aee2a32e3c106f6053b",
-  "notes": "The Stream Info panel no longer comes up blank: Zap.line read past its five segments and threw, and the panel's catch swallowed it; it now loops over its segments, and if building the panel ever fails it prints PANEL could not be built with the fault and the build number. The panel carries the stream's codecs: VIDEO codec, resolution, frame rate, decoder and whether it is hardware or software, and AUDIO codec, sample rate, channels, decoder and hardware or software, from the same values the top bar reads. The player's top bar carries the current channel's name. A frame the player has decoded but not drawn now has its surface put back at the first rung (about 12 s) instead of the third (about 38 s)."
+  "versionCode": 325,
+  "versionName": "1.1.300",
+  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.300.apk",
+  "size": 475244,
+  "sha256": "64b91dff580fa8f0d944d279222484dc835d0bb636b48eb679054d6bbf7373a4",
+  "notes": "The panel can no longer come up blank: it prints PANEL could not be built with the fault and the build number if building it ever fails, and the fault that emptied it (a line reading past its data) is fixed. The panel carries the stream's codecs on one line each: video codec, resolution, frame rate, decoder and hardware or software; audio codec, sample rate, channels, decoder and hardware or software. The player's top bar carries the channel's name. A decoded frame that never reached the screen now has its surface put back at about 12 s instead of about 38 s. The other address form is no longer tried on a channel that is buffering with its video track known."
 }
