@@ -1,11 +1,11 @@
 {
-  "apkUrl": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.14.apk",
-  "apkUrlAlt": "https://egymayor.github.io/EgyMayorStream/player/apks/EgyMayorPlayer-0.0.14.apk",
+  "apkUrl": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.15.apk",
+  "apkUrlAlt": "https://egymayor.github.io/EgyMayorStream/player/apks/EgyMayorPlayer-0.0.15.apk",
   "channel": "dev",
-  "note": "Unified buffer range Movies/Series/Quran real prefetch bank ahead pacing seek resume measured ahead; name EgyMayor Player everywhere; category column narrower whole program; default Size M Columns 6 stored respected; Size dialog focus selected red fill white ring dialog audit; kept channels18 servers refresh HLS403",
-  "sha256": "4325529d6c5d516c6dbd3cbff719a4ed2efd7870ce392262a9caac6a9ceb5fc5",
+  "note": "Seek buffers fix unified range Movies/Series/Quran future player: no producer restart ahead of bank, probe preserves bank, range pace 4x floor 12Mb/s, bank cushion+100%, seek generation stale cancel, wait extends on progress; Size M one-time migration selected list clear; kept channels18 servers refresh HLS403 name defaults",
+  "sha256": "855c1281bf79a86a818800bd4248272f1d0f2b2713596eb98ea3975bdf661671",
   "size": 608331,
-  "url": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.14.apk",
-  "versionCode": 15,
-  "versionName": "0.0.14"
+  "url": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.15.apk",
+  "versionCode": 16,
+  "versionName": "0.0.15"
 }
