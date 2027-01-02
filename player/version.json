@@ -1,11 +1,11 @@
 {
-  "apkUrl": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.12.apk",
-  "apkUrlAlt": "https://egymayor.github.io/EgyMayorStream/player/apks/EgyMayorPlayer-0.0.12.apk",
+  "apkUrl": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.13.apk",
+  "apkUrlAlt": "https://egymayor.github.io/EgyMayorStream/player/apks/EgyMayorPlayer-0.0.13.apk",
   "channel": "dev",
-  "note": "HLS 403/404 immediate TS same successful UA; proxy terminal; format memory corrected; Refresh one press visible main+Quran; built-in servers exact diagnostic + fallbacks H preselected; unified buffer",
-  "sha256": "b4f50f31023bc36a4f6aafe2893af5ba91a09d1b2c30008d1897f375d626600b",
+  "note": "Channels dialog 18 rows compact title/search/close, category column wider full names; main+Quran categories 360dp; kept HLS403 refresh servers unified buffer",
+  "sha256": "ffb3d5c41288c33ab750bfcc88af61251b09092b32df3bcf73161cd941626b0c",
   "size": 604235,
-  "url": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.12.apk",
-  "versionCode": 13,
-  "versionName": "0.0.12"
+  "url": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.13.apk",
+  "versionCode": 14,
+  "versionName": "0.0.13"
 }
