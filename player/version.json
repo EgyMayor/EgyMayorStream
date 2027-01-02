@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "versionCode": 5,
-  "versionName": "0.0.4",
-  "url": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.4.apk",
-  "apkUrl": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.4.apk",
-  "apkUrlAlt": "https://egymayor.github.io/EgyMayorStream/player/apks/EgyMayorPlayer-0.0.4.apk",
-  "sha256": "1a0c1bce6829487d0ea11ccdb3d9fa12b05c2749e30a8669389f05795079ce1f",
-  "size": 386334,
-  "note": "built-in servers back: H/X/MH/N/O/U groups in Add account, encrypted list v8 bundled, Custom in drop-down"
+  "versionCode": 6,
+  "versionName": "0.0.5",
+  "url": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.5.apk",
+  "apkUrl": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.5.apk",
+  "apkUrlAlt": "https://egymayor.github.io/EgyMayorStream/player/apks/EgyMayorPlayer-0.0.5.apk",
+  "sha256": "22d4954b47b5b8f62c7d3d9431bc0dcf0908cd0aea9a57f54ebc6dbcd3ea3ce5",
+  "size": 449321,
+  "note": "D4 icon everywhere, brightness max default, Built-in SW removed, dev manual only, install popup, real TS ring cushion, Info truth/light, performance"
 }
