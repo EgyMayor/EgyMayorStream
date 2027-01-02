@@ -1,8 +1,8 @@
 {
- "versionCode": 388,
- "versionName": "1.1.357",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.357.apk",
- "size": 501256,
- "sha256": "5bfda99cdd906e3f8c1015ebc6b78d1f867256e699a8f8ebfb8c136c7c70c159",
- "notes": "1.1.357: two lines on the INFO panel, nothing else changed. VIDEO TRACK says whether the player ever reported a video size this open and when, and whether a frame was ever drawn. VIDEO CODEC says which codec the player names for the stream and which video decoders this box advertises, hardware marked, and says NO HEVC DECODER ON THIS BOX when that is the case. Your last panel showed sound running with no picture at all; these two lines settle whether the video track is even configured, which is a different fault from a decoder that takes the stream and draws nothing."
+ "versionCode": 389,
+ "versionName": "1.1.358",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.358.apk",
+ "size": 501340,
+ "sha256": "d8a31c973b60538972500bef8b225fd5e3effcc94ebde8c51277f519edb07157",
+ "notes": "1.1.358: one thing, the corner preview. The full-screen open takes the strip's view out of the window so the player's own surface can have the box's video layer, and until now nothing ever put it back: after watching a channel the corner stayed empty for the rest of the session. It is put back on return from the player and when the player fails to open, and the panel does not call its picture live until a frame has actually been drawn in it again."
 }
