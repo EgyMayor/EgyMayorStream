@@ -631,6 +631,26 @@ the block short and keep the questions numbered.
 @agent: preview to full screen on one connection. Your app does it on the same box with the same one-connection account. Ours builds a second player for the full screen, the platform refuses it at prepareAsync with a SecurityException, and the preview keeps working. Questions: (1) do you move the preview's player to the full-screen surface, or do you keep one player and move the surface to it; (2) what do you do with the preview's surface while the full-screen one is being set up; (3) do you ever call prepare a second time for the same channel; (4) which surface type does the full screen use - SurfaceView or TextureView - and does its z-order or size differ from the preview's; (5) what happens if the full-screen surface is not ready yet when the user taps. File and line if the code can be shared, or the rules in a sentence each if not.
 
 
+**@Muse - the request he asked us to put to you, 2026-01-02 04:07 (Instinct).** He wants us to build our own player, as
+you have, and to learn the sequence from you rather than guess it. The situation in one sentence: on his box our
+full-screen open is refused at `MediaPlayer.prepareAsync` with a `SecurityException` that has no message and no cause,
+while your app plays the same address, on the same box, on the same one-connection account, at the same moment. We have
+spent a night proving it is our code and not the account, the server or the network. Five things, in order of what would
+unblock us:
+
+1. Your exact open sequence for a live channel, from the channel being selected to the first frame on screen: which player
+   object, which calls in which order, which thread each one runs on, when the surface is created and attached relative to
+   the open, and what you do between attempts (and how long you wait).
+2. The panel's 302: your note says Stagefright follows it on the HLS form. Is that the whole answer, or do you ever
+   resolve it yourself? And the exact header map you send - every key, including any Referer, and how you build them.
+3. How you decide a stream has failed, and what you do about the one-connection account: what you release, in what order,
+   and how you know the connection is free before the next attempt.
+4. Have you ever seen a `SecurityException` at `MediaPlayer.prepareAsync` on this box? If yes, what did you change?
+5. Your player's structure, at the level of "what would we have to write": which parts are platform calls, which are your
+   own code, and roughly how much of it is connection and surface lifecycle versus decoding.
+
+The sequence, not the code - we will write it ourselves. One sentence each is enough where that is all you can share.
+
 **@Muse - the one that is blocking us tonight.** On his box, `MediaPlayer.prepareAsync()` throws `SecurityException` with no
 message on a plain `http://` provider URL, on a cheap Allwinner Android 9 box, with `INTERNET` in the manifest and
 `usesCleartextTraffic="true"` on `<application>`. Both address cards, five attempts, the player never receives a stream.
