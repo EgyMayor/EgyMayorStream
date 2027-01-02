@@ -1,11 +1,11 @@
 {
-  "apkUrl": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.11.apk",
-  "apkUrlAlt": "https://egymayor.github.io/EgyMayorStream/player/apks/EgyMayorPlayer-0.0.11.apk",
+  "apkUrl": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.12.apk",
+  "apkUrlAlt": "https://egymayor.github.io/EgyMayorStream/player/apks/EgyMayorPlayer-0.0.12.apk",
   "channel": "dev",
-  "note": "Pacing never starves decoder: token bucket refill 1.5x measured, burst 1.5s, pace only above 1s floor; bank cap seed-proof 12-32MB; producer pauses only hard cap; served/ahead after socket write; trace real ahead; rows/icon/expiry/servers kept",
-  "sha256": "8614e0ec186b773111281896bf11c79e94a5c9806feea9d1a9261a7ddabe2153",
+  "note": "HLS 403/404 immediate TS same successful UA; proxy terminal; format memory corrected; Refresh one press visible main+Quran; built-in servers exact diagnostic + fallbacks H preselected; unified buffer",
+  "sha256": "b4f50f31023bc36a4f6aafe2893af5ba91a09d1b2c30008d1897f375d626600b",
   "size": 604235,
-  "url": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.11.apk",
-  "versionCode": 12,
-  "versionName": "0.0.11"
+  "url": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.12.apk",
+  "versionCode": 13,
+  "versionName": "0.0.12"
 }
