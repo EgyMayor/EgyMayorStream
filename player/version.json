@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "versionCode": 7,
-  "versionName": "0.0.6",
-  "url": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.6.apk",
-  "apkUrl": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.6.apk",
-  "apkUrlAlt": "https://egymayor.github.io/EgyMayorStream/player/apks/EgyMayorPlayer-0.0.6.apk",
-  "sha256": "2cf5238f980c9a34c427c4dc1d16300122b5d958fcb7366a1f327e3c731f40b8",
+  "versionCode": 8,
+  "versionName": "0.0.7",
+  "url": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.7.apk",
+  "apkUrl": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.7.apk",
+  "apkUrlAlt": "https://egymayor.github.io/EgyMayorStream/player/apks/EgyMayorPlayer-0.0.7.apk",
+  "sha256": "b6d3f9df1303115e59b50499cee000ac6a2315ae8230b956a024e05804480492",
   "size": 755787,
-  "note": "One unified Built-in buffer whole program Live/Movies/Series/Quran preview/fullscreen ring/range/HLS, no-bytes direct fallback, servers H preselected, icon image only bigger no text, parse fix v1+v2"
+  "note": "Player-agnostic unified buffer learned from Media3 CacheDataSource: span index, cushion-protected LRU, stable key, fragment cap, cache hit/miss, ignore-cache-on-error direct; servers diagnostic visible if empty"
 }
