@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "versionCode": 8,
-  "versionName": "0.0.7",
-  "url": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.7.apk",
-  "apkUrl": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.7.apk",
-  "apkUrlAlt": "https://egymayor.github.io/EgyMayorStream/player/apks/EgyMayorPlayer-0.0.7.apk",
-  "sha256": "b6d3f9df1303115e59b50499cee000ac6a2315ae8230b956a024e05804480492",
-  "size": 755787,
-  "note": "Player-agnostic unified buffer learned from Media3 CacheDataSource: span index, cushion-protected LRU, stable key, fragment cap, cache hit/miss, ignore-cache-on-error direct; servers diagnostic visible if empty"
+  "versionCode": 9,
+  "versionName": "0.0.8",
+  "url": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.8.apk",
+  "apkUrl": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.8.apk",
+  "apkUrlAlt": "https://egymayor.github.io/EgyMayorStream/player/apks/EgyMayorPlayer-0.0.8.apk",
+  "sha256": "33379cacdce55736f3508587d60298f8ab98cb70c54a878f3a815247099753c4",
+  "size": 604235,
+  "note": "D4 image complete everywhere aspect-fit black padding no crop/stretch; grid cards shorter more text; categories wider; expiry notification popup Renew/Back once per account; buffer/servers diagnostic kept"
 }
