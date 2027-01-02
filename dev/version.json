@@ -1,8 +1,8 @@
 {
- "versionCode": 387,
- "versionName": "1.1.356",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.356.apk",
- "size": 500664,
- "sha256": "104365556b718954cd9a04ed23dfe812ed81135b5e10eaab2b59dc26ebcef073",
- "notes": "1.1.356: three small things together. The INFO panel now prints DECIDED, naming the signal that decided a verdict, and adds the COVER line. A channel is no longer called dead while our own source is switched off: the byte check read a switched-off source as zero bytes and printed 'no address sent a single byte' about a stream that was playing, and it now reads the player state instead. The dev update check falls back to the repository contents API when the published version file comes back stale, so it can no longer tell you that you are on the latest version when you are not. And the full-screen open no longer waits on one clock that can stand still: it is bounded by a second clock too, so it gives up after 800 ms at the very worst."
+ "versionCode": 388,
+ "versionName": "1.1.357",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.357.apk",
+ "size": 501256,
+ "sha256": "5bfda99cdd906e3f8c1015ebc6b78d1f867256e699a8f8ebfb8c136c7c70c159",
+ "notes": "1.1.357: two lines on the INFO panel, nothing else changed. VIDEO TRACK says whether the player ever reported a video size this open and when, and whether a frame was ever drawn. VIDEO CODEC says which codec the player names for the stream and which video decoders this box advertises, hardware marked, and says NO HEVC DECODER ON THIS BOX when that is the case. Your last panel showed sound running with no picture at all; these two lines settle whether the video track is even configured, which is a different fault from a decoder that takes the stream and draws nothing."
 }
