@@ -3,7 +3,7 @@
   "versionCode": 2,
   "versionName": "0.0.1",
   "url": "https://egymayor.github.io/EgyMayorStream/player/apks/EgyMayorPlayer-0.0.1.apk",
-  "sha256": "3eb4cab8775671aca3f553cb81c5642bcdc0dffc736a740200495eca77aab41f",
-  "size": 20428,
-  "note": "0.0.1: audio through AudioTrack with the audio clock pacing video, and the INFO lines Muse asked for (decoder name, audio codec/decoder, frames rendered/dropped, position, bytes)"
+  "sha256": "01da4d500a1077da03643e827838663c5a000d9ce18eb3dda1f0144268be922d",
+  "size": 53733,
+  "note": "clean new program, Built-in player only default; tests 53/53; signed with keystore/egy.jks from private repo, signer matches 0.0.0"
 }
