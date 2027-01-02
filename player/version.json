@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "versionCode": 6,
-  "versionName": "0.0.5",
-  "url": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.5.apk",
-  "apkUrl": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.5.apk",
-  "apkUrlAlt": "https://egymayor.github.io/EgyMayorStream/player/apks/EgyMayorPlayer-0.0.5.apk",
-  "sha256": "22d4954b47b5b8f62c7d3d9431bc0dcf0908cd0aea9a57f54ebc6dbcd3ea3ce5",
-  "size": 449321,
-  "note": "D4 icon everywhere, brightness max default, Built-in SW removed, dev manual only, install popup, real TS ring cushion, Info truth/light, performance"
+  "versionCode": 7,
+  "versionName": "0.0.6",
+  "url": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.6.apk",
+  "apkUrl": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.6.apk",
+  "apkUrlAlt": "https://egymayor.github.io/EgyMayorStream/player/apks/EgyMayorPlayer-0.0.6.apk",
+  "sha256": "2cf5238f980c9a34c427c4dc1d16300122b5d958fcb7366a1f327e3c731f40b8",
+  "size": 755787,
+  "note": "One unified Built-in buffer whole program Live/Movies/Series/Quran preview/fullscreen ring/range/HLS, no-bytes direct fallback, servers H preselected, icon image only bigger no text, parse fix v1+v2"
 }
