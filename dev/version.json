@@ -1,8 +1,8 @@
 {
- "versionCode": 392,
- "versionName": "1.1.361",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.361.apk",
- "size": 502172,
- "sha256": "e77dcfe891a3ffe58902d8728a593328c586f2dacb3f4a3b41a0a1871e5d4cd9",
- "notes": "1.1.361: Quran and radio stop repeating. An audio-only stream can never draw a picture, and the open verdict wanted one, so every Quran channel was called failed a few seconds in, marked failed and restarted - with the position already 44 seconds into the stream. The verdict now judges by what the stream has: no video track reported and the position moving means the channel is open, and the panel says so in those words. A channel that has played is never marked failed while its position still moves. Also: the panel carries what decides and not the machine's vitals - heap, low-RAM, cache and screen metrics moved out of the body - and a decoder name that came from our own lookup now says it is a lookup, not something the box reported."
+ "versionCode": 395,
+ "versionName": "1.1.364",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.364.apk",
+ "size": 5065104,
+ "sha256": "a2878f6114bfa04516179deb084034eda0c2e1ea08973eeeb2acc6ed98953bc3",
+ "notes": "1.1.364: the clean build. The playback path is back to the shape of 1.1.312, the version that played: the plain source, the built-in player, the simple retry, the address handling as it was, and the same native remux library it shipped with. Everything added around that path since is out - the repack gate and its wiring, our own byte source in the open path, the verdict rules, the extra panel lines, the redirect reader - and 13 source files plus 24 test files that did not exist in 1.1.312 are gone. Same size as 1.1.312, to the byte. This is a floor to stand on, not a fix."
 }
