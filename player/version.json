@@ -1,9 +1,9 @@
 {
   "channel": "dev",
-  "versionCode": 1,
-  "versionName": "0.0.0",
-  "url": "https://egymayor.github.io/EgyMayorStream/player/apks/EgyMayorPlayer-0.0.0.apk",
-  "sha256": "91048e6c607125e5bd0acda4b96d2b506a430eec05b2808548dc95f5ad4e2606",
-  "size": 18804,
-  "note": "milestone one: one screen, one URL field, one surface, HEVC-in-TS on our own path, updater in place"
+  "versionCode": 2,
+  "versionName": "0.0.1",
+  "url": "https://egymayor.github.io/EgyMayorStream/player/apks/EgyMayorPlayer-0.0.1.apk",
+  "sha256": "3eb4cab8775671aca3f553cb81c5642bcdc0dffc736a740200495eca77aab41f",
+  "size": 20428,
+  "note": "0.0.1: audio through AudioTrack with the audio clock pacing video, and the INFO lines Muse asked for (decoder name, audio codec/decoder, frames rendered/dropped, position, bytes)"
 }
