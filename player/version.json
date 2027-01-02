@@ -1,9 +1,9 @@
 {
   "channel": "dev",
   "versionCode": 1,
-  "versionName": "1.0.0",
-  "url": "https://egymayor.github.io/EgyMayorStream/player/apks/EgyMayorPlayer-1.0.0.apk",
-  "sha256": "20418ebd0f6391490414590b3f7b608fcc064fa253d5d62fed3129cebd62aad9",
+  "versionName": "0.0.0",
+  "url": "https://egymayor.github.io/EgyMayorStream/player/apks/EgyMayorPlayer-0.0.0.apk",
+  "sha256": "91048e6c607125e5bd0acda4b96d2b506a430eec05b2808548dc95f5ad4e2606",
   "size": 18804,
   "note": "milestone one: one screen, one URL field, one surface, HEVC-in-TS on our own path, updater in place"
 }
