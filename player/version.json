@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "versionCode": 4,
-  "versionName": "0.0.3",
-  "url": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.3.apk",
-  "apkUrl": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.3.apk",
-  "apkUrlAlt": "https://egymayor.github.io/EgyMayorStream/player/apks/EgyMayorPlayer-0.0.3.apk",
-  "sha256": "93b1930a0859b48912194fc19768b5a3998cc637c0608d4e94a08edede399b74",
-  "size": 382174,
-  "note": "updater root fix: raw version check first, Pages fallback; downloaded press opens installer directly"
+  "versionCode": 5,
+  "versionName": "0.0.4",
+  "url": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.4.apk",
+  "apkUrl": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.4.apk",
+  "apkUrlAlt": "https://egymayor.github.io/EgyMayorStream/player/apks/EgyMayorPlayer-0.0.4.apk",
+  "sha256": "1a0c1bce6829487d0ea11ccdb3d9fa12b05c2749e30a8669389f05795079ce1f",
+  "size": 386334,
+  "note": "built-in servers back: H/X/MH/N/O/U groups in Add account, encrypted list v8 bundled, Custom in drop-down"
 }
