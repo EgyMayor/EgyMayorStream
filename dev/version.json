@@ -1,8 +1,8 @@
 {
- "versionCode": 389,
- "versionName": "1.1.358",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.358.apk",
- "size": 501340,
- "sha256": "d8a31c973b60538972500bef8b225fd5e3effcc94ebde8c51277f519edb07157",
- "notes": "1.1.358: one thing, the corner preview. The full-screen open takes the strip's view out of the window so the player's own surface can have the box's video layer, and until now nothing ever put it back: after watching a channel the corner stayed empty for the rest of the session. It is put back on return from the player and when the player fails to open, and the panel does not call its picture live until a frame has actually been drawn in it again."
+ "versionCode": 390,
+ "versionName": "1.1.359",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.359.apk",
+ "size": 501768,
+ "sha256": "e98ff050b0e62dd207f8b2cafd9c4e3f06cf4f6425849fd690bf2c08d2b22897",
+ "notes": "1.1.359: one thing, redirects. Our reader used to let the platform follow a 302, and the platform gives up when the redirect changes the scheme, so a channel that answers http with a move to https never loaded. The reader now follows the hop itself, up to five, each one closed before the next is opened so the account still holds one connection, and it refuses a redirect that goes from https down to http because the request carries the account credential. When a channel only plays through a hop, the SOURCE line says which host it moved to."
 }
