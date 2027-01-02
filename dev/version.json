@@ -1,8 +1,8 @@
 {
-  "versionCode": 384,
-  "versionName": "1.1.353",
-  "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.353.apk",
-  "size": 499132,
-  "sha256": "de27195ad7c9a2b881d1f74e2f380b41abaaa1725b90cf73878ddfb8d1955724",
-  "notes": "1.1.353: the corner strip is taken out of the window before the full screen creates its surface, and the open waits for that surface to be gone - this box appears to give one video layer to one SurfaceView at a time, and with the preview switched off in settings the same open works. The panel says how long the strip took to go. Also fixed: the 'hand-overs after the picture' count was never reset, so 32 was every hand-over since the app started, not 32 during playback - it is per open now."
+ "versionCode": 387,
+ "versionName": "1.1.356",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.356.apk",
+ "size": 500664,
+ "sha256": "104365556b718954cd9a04ed23dfe812ed81135b5e10eaab2b59dc26ebcef073",
+ "notes": "1.1.356: three small things together. The INFO panel now prints DECIDED, naming the signal that decided a verdict, and adds the COVER line. A channel is no longer called dead while our own source is switched off: the byte check read a switched-off source as zero bytes and printed 'no address sent a single byte' about a stream that was playing, and it now reads the player state instead. The dev update check falls back to the repository contents API when the published version file comes back stale, so it can no longer tell you that you are on the latest version when you are not. And the full-screen open no longer waits on one clock that can stand still: it is bounded by a second clock too, so it gives up after 800 ms at the very worst."
 }
