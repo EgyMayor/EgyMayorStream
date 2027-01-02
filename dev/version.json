@@ -1,8 +1,8 @@
 {
- "versionCode": 390,
- "versionName": "1.1.359",
- "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.359.apk",
- "size": 501768,
- "sha256": "e98ff050b0e62dd207f8b2cafd9c4e3f06cf4f6425849fd690bf2c08d2b22897",
- "notes": "1.1.359: one thing, redirects. Our reader used to let the platform follow a 302, and the platform gives up when the redirect changes the scheme, so a channel that answers http with a move to https never loaded. The reader now follows the hop itself, up to five, each one closed before the next is opened so the account still holds one connection, and it refuses a redirect that goes from https down to http because the request carries the account credential. When a channel only plays through a hop, the SOURCE line says which host it moved to."
+ "versionCode": 391,
+ "versionName": "1.1.360",
+ "apkUrl": "https://egymayor.github.io/EgyMayorStream/old-apks/EgyMayorStream-1.1.360.apk",
+ "size": 501980,
+ "sha256": "91c6975faab9343f01514ec11ab8dbbb4fb867639f3b86f80e8914c45a08a9a0",
+ "notes": "1.1.360: the panel now says what it measured instead of what we assumed. The video line used to say 'audio running' when all it knew was that the clock moved; it now says 'clock advancing (x.x s/s)'. It used to say 'no video frames' when the screen could not be sampled at all; it now says 'surface unreadable, no sample taken' in that case, and when the player reports a video size but we could not look, it prints both. When the player never reported a video track it says 'no video track reported' instead of 'not sampled yet'. And the lines that come from a saved setting rather than from the player now say so: DECODER video, AUDIO OUT and AUDIO PATH are marked saved setting or reported, and the first line marks itself settings."
 }
