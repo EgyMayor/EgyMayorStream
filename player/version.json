@@ -1,11 +1,11 @@
 {
   "channel": "dev",
-  "versionCode": 9,
-  "versionName": "0.0.8",
-  "url": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.8.apk",
-  "apkUrl": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.8.apk",
-  "apkUrlAlt": "https://egymayor.github.io/EgyMayorStream/player/apks/EgyMayorPlayer-0.0.8.apk",
-  "sha256": "33379cacdce55736f3508587d60298f8ab98cb70c54a878f3a815247099753c4",
+  "versionCode": 11,
+  "versionName": "0.0.10",
+  "url": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.10.apk",
+  "apkUrl": "https://raw.githubusercontent.com/EgyMayor/EgyMayorStream/main/player/apks/EgyMayorPlayer-0.0.10.apk",
+  "apkUrlAlt": "https://egymayor.github.io/EgyMayorStream/player/apks/EgyMayorPlayer-0.0.10.apk",
+  "sha256": "55dcb255b69da32fa80d8e32e1d84b936ef2d57e59be0f3b8fadbbbda0136f9e",
   "size": 604235,
-  "note": "D4 image complete everywhere aspect-fit black padding no crop/stretch; grid cards shorter more text; categories wider; expiry notification popup Renew/Back once per account; buffer/servers diagnostic kept"
+  "note": "Increase rows: Channels dialog 36dp rows taller body ~11 rows, main/Quran/dialog lists denser Arabic unclipped; 0.0.9 bank ahead/icon/expiry/cards/servers kept"
 }
